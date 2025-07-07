@@ -12,7 +12,7 @@ import xml.etree.ElementTree as ET
 
 # Base directory for the SQLite file (placed next to this module)
 BASE_DIR = Path(__file__).resolve().parent
-DB_PATH = BASE_DIR / "walmart_products.db"
+DB_PATH =  "walmart_products.db"
 
 
 # Public Walmart sitemap index files that list product-level sitemaps

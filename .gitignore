@@ -173,8 +173,4 @@ cython_debug/
 # PyPI configuration file
 .pypirc
 
-azurecred.png
-
-service_account_key.json
-
-output.json
+walmart_products.db

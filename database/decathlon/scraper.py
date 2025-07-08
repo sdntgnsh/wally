@@ -3,6 +3,8 @@ from bs4 import BeautifulSoup
 import json
 import sys
 import uuid
+import concurrent.futures
+import os
 
 def format_description(product_data):
     """Formats a detailed product description from various data points."""
@@ -108,6 +110,7 @@ def get_product_data(url):
         # Get the product name from the description object
         output_data = {
             "name": product_name,
+            "url": url,
             "image": image_url,
             "price": {
                 "selling_price": float(selling_price),
@@ -141,7 +144,10 @@ def get_product_data(url):
         product_name = product_name.replace("\\", "")
         product_name = product_name.replace("|", "")
         
-        output_file = f'database/decathlon/output/output_{product_name}_{uuid.uuid4()}.json'
+        output_dir = 'database/decathlon/output'
+        os.makedirs(output_dir, exist_ok=True)
+        output_file = os.path.join(output_dir, f'output_{product_name}_{uuid.uuid4()}.json')
+        
         with open(output_file, 'w', encoding='utf-8') as f:
             json.dump(output_data, f, indent=4, ensure_ascii=False)
             
@@ -154,9 +160,26 @@ def get_product_data(url):
     
 
 def main():
-    url = "https://www.decathlon.in/p/864312/men-cotton-blend-gym-t-shirt-slim-fit-500-khaki-print"
+    sitemap_file = 'database/decathlon/sitemap.json'
+    try:
+        with open(sitemap_file, 'r', encoding='utf-8') as f:
+            sitemap_data = json.load(f)
+            links = sitemap_data.get('links', [])
+            
+            if not links:
+                print("No links found in sitemap.json")
+                return
 
-    get_product_data(url)
+    except FileNotFoundError:
+        print(f"Error: {sitemap_file} not found.")
+        return
+    except json.JSONDecodeError:
+        print(f"Error: Could not decode JSON from {sitemap_file}.")
+        return
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=10) as executor:
+        executor.map(get_product_data, links)
+
 
 if __name__ == '__main__':
     main()

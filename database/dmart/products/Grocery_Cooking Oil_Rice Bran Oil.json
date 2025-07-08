@@ -1,0 +1,137 @@
+[
+    {
+        "name": "Fortune Rice Bran Health Oil (1 L) : 870 g",
+        "image": "https://cdn.dmart.in/images/products/MAY110000131xx8MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "149.00",
+            "mrp": "199.00",
+            "discount": 25.13
+        },
+        "quantity": "870 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Rice Bran Oil"
+        }
+    },
+    {
+        "name": "DMart Premia Refined Rice Bran Oil (1 L) : 910 g",
+        "image": "https://cdn.dmart.in/images/products/JUL110003087xx21JUL23_5_B.jpg",
+        "price": {
+            "selling_price": "129.00",
+            "mrp": "155.00",
+            "discount": 16.77
+        },
+        "quantity": "910 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Rice Bran Oil"
+        }
+    },
+    {
+        "name": "Fortune Rice Bran Health Oil : 13 kg",
+        "image": "https://cdn.dmart.in/images/products/MAY110000583xx22MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "2090.00",
+            "mrp": "2799.00",
+            "discount": 25.33
+        },
+        "quantity": "13 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Rice Bran Oil"
+        }
+    },
+    {
+        "name": "Sehat Phy Refined Rice Bran Oil (1L) : 910 g",
+        "image": "https://cdn.dmart.in/images/products/APR110004666xx28APR25_5_B.jpg",
+        "price": {
+            "selling_price": "123.00",
+            "mrp": "157.00",
+            "discount": 21.66
+        },
+        "quantity": "910 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Rice Bran Oil"
+        }
+    },
+    {
+        "name": "Svity Kolam Rice Bran Oil Pouch (1 L) : 910 g",
+        "image": "https://cdn.dmart.in/images/products/FEB110003711xx27FEB23_5_B.jpg",
+        "price": {
+            "selling_price": "132.00",
+            "mrp": "165.00",
+            "discount": 20.0
+        },
+        "quantity": "910 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Rice Bran Oil"
+        }
+    },
+    {
+        "name": "Dhara Life Refined Rice Bran Oil (1 L) : 910 g",
+        "image": "https://cdn.dmart.in/images/products/KPRiceBOilDHRAXX040621_5_B.jpg",
+        "price": {
+            "selling_price": "149.00",
+            "mrp": "195.00",
+            "discount": 23.59
+        },
+        "quantity": "910 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Rice Bran Oil"
+        }
+    },
+    {
+        "name": "Gemini Rice Bran Oil : 870 g",
+        "image": "https://cdn.dmart.in/images/products/FEB110001381xx2FEB23_5_B.jpg",
+        "price": {
+            "selling_price": "146.00",
+            "mrp": "190.00",
+            "discount": 23.16
+        },
+        "quantity": "870 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Rice Bran Oil"
+        }
+    },
+    {
+        "name": "Kings Rice Bran Physically Refined Rice Bran Oil : 840 g",
+        "image": "https://cdn.dmart.in/images/products/APR110002356xx10APR25_5_B.jpg",
+        "price": {
+            "selling_price": "116.00",
+            "mrp": "169.00",
+            "discount": 31.36
+        },
+        "quantity": "840 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Rice Bran Oil"
+        }
+    },
+    {
+        "name": "Ricela Refined Rice Bran Oil (5 L) : 4.55 kg",
+        "image": "https://cdn.dmart.in/images/products/DEC110002127xx13DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "776.00",
+            "mrp": "980.00",
+            "discount": 20.82
+        },
+        "quantity": "5 L",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Rice Bran Oil"
+        }
+    }
+]

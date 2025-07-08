@@ -1,0 +1,287 @@
+[
+    {
+        "name": "Aashirvaad Superior MP Wheat Atta : 10 kgs",
+        "image": "https://cdn.dmart.in/images/products/KAtta10kgASHW2223xx150421_5_B.jpg",
+        "price": {
+            "selling_price": "519.00",
+            "mrp": "606.00",
+            "discount": 14.36
+        },
+        "quantity": "10 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Atta"
+        }
+    },
+    {
+        "name": "Aashirvaad Select Sharbati Wheat Atta : 5 kgs",
+        "image": "https://cdn.dmart.in/images/products/IAtta5kgASHW3501xx150421_5_B.jpg",
+        "price": {
+            "selling_price": "290.00",
+            "mrp": "373.00",
+            "discount": 22.25
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Atta"
+        }
+    },
+    {
+        "name": "Pillsbury Chakki Fresh Wheat Atta : 5 kgs",
+        "image": "https://cdn.dmart.in/images/products/IAtta5kgPLSB3505xx190521_5_B.jpg",
+        "price": {
+            "selling_price": "261.00",
+            "mrp": "311.00",
+            "discount": 16.08
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Atta"
+        }
+    },
+    {
+        "name": "Aashirvaad Multigrain Atta : 5 kgs",
+        "image": "https://cdn.dmart.in/images/products/IMultigrainAtta5kgASHW3538xx150421_5_B.jpg",
+        "price": {
+            "selling_price": "303.00",
+            "mrp": "386.00",
+            "discount": 21.5
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Atta"
+        }
+    },
+    {
+        "name": "Fortune Chakki Fresh Wheat Atta : 10 kgs",
+        "image": "https://cdn.dmart.in/images/products/JUN110001410xx28JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "441.00",
+            "mrp": "531.00",
+            "discount": 16.95
+        },
+        "quantity": "10 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Atta"
+        }
+    },
+    {
+        "name": "Samrat MP Chakki Wheat Atta : 10 kgs",
+        "image": "https://cdn.dmart.in/images/products/JUN110000177xx28JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "399.00",
+            "mrp": "580.00",
+            "discount": 31.21
+        },
+        "quantity": "10 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Atta"
+        }
+    },
+    {
+        "name": "Taste For Life MP Sihore Chapati Fine Wheat Atta : 5 kgs",
+        "image": "https://cdn.dmart.in/images/products/DEC110001322xx17DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "451.00",
+            "mrp": "485.00",
+            "discount": 7.01
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Atta"
+        }
+    },
+    {
+        "name": "Nature Fresh Sampoorna Superior MP Wheat Atta : 10 kgs",
+        "image": "https://cdn.dmart.in/images/products/AUG110000183xx11AUG23_5_B.jpg",
+        "price": {
+            "selling_price": "415.00",
+            "mrp": "530.00",
+            "discount": 21.7
+        },
+        "quantity": "10 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Atta"
+        }
+    },
+    {
+        "name": "Pillsbury Sharbati Wheat Gold Atta : 5 kg",
+        "image": "https://cdn.dmart.in/images/products/JAN110004273xx20JAN25_5_B.jpg",
+        "price": {
+            "selling_price": "240.00",
+            "mrp": "406.00",
+            "discount": 40.89
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Atta"
+        }
+    },
+    {
+        "name": "Pillsbury Multi Grain Atta : 5 kgs",
+        "image": "https://cdn.dmart.in/images/products/IMultigrainAtta5kgPLSB3540xx190521_5_B.jpg",
+        "price": {
+            "selling_price": "301.00",
+            "mrp": "386.00",
+            "discount": 22.02
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Atta"
+        }
+    },
+    {
+        "name": "DMart Premia Sharbati Atta : 5 kgs",
+        "image": "https://cdn.dmart.in/images/products/JUN110004491xx24JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "262.00",
+            "mrp": "340.00",
+            "discount": 22.94
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Atta"
+        }
+    },
+    {
+        "name": "DMart Premia Rice Atta : 1 Kg",
+        "image": "https://cdn.dmart.in/images/products/SEP110004065xx11SEP23_5_B.jpg",
+        "price": {
+            "selling_price": "49.00",
+            "mrp": "64.00",
+            "discount": 23.44
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Atta"
+        }
+    },
+    {
+        "name": "Organic Tattva Organic Wheat Flour : 5 kgs",
+        "image": "https://cdn.dmart.in/images/products/JUN110003114xx9JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "375.00",
+            "mrp": "449.00",
+            "discount": 16.48
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Atta"
+        }
+    },
+    {
+        "name": "Taste For Life Premium Khapli Wheat Atta : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/FEB110003228xx6FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "160.00",
+            "mrp": "190.00",
+            "discount": 15.79
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Atta"
+        }
+    },
+    {
+        "name": "DMart Premia Jawari Atta : 500 g",
+        "image": "https://cdn.dmart.in/images/products/SEP110004089xx19SEP23_5_B.jpg",
+        "price": {
+            "selling_price": "31.00",
+            "mrp": "43.00",
+            "discount": 27.91
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Atta"
+        }
+    },
+    {
+        "name": "24 Mantra Organic Whole Wheat Atta : 5 kgs",
+        "image": "https://cdn.dmart.in/images/products/DEC110000993xx28DEC22_4_B.jpg",
+        "price": {
+            "selling_price": "349.00",
+            "mrp": "395.00",
+            "discount": 11.65
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Atta"
+        }
+    },
+    {
+        "name": "DMart Premia Makai Atta : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/DEC110004098xx25DEC23_5_B.jpg",
+        "price": {
+            "selling_price": "24.00",
+            "mrp": "34.00",
+            "discount": 29.41
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Atta"
+        }
+    },
+    {
+        "name": "Taste For Life MP Sihore Wheat + Multigrain Atta : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/FEB110001413xx6FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "89.00",
+            "mrp": "101.00",
+            "discount": 11.88
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Atta"
+        }
+    },
+    {
+        "name": "K-Pra Foods Jwari Peeth : 500 g",
+        "image": "https://cdn.dmart.in/images/products/AUG110004523xx12AUG24_5_B.jpg",
+        "price": {
+            "selling_price": "45.00",
+            "mrp": "60.00",
+            "discount": 25.0
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Atta"
+        }
+    }
+]

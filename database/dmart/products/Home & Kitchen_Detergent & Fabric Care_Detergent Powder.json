@@ -1,0 +1,437 @@
+[
+    {
+        "name": "Surf Excel Easy Wash Detergent Powder : 5 kgs",
+        "image": "https://cdn.dmart.in/images/products/DEC150003734xx27DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "545.00",
+            "mrp": "770.00",
+            "discount": 29.22
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Tide Plus Detergent Powder - Jasmine & Rose : 6 kgs",
+        "image": "https://cdn.dmart.in/images/products/OCT150000944xx4OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "550.00",
+            "mrp": "965.00",
+            "discount": 43.01
+        },
+        "quantity": "6 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Ariel Matic Top Load Detergent Washing Powder : 4 kgs",
+        "image": "https://cdn.dmart.in/images/products/MAR150000712xx4MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "1099.00",
+            "mrp": "1399.00",
+            "discount": 21.44
+        },
+        "quantity": "4 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Surf Excel Matic Front Load Powder : 6 kg",
+        "image": "https://cdn.dmart.in/images/products/JUL150006947xx19JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "1175.00",
+            "mrp": "1475.00",
+            "discount": 20.34
+        },
+        "quantity": "6 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Rin Advanced Detergent Powder : 7 kgs",
+        "image": "https://cdn.dmart.in/images/products/FEB150001015xx29FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "635.00",
+            "mrp": "740.00",
+            "discount": 14.19
+        },
+        "quantity": "7 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Star Bright Detergent Powder : 5 kgs",
+        "image": "https://cdn.dmart.in/images/products/DEC150003627xx25DEC23_5_B.jpg",
+        "price": {
+            "selling_price": "325.00",
+            "mrp": "500.00",
+            "discount": 35.0
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Tide Plus Detergent Powder - Lemon & Mint : 6 kgs",
+        "image": "https://cdn.dmart.in/images/products/OCT150000945xx4OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "700.00",
+            "mrp": "965.00",
+            "discount": 27.46
+        },
+        "quantity": "6 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Surf Excel Matic Top Load Powder : 6 kg",
+        "image": "https://cdn.dmart.in/images/products/JUL150006946xx19JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "1075.00",
+            "mrp": "1375.00",
+            "discount": 21.82
+        },
+        "quantity": "6 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Ariel Matic Front Load Detergent Washing Powder : 4 kgs",
+        "image": "https://cdn.dmart.in/images/products/MAR150000711xx4MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "1189.00",
+            "mrp": "1525.00",
+            "discount": 22.03
+        },
+        "quantity": "4 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Wheel Green Lemon & Jasmine Detergent Powder : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/FEB150000197xx29FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "65.00",
+            "mrp": "73.00",
+            "discount": 10.96
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Surf Excel Quick Wash Detergent Powder : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/DEC150000489xx27DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "206.00",
+            "mrp": "230.00",
+            "discount": 10.43
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Rin Refresh Lemon & Rose Detergent Powder : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/IDetergents1kgRIN2251xx140521_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "107.00",
+            "discount": 7.48
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "More Light Detergent Powder : 4 kg",
+        "image": "https://cdn.dmart.in/images/products/SEP150003635xx20SEP21_5_B.jpg",
+        "price": {
+            "selling_price": "260.00",
+            "mrp": "520.00",
+            "discount": 50.0
+        },
+        "quantity": "4 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Surf Excel Matic Top Load Detergent Powder (Pouch) : 2 kgs",
+        "image": "https://cdn.dmart.in/images/products/APR150000737xx18APR24_5_B.jpg",
+        "price": {
+            "selling_price": "469.00",
+            "mrp": "540.00",
+            "discount": 13.15
+        },
+        "quantity": "2 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Ghadi Detergent Powder : 3 kgs",
+        "image": "https://cdn.dmart.in/images/products/AUG150000671xx03AUG22_5_B.jpg",
+        "price": {
+            "selling_price": "141.00",
+            "mrp": "210.00",
+            "discount": 32.86
+        },
+        "quantity": "3 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Tide Naturals Detergent Powder Lemon & Chandan : 800 g",
+        "image": "https://cdn.dmart.in/images/products/NOV150000187xx07NOV22_5_B.jpg",
+        "price": {
+            "selling_price": "79.00",
+            "mrp": "85.00",
+            "discount": 7.06
+        },
+        "quantity": "800 g",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Surf Excel Matic Front Load Detergent Powder (Pouch) : 2 kgs",
+        "image": "https://cdn.dmart.in/images/products/APR150000736xx11APR24_5_B.jpg",
+        "price": {
+            "selling_price": "520.00",
+            "mrp": "600.00",
+            "discount": 13.33
+        },
+        "quantity": "2 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Vanish Oxi Action Stain Remover : 400 gms",
+        "image": "https://cdn.dmart.in/images/products/DEC150000236xx14DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "218.00",
+            "mrp": "250.00",
+            "discount": 12.8
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Wheel Active Blue Powder : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/FEB150000487xx18FEB22_5_B.jpg",
+        "price": {
+            "selling_price": "67.00",
+            "mrp": "73.00",
+            "discount": 8.22
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Ariel Complete Detergent Powder : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/OCT150000165xx15OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "284.00",
+            "mrp": "355.00",
+            "discount": 20.0
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Wheel Active 2 In 1 Detergent Powder : 2 kgs",
+        "image": "https://cdn.dmart.in/images/products/DEC150002034xx6DEC22_5_B.jpg",
+        "price": {
+            "selling_price": "128.00",
+            "mrp": "138.00",
+            "discount": 7.25
+        },
+        "quantity": "2 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Mr. White Detergent Powder : 7 kg",
+        "image": "https://cdn.dmart.in/images/products/MAY150000925xx5MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "499.00",
+            "mrp": "660.00",
+            "discount": 24.39
+        },
+        "quantity": "7 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Henko Stain Champion Oxygen Power Washing Powder : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/FEB150000714xx14FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "130.00",
+            "discount": 23.85
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Henko Matic Lintelligent Front Load Detergent Washing Powder : 2 kgs",
+        "image": "https://cdn.dmart.in/images/products/FEB150000168xx14FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "355.00",
+            "mrp": "600.00",
+            "discount": 40.83
+        },
+        "quantity": "2 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Tide Naturals Lemon & Chandan Detergent Powder : 3 kg",
+        "image": "https://cdn.dmart.in/images/products/DEC150008373xx18DEC23_5_B.jpg",
+        "price": {
+            "selling_price": "208.00",
+            "mrp": "225.00",
+            "discount": 7.56
+        },
+        "quantity": "3 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Wheel Active Detergent Powder : 4 kgs",
+        "image": "https://cdn.dmart.in/images/products/NOV150002033xx10NOV22_5_B.jpg",
+        "price": {
+            "selling_price": "230.00",
+            "mrp": "260.00",
+            "discount": 11.54
+        },
+        "quantity": "4 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Star Bright Detergent Powder : 1 Kg",
+        "image": "https://cdn.dmart.in/images/products/FEB150008573xx21FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "72.00",
+            "mrp": "100.00",
+            "discount": 28.0
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Surf Excel Matic 3-in-1 Smart Shots Detergent Capsule : 17 Capsules",
+        "image": "https://cdn.dmart.in/images/products/JAN150005499xx29JAN25_5_B.jpg",
+        "price": {
+            "selling_price": "250.00",
+            "mrp": "325.00",
+            "discount": 23.08
+        },
+        "quantity": "17 U",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    },
+    {
+        "name": "Ariel Perfectwash : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/MAR150008574xx17MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "143.00",
+            "mrp": "154.00",
+            "discount": 7.14
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Detergent Powder"
+        }
+    }
+]

@@ -1,0 +1,167 @@
+[
+    {
+        "name": "Himalaya Gentle Baby Soap : 4x75 g",
+        "image": "https://cdn.dmart.in/images/products/MAY210000022xx7MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "125.00",
+            "mrp": "250.00",
+            "discount": 50.0
+        },
+        "quantity": "75 g x 4 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Soaps"
+        }
+    },
+    {
+        "name": "Himalaya Extra Moisturizing Baby Soap : 125 g",
+        "image": "https://cdn.dmart.in/images/products/MAY210000020xx6MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "75.00",
+            "mrp": "100.00",
+            "discount": 25.0
+        },
+        "quantity": "125 g",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Soaps"
+        }
+    },
+    {
+        "name": "Johnson's Baby Soap : 3x150 g",
+        "image": "https://cdn.dmart.in/images/products/KSoaps4x150gmJOHN761xx290720_4_B.jpg",
+        "price": {
+            "selling_price": "369.00",
+            "mrp": "405.00",
+            "discount": 8.89
+        },
+        "quantity": "150 g x 3 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Soaps"
+        }
+    },
+    {
+        "name": "Mamaearth Moisturizing Bathing Bar For Babies : 2x75 g",
+        "image": "https://cdn.dmart.in/images/products/FEB210000569xx27FEB22_5_B.jpg",
+        "price": {
+            "selling_price": "169.00",
+            "mrp": "249.00",
+            "discount": 32.13
+        },
+        "quantity": "75 g x 2 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Soaps"
+        }
+    },
+    {
+        "name": "Himalaya Gentle Baby Bath Liquid Soap : 400 ml",
+        "image": "https://cdn.dmart.in/images/products/MAR210000196xx19MAR23_5_B.jpg",
+        "price": {
+            "selling_price": "305.00",
+            "mrp": "330.00",
+            "discount": 7.58
+        },
+        "quantity": "400 ml",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Soaps"
+        }
+    },
+    {
+        "name": "Cetaphil Baby Mild Bar : 4x100 g",
+        "image": "https://cdn.dmart.in/images/products/NOV210000762xx28NOV24_5_B.jpg",
+        "price": {
+            "selling_price": "750.00",
+            "mrp": "850.00",
+            "discount": 11.76
+        },
+        "quantity": "100 g x 4 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Soaps"
+        }
+    },
+    {
+        "name": "Cetaphil Baby Mild Bar : 100 g",
+        "image": "https://cdn.dmart.in/images/products/APR210000763xx8APR25_5_B.jpg",
+        "price": {
+            "selling_price": "209.00",
+            "mrp": "238.00",
+            "discount": 12.18
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Soaps"
+        }
+    },
+    {
+        "name": "Johnson's Baby Soap - Blossoms : 75 g",
+        "image": "https://cdn.dmart.in/images/products/ISoaps75gm4773xx290720_5_B.jpg",
+        "price": {
+            "selling_price": "74.00",
+            "mrp": "80.00",
+            "discount": 7.5
+        },
+        "quantity": "75 g",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Soaps"
+        }
+    },
+    {
+        "name": "Johnson's Baby Soap : 3x75 gms",
+        "image": "https://cdn.dmart.in/images/products/LSOAPS3x75gmJohn2xx080721_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "199.00",
+            "discount": 50.25
+        },
+        "quantity": "75 g x 3 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Soaps"
+        }
+    },
+    {
+        "name": "Chicoo Baby Moments Shampoo Calendula & Hibiscus : 200 ml",
+        "image": "https://cdn.dmart.in/images/products/APR210000844xx15APR25_5_B.jpg",
+        "price": {
+            "selling_price": "250.00",
+            "mrp": "279.00",
+            "discount": 10.39
+        },
+        "quantity": "200 ml",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Soaps"
+        }
+    },
+    {
+        "name": "Chicco Baby Moments Soap : 125 g",
+        "image": "https://cdn.dmart.in/images/products/APR210000845xx15APR25_5_B.jpg",
+        "price": {
+            "selling_price": "92.00",
+            "mrp": "115.00",
+            "discount": 20.0
+        },
+        "quantity": "125 g",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Soaps"
+        }
+    }
+]

@@ -1,0 +1,497 @@
+[
+    {
+        "name": "Surf Excel Matic Liquid Detergent Top Load Pouch : 4 L",
+        "image": "https://cdn.dmart.in/images/products/OCT150006492xx22OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "487.00",
+            "mrp": "718.00",
+            "discount": 32.17
+        },
+        "quantity": "4 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Surf Excel Matic Liquid Detergent Front Load Pouch : 4 L",
+        "image": "https://cdn.dmart.in/images/products/OCT150006493xx22OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "555.00",
+            "mrp": "799.00",
+            "discount": 30.54
+        },
+        "quantity": "4 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Ariel Matic Top Load Liquid Detergent : 4 L",
+        "image": "https://cdn.dmart.in/images/products/OCT150007187xx29OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "475.00",
+            "mrp": "809.00",
+            "discount": 41.29
+        },
+        "quantity": "4 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Ariel Matic Front Load Liquid Detergent : 4 L",
+        "image": "https://cdn.dmart.in/images/products/OCT150007186xx29OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "559.00",
+            "mrp": "899.00",
+            "discount": 37.82
+        },
+        "quantity": "4 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Rin Ala Fabric Whitener : 500 ml",
+        "image": "https://cdn.dmart.in/images/products/DEC150000479xx31DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "69.00",
+            "mrp": "89.00",
+            "discount": 22.47
+        },
+        "quantity": "500 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Star Light Fabric Whitener : 500 ml",
+        "image": "https://cdn.dmart.in/images/products/MAR150002925xx17MAR22_5_B.jpg",
+        "price": {
+            "selling_price": "39.00",
+            "mrp": "70.00",
+            "discount": 44.29
+        },
+        "quantity": "500 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Rin Matic Top Load Bright Lock Liquid Pouch : 2 L",
+        "image": "https://cdn.dmart.in/images/products/MAY150004315xx13MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "182.00",
+            "mrp": "271.00",
+            "discount": 32.84
+        },
+        "quantity": "2 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Godrej Genteel Matic Liquid Detergent Top Load Pouch : 2 kg",
+        "image": "https://cdn.dmart.in/images/products/MAY150005173xx16MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "239.00",
+            "mrp": "320.00",
+            "discount": 25.31
+        },
+        "quantity": "2 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "More Light Extra Power Liquid Detergent : 5 L",
+        "image": "https://cdn.dmart.in/images/products/JUN150006632xx6JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "335.00",
+            "mrp": "535.00",
+            "discount": 37.38
+        },
+        "quantity": "5 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "BECO Natural Laundry Liquid - Top Load : 2 L",
+        "image": "https://cdn.dmart.in/images/products/JAN150006036xx22JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "202.00",
+            "mrp": "399.00",
+            "discount": 49.37
+        },
+        "quantity": "2 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Godrej Fab Liquid Detergent Pouch : 2 L",
+        "image": "https://cdn.dmart.in/images/products/SEP150007608xx19SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "180.00",
+            "mrp": "225.00",
+            "discount": 20.0
+        },
+        "quantity": "2 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Vanish Oxi Action Fabric Liquid Stain Remover : 800 ml",
+        "image": "https://cdn.dmart.in/images/products/KFABRICCARE800mlVNSH3113xx030621_5_B.jpg",
+        "price": {
+            "selling_price": "207.00",
+            "mrp": "265.00",
+            "discount": 21.89
+        },
+        "quantity": "800 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "BECO Natural Laundry Liquid - Front Load : 2 L",
+        "image": "https://cdn.dmart.in/images/products/JAN150006037xx22JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "249.00",
+            "mrp": "450.00",
+            "discount": 44.67
+        },
+        "quantity": "2 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Tide Matic Top Load Liquid Detergent : 3.2 L",
+        "image": "https://cdn.dmart.in/images/products/AUG150007184xx9AUG24_5_B.jpg",
+        "price": {
+            "selling_price": "339.00",
+            "mrp": "449.00",
+            "discount": 24.5
+        },
+        "quantity": "3.2 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Ariel Matic Liquid Top Load : 6 L",
+        "image": "https://cdn.dmart.in/images/products/APR150008406xx3APR25_5_B.jpg",
+        "price": {
+            "selling_price": "779.00",
+            "mrp": "1039.00",
+            "discount": 25.02
+        },
+        "quantity": "6 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Ariel Matic Liquid Front Load : 6 L",
+        "image": "https://cdn.dmart.in/images/products/APR150008407xx3APR25_5_B.jpg",
+        "price": {
+            "selling_price": "784.00",
+            "mrp": "1135.00",
+            "discount": 30.93
+        },
+        "quantity": "6 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Tide Matic Front Load Liquid Detergent : 3.2 L",
+        "image": "https://cdn.dmart.in/images/products/AUG150007185xx9AUG24_5_B.jpg",
+        "price": {
+            "selling_price": "432.00",
+            "mrp": "505.00",
+            "discount": 14.46
+        },
+        "quantity": "3.2 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Godrej Genteel Matic Liquid Front Load : 2 kg",
+        "image": "https://cdn.dmart.in/images/products/NOV150008197xx25NOV24_5_B.jpg",
+        "price": {
+            "selling_price": "265.00",
+            "mrp": "340.00",
+            "discount": 22.06
+        },
+        "quantity": "2 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Vanish Oxi Action Crystal White Detergent Add-On : 800 ml",
+        "image": "https://cdn.dmart.in/images/products/JUN150005301xx12JUN23_5_B.jpg",
+        "price": {
+            "selling_price": "247.00",
+            "mrp": "265.00",
+            "discount": 6.79
+        },
+        "quantity": "800 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Surf Excel Matic Top Load Liquid Detergent : 6 L",
+        "image": "https://cdn.dmart.in/images/products/MAR150008703xx14MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "620.00",
+            "mrp": "971.00",
+            "discount": 36.15
+        },
+        "quantity": "6 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Ujala Supreme Fabric Whitener : 250 ml",
+        "image": "https://cdn.dmart.in/images/products/IDetergents250mlUJLA2576xx240621_5_B.jpg",
+        "price": {
+            "selling_price": "76.00",
+            "mrp": "85.00",
+            "discount": 10.59
+        },
+        "quantity": "250 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Surf Excel Matic Front Load Liquid Detergent : 6 L",
+        "image": "https://cdn.dmart.in/images/products/MAR150008704xx14MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "699.00",
+            "mrp": "1129.00",
+            "discount": 38.09
+        },
+        "quantity": "6 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Star Bright Matic Liquid Detergent Front Load : 4 L",
+        "image": "https://cdn.dmart.in/images/products/MAR150008516xx4MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "379.00",
+            "mrp": "735.00",
+            "discount": 48.44
+        },
+        "quantity": "4 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Star Bright Matic Liquid Detergent Top Load : 4 L",
+        "image": "https://cdn.dmart.in/images/products/MAR150008515xx4MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "349.00",
+            "mrp": "655.00",
+            "discount": 46.72
+        },
+        "quantity": "4 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Star Bright Matic Liquid Detergent Front Load : 2 L",
+        "image": "https://cdn.dmart.in/images/products/JUN150006623xx6JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "199.00",
+            "mrp": "400.00",
+            "discount": 50.25
+        },
+        "quantity": "2 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Star Bright Matic Liquid Detergent Top Load : 2 L",
+        "image": "https://cdn.dmart.in/images/products/JUN150006622xx6JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "189.00",
+            "mrp": "350.00",
+            "discount": 46.0
+        },
+        "quantity": "2 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Priskleen Liquid Detergent : 5 L",
+        "image": "https://cdn.dmart.in/images/products/APR150008909xx8APR25_5_B.jpg",
+        "price": {
+            "selling_price": "309.00",
+            "mrp": "499.00",
+            "discount": 38.08
+        },
+        "quantity": "5 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Priskleen Liquid Detergent : 2 L",
+        "image": "https://cdn.dmart.in/images/products/APR150008910xx8APR25_5_B.jpg",
+        "price": {
+            "selling_price": "134.00",
+            "mrp": "219.00",
+            "discount": 38.81
+        },
+        "quantity": "2 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Wipro Safewash Front Load Liquid Detergent Pouch : 2 L",
+        "image": "https://cdn.dmart.in/images/products/FEB150002102xx5FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "245.00",
+            "mrp": "490.00",
+            "discount": 50.0
+        },
+        "quantity": "2 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Godrej Fab Liquid Detergent Pouch : 4 L",
+        "image": "https://cdn.dmart.in/images/products/MAY150009189xx19MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "335.00",
+            "mrp": "400.00",
+            "discount": 16.25
+        },
+        "quantity": "4 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Sunlight Matic Liquid : 4 L",
+        "image": "https://cdn.dmart.in/images/products/JUL150009375xx4JUL25vvG4l_5_B.jpg",
+        "price": {
+            "selling_price": "279.00",
+            "mrp": "340.00",
+            "discount": 17.94
+        },
+        "quantity": "4 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Godrej Genteel Matic Liquid Detergent Top Load Pouch : 4 Kg",
+        "image": "https://cdn.dmart.in/images/products/MAY150009190xx19MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "420.00",
+            "mrp": "560.00",
+            "discount": 25.0
+        },
+        "quantity": "4 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    },
+    {
+        "name": "Wipro Safewash Top Load Liquid Detergent Pouch : 2 L",
+        "image": "https://cdn.dmart.in/images/products/FEB150002101xx5FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "215.00",
+            "mrp": "430.00",
+            "discount": 50.0
+        },
+        "quantity": "2 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Detergent & Fabric Care",
+            "sub_sub": "Liquid Detergent"
+        }
+    }
+]

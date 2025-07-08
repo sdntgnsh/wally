@@ -1,0 +1,152 @@
+[
+    {
+        "name": "Fast & Up Reload Instant Electrolytes Tablet - Lime & Lemon : 20 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP120006954xx18SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "177.00",
+            "mrp": "295.00",
+            "discount": 40.0
+        },
+        "quantity": "20 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Vitamins & Supplements"
+        }
+    },
+    {
+        "name": "Fast & Up Reload Instant Electrolytes Tablet - Orange : 20 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP120006955xx18SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "177.00",
+            "mrp": "295.00",
+            "discount": 40.0
+        },
+        "quantity": "20 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Vitamins & Supplements"
+        }
+    },
+    {
+        "name": "Kapiva Shilajit Gold Resin : 20 g",
+        "image": "https://cdn.dmart.in/images/products/JAN120006855xx3JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "999.00",
+            "mrp": "1799.00",
+            "discount": 44.47
+        },
+        "quantity": "20 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Vitamins & Supplements"
+        }
+    },
+    {
+        "name": "Kapiva Himalayan Shilajit : 20 g",
+        "image": "https://cdn.dmart.in/images/products/JAN120006854xx3JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "749.00",
+            "mrp": "1499.00",
+            "discount": 50.03
+        },
+        "quantity": "20 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Vitamins & Supplements"
+        }
+    },
+    {
+        "name": "Kapiva Himalayan Shilajit : 10 g",
+        "image": "https://cdn.dmart.in/images/products/JAN120006853xx3JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "399.00",
+            "mrp": "799.00",
+            "discount": 50.06
+        },
+        "quantity": "10 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Vitamins & Supplements"
+        }
+    },
+    {
+        "name": "Kapiva Shilajit Gold Capsules : 30 Unit",
+        "image": "https://cdn.dmart.in/images/products/JAN120006852xx3JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "564.00",
+            "mrp": "699.00",
+            "discount": 19.31
+        },
+        "quantity": "30 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Vitamins & Supplements"
+        }
+    },
+    {
+        "name": "Kapiva Ashwagandha Gold Capsules : 30 Unit",
+        "image": "https://cdn.dmart.in/images/products/JAN120006850xx3JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "209.00",
+            "mrp": "299.00",
+            "discount": 30.1
+        },
+        "quantity": "30 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Vitamins & Supplements"
+        }
+    },
+    {
+        "name": "Himalaya Ashvagandha General Wellness : 60 Tablets",
+        "image": "https://cdn.dmart.in/images/products/MAY120002573xx10MAY22_5_B.jpg",
+        "price": {
+            "selling_price": "180.00",
+            "mrp": "240.00",
+            "discount": 25.0
+        },
+        "quantity": "60 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Vitamins & Supplements"
+        }
+    },
+    {
+        "name": "Baidyanath Shodhit Shilajit Capsule : 30 Capsules",
+        "image": "https://cdn.dmart.in/images/products/APR140004823xx24APR23_5_B.jpg",
+        "price": {
+            "selling_price": "164.00",
+            "mrp": "205.00",
+            "discount": 20.0
+        },
+        "quantity": "30 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Vitamins & Supplements"
+        }
+    },
+    {
+        "name": "Dabur Shilajit Gold : 20 U",
+        "image": "https://cdn.dmart.in/images/products/OCT120007319xx5OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "467.00",
+            "mrp": "550.00",
+            "discount": 15.09
+        },
+        "quantity": "20 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Vitamins & Supplements"
+        }
+    }
+]

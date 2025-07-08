@@ -1,0 +1,107 @@
+[
+    {
+        "name": "DMart Premia Haldi Powder : 200 g",
+        "image": "https://cdn.dmart.in/images/products/NOV110000429xx20NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "55.00",
+            "mrp": "80.00",
+            "discount": 31.25
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Turmeric Powder"
+        }
+    },
+    {
+        "name": "Everest Turmeric Powder : 200 g",
+        "image": "https://cdn.dmart.in/images/products/IPowderMasala200gmEVRS3774xx281220_5_B.jpg",
+        "price": {
+            "selling_price": "78.00",
+            "mrp": "92.00",
+            "discount": 15.22
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Turmeric Powder"
+        }
+    },
+    {
+        "name": "Tata Sampann Turmeric Powder : 200 g",
+        "image": "https://cdn.dmart.in/images/products/LMASALA200gmTata6xx190521_5_B.jpg",
+        "price": {
+            "selling_price": "67.00",
+            "mrp": "95.00",
+            "discount": 29.47
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Turmeric Powder"
+        }
+    },
+    {
+        "name": "Goldiee Turmeric Powder Pouch : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/MAR110003094xx19MAR23_5_B.jpg",
+        "price": {
+            "selling_price": "92.00",
+            "mrp": "174.00",
+            "discount": 47.13
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Turmeric Powder"
+        }
+    },
+    {
+        "name": "DMart Premia Haldi Powder Deluxe : 500 g",
+        "image": "https://cdn.dmart.in/images/products/JUN110000439xx10JUN25_5_B.jpg",
+        "price": {
+            "selling_price": "154.00",
+            "mrp": "215.00",
+            "discount": 28.37
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Turmeric Powder"
+        }
+    },
+    {
+        "name": "DMart Premia Haldi Powder : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/DEC110004784xx14JAN25_5_B.jpg",
+        "price": {
+            "selling_price": "235.00",
+            "mrp": "348.00",
+            "discount": 32.47
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Turmeric Powder"
+        }
+    },
+    {
+        "name": "Ramdev Turmeric Powder : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/MAY110000247xx23MAY22_5_B.jpg",
+        "price": {
+            "selling_price": "83.00",
+            "mrp": "92.00",
+            "discount": 9.78
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Turmeric Powder"
+        }
+    }
+]

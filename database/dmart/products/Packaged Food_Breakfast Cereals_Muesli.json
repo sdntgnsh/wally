@@ -1,0 +1,377 @@
+[
+    {
+        "name": "Kellogg's Muesli Fruit Nut & Seeds 12-In-1 Power Breakfast : 750 g",
+        "image": "https://cdn.dmart.in/images/products/OCT120001217xx31OCT23_5_B.jpg",
+        "price": {
+            "selling_price": "349.00",
+            "mrp": "525.00",
+            "discount": 33.52
+        },
+        "quantity": "750 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    },
+    {
+        "name": "Soulfull Millet Muesli - Fruit and Nut : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/JUN120005555xx01JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "365.00",
+            "mrp": "445.00",
+            "discount": 17.98
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    },
+    {
+        "name": "Kellogg's Muesli Nuts Delight 12-In-1 Power Breakfast : 750 g",
+        "image": "https://cdn.dmart.in/images/products/MAY120001218xx8MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "340.00",
+            "mrp": "525.00",
+            "discount": 35.24
+        },
+        "quantity": "750 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    },
+    {
+        "name": "Yoga Bar Muesli - Dark Chocolate Cranberry : 400 g",
+        "image": "https://cdn.dmart.in/images/products/JAN120001624xx17JAN22_4_B.jpg",
+        "price": {
+            "selling_price": "195.00",
+            "mrp": "390.00",
+            "discount": 50.0
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    },
+    {
+        "name": "Gaia Crunchy Muesli : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/KMUESLI1kgGAIA4XX250421113_5_B.jpg",
+        "price": {
+            "selling_price": "349.00",
+            "mrp": "699.00",
+            "discount": 50.07
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    },
+    {
+        "name": "Kellogg's Millet Muesli With 84% Fruit Seed & Multigrain : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/MAY120006909xx8MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "370.00",
+            "mrp": "740.00",
+            "discount": 50.0
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    },
+    {
+        "name": "Gaia Crunchy Muesli Mixed Fruit : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/KMUESLI1kgGAIA36XX250421445_5_B.jpg",
+        "price": {
+            "selling_price": "349.00",
+            "mrp": "699.00",
+            "discount": 50.07
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    },
+    {
+        "name": "Bagrry's Crunchy Muesli with Almonds-Raisins-Honey : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/FEB120000126xx25FEB22_5_B.jpg",
+        "price": {
+            "selling_price": "399.00",
+            "mrp": "659.00",
+            "discount": 39.45
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    },
+    {
+        "name": "Soulfull Millet Muesli - Crunchy : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/JUN120005556xx01JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "349.00",
+            "mrp": "405.00",
+            "discount": 13.83
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    },
+    {
+        "name": "Yoga Bar Muesli - Fruits + Nuts & Seeds : 400 g",
+        "image": "https://cdn.dmart.in/images/products/JAN120001625xx14JAN22_4_B.jpg",
+        "price": {
+            "selling_price": "195.00",
+            "mrp": "390.00",
+            "discount": 50.0
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    },
+    {
+        "name": "Bagrry's Nutty Fruity Muesli : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/FEB120006165xx16FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "330.00",
+            "mrp": "660.00",
+            "discount": 50.0
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    },
+    {
+        "name": "Kellogg's Chocolate Muesli Multigrain Fruit Nut & Seeds : 450 g",
+        "image": "https://cdn.dmart.in/images/products/JUL120006697xx2JUL25_5_B.jpg",
+        "price": {
+            "selling_price": "328.00",
+            "mrp": "399.00",
+            "discount": 17.79
+        },
+        "quantity": "450 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    },
+    {
+        "name": "Soulfull Diet Millet Muesli - No Added Sugar : 700 g",
+        "image": "https://cdn.dmart.in/images/products/JAN140001529xx22JAN25_5_B.jpg",
+        "price": {
+            "selling_price": "415.00",
+            "mrp": "539.00",
+            "discount": 23.01
+        },
+        "quantity": "700 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    },
+    {
+        "name": "Yoga Bar Dark Chocolate Cranberry Muesli : 40 g",
+        "image": "https://cdn.dmart.in/images/products/AUG120007178xx7AUG24_5_B.jpg",
+        "price": {
+            "selling_price": "30.00",
+            "mrp": "40.00",
+            "discount": 25.0
+        },
+        "quantity": "40 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    },
+    {
+        "name": "Yoga Bar Fruits Nuts & Seed Muesli : 40 g",
+        "image": "https://cdn.dmart.in/images/products/AUG120007179xx7AUG24_5_B.jpg",
+        "price": {
+            "selling_price": "20.00",
+            "mrp": "40.00",
+            "discount": 50.0
+        },
+        "quantity": "40 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    },
+    {
+        "name": "Saffola Muesli Choco Crunch : 185 g",
+        "image": "https://cdn.dmart.in/images/products/JAN120007193xx27JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "175.00",
+            "discount": 43.43
+        },
+        "quantity": "185 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    },
+    {
+        "name": "Saffola Muesli Berry Crunch : 185 g",
+        "image": "https://cdn.dmart.in/images/products/JAN120007194xx27JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "95.00",
+            "mrp": "175.00",
+            "discount": 45.71
+        },
+        "quantity": "185 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    },
+    {
+        "name": "Yoga Bar High Protein Muesli Choco Almond + Cranberry : 350 g",
+        "image": "https://cdn.dmart.in/images/products/AUG120007296xx23AUG24_5_B.jpg",
+        "price": {
+            "selling_price": "197.00",
+            "mrp": "395.00",
+            "discount": 50.13
+        },
+        "quantity": "350 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    },
+    {
+        "name": "Saffola Muesli Kesar Crunch : 185 g",
+        "image": "https://cdn.dmart.in/images/products/JAN120007195xx27JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "109.00",
+            "mrp": "175.00",
+            "discount": 37.71
+        },
+        "quantity": "185 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    },
+    {
+        "name": "Yoga Bar Millet Muesli Nuts & Seeds Crunch : 500 g",
+        "image": "https://cdn.dmart.in/images/products/DEC120007596xx24DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "320.00",
+            "discount": 69.06
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    },
+    {
+        "name": "Fit & Flex Muesli Fruity Crunch : 450 g",
+        "image": "https://cdn.dmart.in/images/products/JUL120007171xx1JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "204.00",
+            "mrp": "295.00",
+            "discount": 30.85
+        },
+        "quantity": "450 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    },
+    {
+        "name": "Fit & Flex Muesli Nuts About Nuts : 450 g",
+        "image": "https://cdn.dmart.in/images/products/JUL120007170xx1JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "204.00",
+            "mrp": "295.00",
+            "discount": 30.85
+        },
+        "quantity": "450 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    },
+    {
+        "name": "Kellogg's Fruit Nut & Seeds Muesli : 72 g",
+        "image": "https://cdn.dmart.in/images/products/MAY120007292xx8MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "30.00",
+            "mrp": "60.00",
+            "discount": 50.0
+        },
+        "quantity": "72 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    },
+    {
+        "name": "True Elements Fruit & Nut Muesli : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/JUN120006058xx21JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "476.00",
+            "mrp": "695.00",
+            "discount": 31.51
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    },
+    {
+        "name": "Kellogg's Muesli 0% Added Sugar : 400 g",
+        "image": "https://cdn.dmart.in/images/products/FEB120007775xx12FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "195.00",
+            "mrp": "390.00",
+            "discount": 50.0
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Breakfast Cereals",
+            "sub_sub": "Muesli"
+        }
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "name": "Flying Bird Vanilla Essence : 20 ml",
+        "image": "https://cdn.dmart.in/images/products/LFLAVR20mlFlyi14xx040521_5_B.jpg",
+        "price": {
+            "selling_price": "40.00",
+            "mrp": "50.00",
+            "discount": 20.0
+        },
+        "quantity": "20 ml",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Food Essence"
+        }
+    },
+    {
+        "name": "Flying Bird Artificial Food Essence Shahi Biryani : 20 ml",
+        "image": "https://cdn.dmart.in/images/products/JUN120004037xx2JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "70.00",
+            "mrp": "90.00",
+            "discount": 22.22
+        },
+        "quantity": "20 ml",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Food Essence"
+        }
+    }
+]

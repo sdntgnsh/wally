@@ -1,0 +1,122 @@
+[
+    {
+        "name": "Dr. Oetker FunFoods Veg Mayonnaise Original : 1.1 kg",
+        "image": "https://cdn.dmart.in/images/products/JUN120001879xx2JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "183.00",
+            "mrp": "269.00",
+            "discount": 31.97
+        },
+        "quantity": "1.1 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Mayonnaise"
+        }
+    },
+    {
+        "name": "Veeba Eggless Mayonnaise : 1.1 kg",
+        "image": "https://cdn.dmart.in/images/products/AUG120004856xx2AUG23_5_B.jpg",
+        "price": {
+            "selling_price": "159.00",
+            "mrp": "289.00",
+            "discount": 44.98
+        },
+        "quantity": "1.1 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Mayonnaise"
+        }
+    },
+    {
+        "name": "Hellmann's Real Mayonnaise : 800 g",
+        "image": "https://cdn.dmart.in/images/products/LMAYONNAISE15LAmul86xx140521_5_B.jpg",
+        "price": {
+            "selling_price": "155.00",
+            "mrp": "210.00",
+            "discount": 26.19
+        },
+        "quantity": "800 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Mayonnaise"
+        }
+    },
+    {
+        "name": "Dr. Oetker FunFoods Veg Mayonnaise De'lite : 750 g",
+        "image": "https://cdn.dmart.in/images/products/APR120006206xx27APR23_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "189.00",
+            "discount": 47.62
+        },
+        "quantity": "750 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Mayonnaise"
+        }
+    },
+    {
+        "name": "Veeba Eggless Tandoori Mayonnaise : 250 g",
+        "image": "https://cdn.dmart.in/images/products/MAR120005490xx06MAR22_5_B.jpg",
+        "price": {
+            "selling_price": "69.00",
+            "mrp": "109.00",
+            "discount": 36.7
+        },
+        "quantity": "250 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Mayonnaise"
+        }
+    },
+    {
+        "name": "Dr. Oetker FunFoods Veg Mayonnaise for Burger : 250 g",
+        "image": "https://cdn.dmart.in/images/products/IMayonnaise275gFNF762xx090621_5_B.jpg",
+        "price": {
+            "selling_price": "89.00",
+            "mrp": "99.00",
+            "discount": 10.1
+        },
+        "quantity": "250 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Mayonnaise"
+        }
+    },
+    {
+        "name": "Hellmann's Real Mayonnaise : 250 gms",
+        "image": "https://cdn.dmart.in/images/products/LMAYONNAISE0064xx140521_5_B.jpg",
+        "price": {
+            "selling_price": "82.00",
+            "mrp": "90.00",
+            "discount": 8.89
+        },
+        "quantity": "250 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Mayonnaise"
+        }
+    },
+    {
+        "name": "Hellmanns Real Mayonnaise : 85 g",
+        "image": "https://cdn.dmart.in/images/products/SEP120007331xx19SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "32.00",
+            "mrp": "40.00",
+            "discount": 20.0
+        },
+        "quantity": "85 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Mayonnaise"
+        }
+    }
+]

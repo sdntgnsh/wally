@@ -1,0 +1,317 @@
+[
+    {
+        "name": "Pigeon Induction Cooktop Acer Plus - 1800 W : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/LCOOKTOP0Pige58xx280920_5_B.jpg",
+        "price": {
+            "selling_price": "1799.00",
+            "mrp": "3995.00",
+            "discount": 54.97
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Shop By Room",
+            "sub": "Kitchen",
+            "sub_sub": "Toasters & Induction Cooktops"
+        }
+    },
+    {
+        "name": "Pigeon Digital Healthifry Air Fryer (Green) 4.2 L - 1200 W : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUL180000797xx04JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "2689.00",
+            "mrp": "5995.00",
+            "discount": 55.15
+        },
+        "quantity": "1200 W",
+        "category": {
+            "main": "Shop By Room",
+            "sub": "Kitchen",
+            "sub_sub": "Toasters & Induction Cooktops"
+        }
+    },
+    {
+        "name": "Prestige Induction Cooktop PIC 16.0 Plus - 1900 W : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/LCOOKTOP1UPres2xx280920_5_B.jpg",
+        "price": {
+            "selling_price": "2298.00",
+            "mrp": "4295.00",
+            "discount": 46.5
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Shop By Room",
+            "sub": "Kitchen",
+            "sub_sub": "Toasters & Induction Cooktops"
+        }
+    },
+    {
+        "name": "Borosil Prime Grill Sandwich Maker - Grey : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP180000578xx19SEP22_5_B.jpg",
+        "price": {
+            "selling_price": "1999.00",
+            "mrp": "2590.00",
+            "discount": 22.82
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Shop By Room",
+            "sub": "Kitchen",
+            "sub_sub": "Toasters & Induction Cooktops"
+        }
+    },
+    {
+        "name": "Bombay Kookware Non-Stick Toaster Regular - Black : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP180000999xx10SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "199.00",
+            "mrp": "400.00",
+            "discount": 50.25
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Shop By Room",
+            "sub": "Kitchen",
+            "sub_sub": "Toasters & Induction Cooktops"
+        }
+    },
+    {
+        "name": "Anjali Diamond Dura Waffle Toaster : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/OCT180000582xx14OCT22_5_B.jpg",
+        "price": {
+            "selling_price": "749.00",
+            "mrp": "925.00",
+            "discount": 19.03
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Shop By Room",
+            "sub": "Kitchen",
+            "sub_sub": "Toasters & Induction Cooktops"
+        }
+    },
+    {
+        "name": "Prestige Induction Cooktop - PIC 20.0 (1600 W) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUL180000223xx26JUL22_4_B.jpg",
+        "price": {
+            "selling_price": "2195.00",
+            "mrp": "3645.00",
+            "discount": 39.78
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Shop By Room",
+            "sub": "Kitchen",
+            "sub_sub": "Toasters & Induction Cooktops"
+        }
+    },
+    {
+        "name": "Wonderchef Bellagio 2-Slice Toaster with Cover Lid - White - 800 Watt : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/OCT180001100xx15OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "1399.00",
+            "mrp": "2300.00",
+            "discount": 39.17
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Shop By Room",
+            "sub": "Kitchen",
+            "sub_sub": "Toasters & Induction Cooktops"
+        }
+    },
+    {
+        "name": "Lifelong Sandwich Maker LLSM120G - Black (750 W) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP180000939xx2SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "897.00",
+            "mrp": "1300.00",
+            "discount": 31.0
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Shop By Room",
+            "sub": "Kitchen",
+            "sub_sub": "Toasters & Induction Cooktops"
+        }
+    },
+    {
+        "name": "Kent Pop Up Toaster (Red) - 850 W : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/OCT180001109xx21OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "1400.00",
+            "mrp": "3000.00",
+            "discount": 53.33
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Shop By Room",
+            "sub": "Kitchen",
+            "sub_sub": "Toasters & Induction Cooktops"
+        }
+    },
+    {
+        "name": "Lifelong LLHFD439 Air Fryer (4.2 Litres) - 1350 W : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP180000944xx2SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "3099.00",
+            "mrp": "12499.00",
+            "discount": 75.21
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Shop By Room",
+            "sub": "Kitchen",
+            "sub_sub": "Toasters & Induction Cooktops"
+        }
+    },
+    {
+        "name": "Kent Instant Egg Boiler (Silver) - 360 W : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/OCT180001113xx21OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "999.00",
+            "mrp": "1800.00",
+            "discount": 44.5
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Shop By Room",
+            "sub": "Kitchen",
+            "sub_sub": "Toasters & Induction Cooktops"
+        }
+    },
+    {
+        "name": "Borosil Best 4in1 Air Fryer (Black) 1200 W - 2.8 L : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JAN180000603xx13JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "4899.00",
+            "mrp": "7390.00",
+            "discount": 33.71
+        },
+        "quantity": "1200 W",
+        "category": {
+            "main": "Shop By Room",
+            "sub": "Kitchen",
+            "sub_sub": "Toasters & Induction Cooktops"
+        }
+    },
+    {
+        "name": "Borosil Jumbo 4-Slice Waffle Maker - Black : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/OCT180001107xx18OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "2699.00",
+            "mrp": "4990.00",
+            "discount": 45.91
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Shop By Room",
+            "sub": "Kitchen",
+            "sub_sub": "Toasters & Induction Cooktops"
+        }
+    },
+    {
+        "name": "Wonderchef Nutri-Pot Electric Pressure Cooker - 3 L : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR180000617xx6APR23_4_B.jpg",
+        "price": {
+            "selling_price": "6299.00",
+            "mrp": "9000.00",
+            "discount": 30.01
+        },
+        "quantity": "3 L",
+        "category": {
+            "main": "Shop By Room",
+            "sub": "Kitchen",
+            "sub_sub": "Toasters & Induction Cooktops"
+        }
+    },
+    {
+        "name": "Lifelong LLIC102 Induction Cooktop - 1800 W : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP180000942xx2SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "1399.00",
+            "mrp": "4400.00",
+            "discount": 68.2
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Shop By Room",
+            "sub": "Kitchen",
+            "sub_sub": "Toasters & Induction Cooktops"
+        }
+    },
+    {
+        "name": "Wonderchef Smoky Grill Non-Stick Electric Barbeque - 1650 W : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/DEC180008274xx16DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "3999.00",
+            "mrp": "7500.00",
+            "discount": 46.68
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Shop By Room",
+            "sub": "Kitchen",
+            "sub_sub": "Toasters & Induction Cooktops"
+        }
+    },
+    {
+        "name": "Anjali Grill Toaster -(Black) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/OCT180001013xx24OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "249.00",
+            "mrp": "615.00",
+            "discount": 59.51
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Shop By Room",
+            "sub": "Kitchen",
+            "sub_sub": "Toasters & Induction Cooktops"
+        }
+    },
+    {
+        "name": "Magnus Non-Stick Optima 2-cut Sandwich Maker Gas Toaster - Black : 1 U",
+        "image": "https://cdn.dmart.in/images/products/JUN180000998xx5JUN25_5_B.jpg",
+        "price": {
+            "selling_price": "349.00",
+            "mrp": "649.00",
+            "discount": 46.22
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Shop By Room",
+            "sub": "Kitchen",
+            "sub_sub": "Toasters & Induction Cooktops"
+        }
+    },
+    {
+        "name": "Bajaj Majesty ICX 3 Induction Cooktop - 1400 W : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/KKApliancsBJJ857XX70117_1_B.jpg",
+        "price": {
+            "selling_price": "2349.00",
+            "mrp": "3410.00",
+            "discount": 31.11
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Shop By Room",
+            "sub": "Kitchen",
+            "sub_sub": "Toasters & Induction Cooktops"
+        }
+    },
+    {
+        "name": "Jaipan Electric Barbeque Grill - 2000 W : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/DEC180001232xx23DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "1999.00",
+            "mrp": "3995.00",
+            "discount": 49.96
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Shop By Room",
+            "sub": "Kitchen",
+            "sub_sub": "Toasters & Induction Cooktops"
+        }
+    }
+]

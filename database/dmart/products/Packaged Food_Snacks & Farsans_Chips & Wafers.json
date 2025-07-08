@@ -1,0 +1,632 @@
+[
+    {
+        "name": "Chheda's Yellow Banana Chips : 170 gms",
+        "image": "https://cdn.dmart.in/images/products/SEP120000411xx16SEP22_5_B.jpg",
+        "price": {
+            "selling_price": "60.00",
+            "mrp": "100.00",
+            "discount": 40.0
+        },
+        "quantity": "170 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Chheda's Golden Potato Chips - Lightly Salted : 170 gms",
+        "image": "https://cdn.dmart.in/images/products/IChipsNwafer170gCHD284XX114211126_5_B.jpg",
+        "price": {
+            "selling_price": "55.00",
+            "mrp": "90.00",
+            "discount": 38.89
+        },
+        "quantity": "170 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Lay's American Style Cream & Onion : 82 g",
+        "image": "https://cdn.dmart.in/images/products/JUN120004667xx6JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "35.00",
+            "mrp": "50.00",
+            "discount": 30.0
+        },
+        "quantity": "82 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Lay's India's Magic Masala Potato Chips : 82 g",
+        "image": "https://cdn.dmart.in/images/products/JUN120004686xx6JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "33.00",
+            "mrp": "50.00",
+            "discount": 34.0
+        },
+        "quantity": "82 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Chheda's Long Masala Banana Chips : 170 gms",
+        "image": "https://cdn.dmart.in/images/products/FEB120000600xx22FEB22_5_B.jpg",
+        "price": {
+            "selling_price": "60.00",
+            "mrp": "95.00",
+            "discount": 36.84
+        },
+        "quantity": "170 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Chheda's Salt-N-Pepper Banana Chips : 170 gms",
+        "image": "https://cdn.dmart.in/images/products/IChipsNwafer150gCHD286XX114211126_5_B.jpg",
+        "price": {
+            "selling_price": "42.00",
+            "mrp": "85.00",
+            "discount": 50.59
+        },
+        "quantity": "170 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Bingo Mad Angles Achaari Masti : 117 g",
+        "image": "https://cdn.dmart.in/images/products/NOV120004727xx15NOV23_5_B.jpg",
+        "price": {
+            "selling_price": "25.00",
+            "mrp": "50.00",
+            "discount": 50.0
+        },
+        "quantity": "117 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Bingo Chilli Sprinkled Potato Chip : 85 g",
+        "image": "https://cdn.dmart.in/images/products/FEB120002075xx25FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "25.00",
+            "mrp": "50.00",
+            "discount": 50.0
+        },
+        "quantity": "85 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Pringles Potato Chips - Sour Cream & Onion : 107 g",
+        "image": "https://cdn.dmart.in/images/products/MAY120000427xx21MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "105.00",
+            "mrp": "125.00",
+            "discount": 16.0
+        },
+        "quantity": "107 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Lay's Hot 'N' Sweet Chilli Potato Chips : 82 g",
+        "image": "https://cdn.dmart.in/images/products/JUL120007208xx12JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "35.00",
+            "mrp": "50.00",
+            "discount": 30.0
+        },
+        "quantity": "82 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Motas Potato Chips : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/KCHIPSNWAFERS200gmMOTS2XX250421216_5_B.jpg",
+        "price": {
+            "selling_price": "85.00",
+            "mrp": "100.00",
+            "discount": 15.0
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Lay's Classic Salted Potato Chips : 82 g",
+        "image": "https://cdn.dmart.in/images/products/JUN120004668xx6JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "35.00",
+            "mrp": "50.00",
+            "discount": 30.0
+        },
+        "quantity": "82 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Rajam Snacks Yellow Banana Chips : 300 gms",
+        "image": "https://cdn.dmart.in/images/products/OCT120000428xx16OCT23_5_B.jpg",
+        "price": {
+            "selling_price": "109.00",
+            "mrp": "159.00",
+            "discount": 31.45
+        },
+        "quantity": "300 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Pringles Potato Chips - Original : 107 g",
+        "image": "https://cdn.dmart.in/images/products/MAY120000850xx21MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "104.00",
+            "mrp": "125.00",
+            "discount": 16.8
+        },
+        "quantity": "107 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Chheda's Tomato Banana Chips : 170 gms",
+        "image": "https://cdn.dmart.in/images/products/FEB120000617xx22FEB22_5_B.jpg",
+        "price": {
+            "selling_price": "42.00",
+            "mrp": "85.00",
+            "discount": 50.59
+        },
+        "quantity": "170 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Balaji Cream & Onion Wafers : 135 gms",
+        "image": "https://cdn.dmart.in/images/products/APR120000612xx3APR24_5_B.jpg",
+        "price": {
+            "selling_price": "36.00",
+            "mrp": "40.00",
+            "discount": 10.0
+        },
+        "quantity": "135 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Lay's Spanish Tomato Tango Potato Chips : 82 g",
+        "image": "https://cdn.dmart.in/images/products/JUN120004669xx6JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "35.00",
+            "mrp": "50.00",
+            "discount": 30.0
+        },
+        "quantity": "82 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Balaji Wafers Masala Masti : 135 g",
+        "image": "https://cdn.dmart.in/images/products/JAN120000407xx27JAN25_5_B.jpg",
+        "price": {
+            "selling_price": "36.00",
+            "mrp": "40.00",
+            "discount": 10.0
+        },
+        "quantity": "135 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Uncle Chipps Spicy Treat : 80 g",
+        "image": "https://cdn.dmart.in/images/products/JUN120007135xx12JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "32.00",
+            "mrp": "50.00",
+            "discount": 36.0
+        },
+        "quantity": "80 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Balaji Wafers Simply Salted : 135 g",
+        "image": "https://cdn.dmart.in/images/products/APR120000408xx3APR24_5_B.jpg",
+        "price": {
+            "selling_price": "36.00",
+            "mrp": "40.00",
+            "discount": 10.0
+        },
+        "quantity": "135 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Garden Yellow Banana Chips : 140 gms",
+        "image": "https://cdn.dmart.in/images/products/KNAMKEENS150gmGRDN6XX250421107_5_B.jpg",
+        "price": {
+            "selling_price": "54.00",
+            "mrp": "99.00",
+            "discount": 45.45
+        },
+        "quantity": "140 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Pringles Potato Chips - Peri Peri : 102 gms",
+        "image": "https://cdn.dmart.in/images/products/MAY120001571xx21MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "104.00",
+            "mrp": "125.00",
+            "discount": 16.8
+        },
+        "quantity": "102 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Peppy Tomato Discs : 55 g",
+        "image": "https://cdn.dmart.in/images/products/IFarsans75gPEPY2100XX17421220_5_B.jpg",
+        "price": {
+            "selling_price": "30.00",
+            "mrp": "60.00",
+            "discount": 50.0
+        },
+        "quantity": "55 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Bingo Mad Angles Very Peri Peri : 117 g",
+        "image": "https://cdn.dmart.in/images/products/OCT120002706xx31OCT23_5_B.jpg",
+        "price": {
+            "selling_price": "25.00",
+            "mrp": "50.00",
+            "discount": 50.0
+        },
+        "quantity": "117 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Pringles Potato Chips - Pizza Flavour : 102 g",
+        "image": "https://cdn.dmart.in/images/products/MAY120001857xx21MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "104.00",
+            "mrp": "125.00",
+            "discount": 16.8
+        },
+        "quantity": "102 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Garden Potato Chips - Premium Salted : 170 gms",
+        "image": "https://cdn.dmart.in/images/products/KCHIPSNWAFERS180gmGDN12XX2204210957_5_B.jpg",
+        "price": {
+            "selling_price": "50.00",
+            "mrp": "85.00",
+            "discount": 41.18
+        },
+        "quantity": "170 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Pringles Sour Cream & Onion Flavour Potato Chips : 40 g",
+        "image": "https://cdn.dmart.in/images/products/SEP120007421xx30SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "49.00",
+            "mrp": "60.00",
+            "discount": 18.33
+        },
+        "quantity": "40 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Balaji Tomato Flavour Potato Wafers : 135 gms",
+        "image": "https://cdn.dmart.in/images/products/AUG120000720xx240821_5_B.jpg",
+        "price": {
+            "selling_price": "36.00",
+            "mrp": "40.00",
+            "discount": 10.0
+        },
+        "quantity": "135 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Pringles Original Potato Chips : 40 g",
+        "image": "https://cdn.dmart.in/images/products/SEP120007420xx30SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "49.00",
+            "mrp": "60.00",
+            "discount": 18.33
+        },
+        "quantity": "40 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Peppy Cheese Balls : 55 g",
+        "image": "https://cdn.dmart.in/images/products/IFarsans75gPEPY2098XX17421220_5_B.jpg",
+        "price": {
+            "selling_price": "30.00",
+            "mrp": "60.00",
+            "discount": 50.0
+        },
+        "quantity": "55 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Balaji Chaat Chaska Wafers : 135 g",
+        "image": "https://cdn.dmart.in/images/products/JUL120005020xx11JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "36.00",
+            "mrp": "40.00",
+            "discount": 10.0
+        },
+        "quantity": "135 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Too Yumm Smoking Hot Bhoot Chips : 82 g",
+        "image": "https://cdn.dmart.in/images/products/MAR120006968xx15MAR24_5_B.jpg",
+        "price": {
+            "selling_price": "35.00",
+            "mrp": "60.00",
+            "discount": 41.67
+        },
+        "quantity": "82 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Balaji Namkeen Masala Wheelos : 45 gms",
+        "image": "https://cdn.dmart.in/images/products/AUG120002705xx240821_5_B.jpg",
+        "price": {
+            "selling_price": "9.00",
+            "mrp": "10.00",
+            "discount": 10.0
+        },
+        "quantity": "45 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Too Yumm Style Cream & Onion Potato Chips : 82 g",
+        "image": "https://cdn.dmart.in/images/products/NOV120004961xx19NOV24_5_B.jpg",
+        "price": {
+            "selling_price": "34.00",
+            "mrp": "50.00",
+            "discount": 32.0
+        },
+        "quantity": "82 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Piknik Classic Tomato Chilli Sticks : 55 g",
+        "image": "https://cdn.dmart.in/images/products/IFarsans75gPKNK2130XX17421220_5_B.jpg",
+        "price": {
+            "selling_price": "30.00",
+            "mrp": "60.00",
+            "discount": 50.0
+        },
+        "quantity": "55 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Makino Corn Cream & Onion Munch : 150 gms",
+        "image": "https://cdn.dmart.in/images/products/AUG120006593xx3AUG23_5_B.jpg",
+        "price": {
+            "selling_price": "45.00",
+            "mrp": "70.00",
+            "discount": 35.71
+        },
+        "quantity": "150 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Biskybites Waffle Chips Milk Choco Splash : 35 g",
+        "image": "https://cdn.dmart.in/images/products/SEP120007332xx18SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "29.00",
+            "mrp": "49.00",
+            "discount": 40.82
+        },
+        "quantity": "35 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Biskybites Waffle Chips Dark Choco Splash And Sea Salt : 35 g",
+        "image": "https://cdn.dmart.in/images/products/SEP120007333xx18SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "29.00",
+            "mrp": "49.00",
+            "discount": 40.82
+        },
+        "quantity": "35 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Too Yumm Sour Cream & Onion Veggie Stix : 65 gms",
+        "image": "https://cdn.dmart.in/images/products/KNAMKEENS90gmToo6xx11721_5_B.jpg",
+        "price": {
+            "selling_price": "30.00",
+            "mrp": "40.00",
+            "discount": 25.0
+        },
+        "quantity": "65 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Wayback Baked Multigrain Chips - Tom Chi : 150 gms",
+        "image": "https://cdn.dmart.in/images/products/FEB120005274xx11FEB22_5_B.jpg",
+        "price": {
+            "selling_price": "60.00",
+            "mrp": "120.00",
+            "discount": 50.0
+        },
+        "quantity": "150 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Wayback Baked Jowar Chips - Ginger Lemon : 150 g",
+        "image": "https://cdn.dmart.in/images/products/DEC120005271xx3DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "60.00",
+            "mrp": "120.00",
+            "discount": 50.0
+        },
+        "quantity": "150 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    },
+    {
+        "name": "Wayback Baked Moong Chips - Chees N Herbs : 150 gms",
+        "image": "https://cdn.dmart.in/images/products/FEB120005276xx11FEB22_5_B.jpg",
+        "price": {
+            "selling_price": "60.00",
+            "mrp": "120.00",
+            "discount": 50.0
+        },
+        "quantity": "150 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Chips & Wafers"
+        }
+    }
+]

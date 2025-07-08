@@ -1,0 +1,92 @@
+[
+    {
+        "name": "Johnson's Cotton Buds : 75 Pieces",
+        "image": "https://cdn.dmart.in/images/products/MAY140000744xx26MAY22_5_B.jpg",
+        "price": {
+            "selling_price": "82.00",
+            "mrp": "165.00",
+            "discount": 50.3
+        },
+        "quantity": "75 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Ear Care"
+        }
+    },
+    {
+        "name": "Tulips Cotton Buds - Zipper Bag : 100 Sticks",
+        "image": "https://cdn.dmart.in/images/products/OCT140004303xx2OCT22_5_B.jpg",
+        "price": {
+            "selling_price": "27.00",
+            "mrp": "55.00",
+            "discount": 50.91
+        },
+        "quantity": "100 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Ear Care"
+        }
+    },
+    {
+        "name": "Tulips Cotton Buds - Flat Box : 200 Sticks",
+        "image": "https://cdn.dmart.in/images/products/OCT140004304xx2OCT22_5_B.jpg",
+        "price": {
+            "selling_price": "60.00",
+            "mrp": "120.00",
+            "discount": 50.0
+        },
+        "quantity": "200 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Ear Care"
+        }
+    },
+    {
+        "name": "Tulips Cotton Pads : 50 Pieces",
+        "image": "https://cdn.dmart.in/images/products/NOV140000749xx1NOV22_5_B.jpg",
+        "price": {
+            "selling_price": "49.00",
+            "mrp": "99.00",
+            "discount": 50.51
+        },
+        "quantity": "50 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Ear Care"
+        }
+    },
+    {
+        "name": "Tulips Cotton Balls : 50 Pieces",
+        "image": "https://cdn.dmart.in/images/products/DEC140000748xx18DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "32.00",
+            "mrp": "65.00",
+            "discount": 50.77
+        },
+        "quantity": "50 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Ear Care"
+        }
+    },
+    {
+        "name": "Tulips Cotton Swabs FSC Paper Sticks : 100 Sticks",
+        "image": "https://cdn.dmart.in/images/products/JAN140003693xx01JAN22_5_B.jpg",
+        "price": {
+            "selling_price": "35.00",
+            "mrp": "70.00",
+            "discount": 50.0
+        },
+        "quantity": "100 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Ear Care"
+        }
+    }
+]

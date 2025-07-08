@@ -1,0 +1,47 @@
+[
+    {
+        "name": "PeeBuddy Disposable Portable Female Urination Device : 10 Funnels",
+        "image": "https://cdn.dmart.in/images/products/DEC140004387xx16DEC22_5_B.jpg",
+        "price": {
+            "selling_price": "87.00",
+            "mrp": "175.00",
+            "discount": 50.29
+        },
+        "quantity": "10 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Personal Hygiene",
+            "sub_sub": "Intimate Wash"
+        }
+    },
+    {
+        "name": "VWash Plus Expert Intimate Hygiene : 100 ml",
+        "image": "https://cdn.dmart.in/images/products/FEB140000175xx29FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "175.00",
+            "mrp": "200.00",
+            "discount": 12.5
+        },
+        "quantity": "100 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Personal Hygiene",
+            "sub_sub": "Intimate Wash"
+        }
+    },
+    {
+        "name": "Clean And Dry Intimate Wash : 90 ml",
+        "image": "https://cdn.dmart.in/images/products/KSNTRYPAD90mlClea4XX131020_3_B.jpg",
+        "price": {
+            "selling_price": "94.00",
+            "mrp": "189.00",
+            "discount": 50.26
+        },
+        "quantity": "90 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Personal Hygiene",
+            "sub_sub": "Intimate Wash"
+        }
+    }
+]

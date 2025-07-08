@@ -1,0 +1,92 @@
+[
+    {
+        "name": "Ching's Schezwan Chutney : 590 g",
+        "image": "https://cdn.dmart.in/images/products/DEC120001409xx11DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "125.00",
+            "mrp": "180.00",
+            "discount": 30.56
+        },
+        "quantity": "590 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ketchup & Sauce",
+            "sub_sub": "Chutney"
+        }
+    },
+    {
+        "name": "Ching's Schezwan Chutney : 145 g",
+        "image": "https://cdn.dmart.in/images/products/AUG120006651xx28AUG23_5_B.jpg",
+        "price": {
+            "selling_price": "39.00",
+            "mrp": "45.00",
+            "discount": 13.33
+        },
+        "quantity": "145 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ketchup & Sauce",
+            "sub_sub": "Chutney"
+        }
+    },
+    {
+        "name": "Ruchira Special Khatti Mithhi Imli Chutney : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN120001433xx9JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "30.00",
+            "mrp": "35.00",
+            "discount": 14.29
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ketchup & Sauce",
+            "sub_sub": "Chutney"
+        }
+    },
+    {
+        "name": "Mothers Recipe Desi Schezwan Chutney : 250 gms",
+        "image": "https://cdn.dmart.in/images/products/JUL120004763xx11JUL23_5_B.jpg",
+        "price": {
+            "selling_price": "45.00",
+            "mrp": "90.00",
+            "discount": 50.0
+        },
+        "quantity": "250 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ketchup & Sauce",
+            "sub_sub": "Chutney"
+        }
+    },
+    {
+        "name": "Pravin Red Chilli Thecha Kolhapuri Style : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/PChilliSaucesPRVN2186XX240321_5_B.jpg",
+        "price": {
+            "selling_price": "29.00",
+            "mrp": "35.00",
+            "discount": 17.14
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ketchup & Sauce",
+            "sub_sub": "Chutney"
+        }
+    },
+    {
+        "name": "Ruchira Special Chaupati Pani Puri Chutney : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN120001432xx9JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "37.00",
+            "mrp": "42.00",
+            "discount": 11.9
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ketchup & Sauce",
+            "sub_sub": "Chutney"
+        }
+    }
+]

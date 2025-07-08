@@ -1,0 +1,287 @@
+[
+    {
+        "name": "Gulab Groundnut Oil : 4.55 kg",
+        "image": "https://cdn.dmart.in/images/products/JAN110001480xx20JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "849.00",
+            "mrp": "1232.00",
+            "discount": 31.09
+        },
+        "quantity": "4.55 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Groundnut Oil"
+        }
+    },
+    {
+        "name": "Dhara Filtered Groundnut Oil Pouch (1 L) : 910 g",
+        "image": "https://cdn.dmart.in/images/products/MAY110000102xx23MAY22_5_B.jpg",
+        "price": {
+            "selling_price": "180.00",
+            "mrp": "240.00",
+            "discount": 25.0
+        },
+        "quantity": "910 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Groundnut Oil"
+        }
+    },
+    {
+        "name": "Guinea Filtered Groundnut Oil (15 L) : 13.650 kg",
+        "image": "https://cdn.dmart.in/images/products/JUN110000564xx11JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "2590.00",
+            "mrp": "3700.00",
+            "discount": 30.0
+        },
+        "quantity": "13.650 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Groundnut Oil"
+        }
+    },
+    {
+        "name": "Gulab Filtered Groundnut Oil (15 L) : 13.65 kg",
+        "image": "https://cdn.dmart.in/images/products/SEP110001107xx26SEP23_5_B.jpg",
+        "price": {
+            "selling_price": "2489.00",
+            "mrp": "3587.00",
+            "discount": 30.61
+        },
+        "quantity": "13.65 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Groundnut Oil"
+        }
+    },
+    {
+        "name": "Fortune Filtered Groundnut Oil (1 L) : 870 g",
+        "image": "https://cdn.dmart.in/images/products/KGROUNDNUTOIL1LFRTN12XX200220201127_5_B.jpg",
+        "price": {
+            "selling_price": "169.00",
+            "mrp": "240.00",
+            "discount": 29.58
+        },
+        "quantity": "870 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Groundnut Oil"
+        }
+    },
+    {
+        "name": "Guinea Filtered Groundnut Oil (5 L) : 4.550 kg",
+        "image": "https://cdn.dmart.in/images/products/JUN110000103xx6JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "1075.00",
+            "mrp": "1300.00",
+            "discount": 17.31
+        },
+        "quantity": "4.550 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Groundnut Oil"
+        }
+    },
+    {
+        "name": "RRO Primio Gold Filtered Groundnut Oil : 910 g",
+        "image": "https://cdn.dmart.in/images/products/LOIL1LRRO4xx250321_5_B.jpg",
+        "price": {
+            "selling_price": "155.00",
+            "mrp": "255.00",
+            "discount": 39.22
+        },
+        "quantity": "910 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Groundnut Oil"
+        }
+    },
+    {
+        "name": "Tata Simply Better Cold Pressed Groundnut Oil : 910 g",
+        "image": "https://cdn.dmart.in/images/products/SEP110004517xx9SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "315.00",
+            "mrp": "500.00",
+            "discount": 37.0
+        },
+        "quantity": "910 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Groundnut Oil"
+        }
+    },
+    {
+        "name": "RRO Primio Refined Groundnut Oil : 13.65 kg",
+        "image": "https://cdn.dmart.in/images/products/APR110003205xx17APR25_5_B.jpg",
+        "price": {
+            "selling_price": "2549.00",
+            "mrp": "4000.00",
+            "discount": 36.27
+        },
+        "quantity": "13.65 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Groundnut Oil"
+        }
+    },
+    {
+        "name": "Gramiyaa Wood Cold Pressed Groundnut Oil (1 L) : 910 g",
+        "image": "https://cdn.dmart.in/images/products/MAY110003133xx2MAY23_5_B.jpg",
+        "price": {
+            "selling_price": "329.00",
+            "mrp": "490.00",
+            "discount": 32.86
+        },
+        "quantity": "910 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Groundnut Oil"
+        }
+    },
+    {
+        "name": "Gemini Filtered Groundnut Oil : 4.550 kg",
+        "image": "https://cdn.dmart.in/images/products/JUN110001485xx19JUN25_5_B.jpg",
+        "price": {
+            "selling_price": "885.00",
+            "mrp": "1300.00",
+            "discount": 31.92
+        },
+        "quantity": "4.55 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Groundnut Oil"
+        }
+    },
+    {
+        "name": "Guinea Lite Groundnut Oil (5 L) : 4.550 kg",
+        "image": "https://cdn.dmart.in/images/products/JUN110000100xx10JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "1065.00",
+            "mrp": "1300.00",
+            "discount": 18.08
+        },
+        "quantity": "4.550 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Groundnut Oil"
+        }
+    },
+    {
+        "name": "Gramiyaa Wood Cold Pressed Coconut Oil (500 ml) : 453 g",
+        "image": "https://cdn.dmart.in/images/products/MAY110003136xx2MAY23_5_B.jpg",
+        "price": {
+            "selling_price": "289.00",
+            "mrp": "460.00",
+            "discount": 37.17
+        },
+        "quantity": "453 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Groundnut Oil"
+        }
+    },
+    {
+        "name": "RRO Primio Gold Filtered Groundnut Oil (15 L) : 13.650 kg",
+        "image": "https://cdn.dmart.in/images/products/MAR110003204xx10MAR22_5_B.jpg",
+        "price": {
+            "selling_price": "2220.00",
+            "mrp": "3500.00",
+            "discount": 36.57
+        },
+        "quantity": "13.650 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Groundnut Oil"
+        }
+    },
+    {
+        "name": "Swadeshi Filtered Groundnut Oil Pouch : 910 g",
+        "image": "https://cdn.dmart.in/images/products/MAY110004457xx27MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "154.00",
+            "mrp": "220.00",
+            "discount": 30.0
+        },
+        "quantity": "910 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Groundnut Oil"
+        }
+    },
+    {
+        "name": "Sunny Filtered Groundnut Oil : 910 g",
+        "image": "https://cdn.dmart.in/images/products/APR110003867xx25APR25_5_B.jpg",
+        "price": {
+            "selling_price": "157.00",
+            "mrp": "195.00",
+            "discount": 19.49
+        },
+        "quantity": "910 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Groundnut Oil"
+        }
+    },
+    {
+        "name": "Gulab Cold Pressed Groundnut Oil Bottle : 1 L",
+        "image": "https://cdn.dmart.in/images/products/JUL110003483xx18JUL22_5_B.jpg",
+        "price": {
+            "selling_price": "239.00",
+            "mrp": "390.00",
+            "discount": 38.72
+        },
+        "quantity": "1 L",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Groundnut Oil"
+        }
+    },
+    {
+        "name": "Tata Simply Better Cold Pressed Groundnut Oil (5 Liter ) : 4.55 kg",
+        "image": "https://cdn.dmart.in/images/products/FEB110004867xx24FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "1549.00",
+            "mrp": "1900.00",
+            "discount": 18.47
+        },
+        "quantity": "4.55 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Groundnut Oil"
+        }
+    },
+    {
+        "name": "Apna Swadeshi Cold Pressed Groundnut Oil (1 L) : 910 g",
+        "image": "https://cdn.dmart.in/images/products/MAY110005043xx8MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "219.00",
+            "mrp": "399.00",
+            "discount": 45.11
+        },
+        "quantity": "910 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Groundnut Oil"
+        }
+    }
+]

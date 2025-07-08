@@ -1,0 +1,92 @@
+[
+    {
+        "name": "Scotch-Brite Gloves (Size - M) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JAN150004145xx19JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "119.00",
+            "mrp": "130.00",
+            "discount": 8.46
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Gloves"
+        }
+    },
+    {
+        "name": "Flocklined Household Gloves : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/DEC150003457xx12DEC22_5_B.jpg",
+        "price": {
+            "selling_price": "59.00",
+            "mrp": "75.00",
+            "discount": 21.33
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Gloves"
+        }
+    },
+    {
+        "name": "Handy Plus Household Gloves : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/LGM1U038xx300420_5_B.jpg",
+        "price": {
+            "selling_price": "59.00",
+            "mrp": "75.00",
+            "discount": 21.33
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Gloves"
+        }
+    },
+    {
+        "name": "Vaa 100% Cotton Kitchen Hand Gloves - Red Diamond : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/DEC190003447xx27DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "89.00",
+            "mrp": "150.00",
+            "discount": 40.67
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Gloves"
+        }
+    },
+    {
+        "name": "Vaa 100% Cotton Kitchen Hand Gloves - White : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/DEC190003448xx27DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "89.00",
+            "mrp": "150.00",
+            "discount": 40.67
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Gloves"
+        }
+    },
+    {
+        "name": "Vaa 100% Cotton Kitchen Hand Gloves - Black & White : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/DEC190003446xx27DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "89.00",
+            "mrp": "150.00",
+            "discount": 40.67
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Gloves"
+        }
+    }
+]

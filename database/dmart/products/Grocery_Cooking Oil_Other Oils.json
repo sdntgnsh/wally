@@ -1,0 +1,242 @@
+[
+    {
+        "name": "DMart Premia Gold Multi Source Edible Oil : 1 L",
+        "image": "https://cdn.dmart.in/images/products/FEB110003707xx20FEB23_5_B.jpg",
+        "price": {
+            "selling_price": "142.00",
+            "mrp": "160.00",
+            "discount": 11.25
+        },
+        "quantity": "1 L",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Other Oils"
+        }
+    },
+    {
+        "name": "Ruchi Gold Refined Palmolein Oil : 770 g",
+        "image": "https://cdn.dmart.in/images/products/JAN110000094xx28JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "106.00",
+            "mrp": "142.00",
+            "discount": 25.35
+        },
+        "quantity": "770 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Other Oils"
+        }
+    },
+    {
+        "name": "Gemini Refined Soyabean Oil (1 L) : 870 g",
+        "image": "https://cdn.dmart.in/images/products/SEP110000153xx20SEP23_5_B.jpg",
+        "price": {
+            "selling_price": "138.00",
+            "mrp": "165.00",
+            "discount": 16.36
+        },
+        "quantity": "870 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Other Oils"
+        }
+    },
+    {
+        "name": "Swad Refined Soyabean Oil Pouch (1 L) : 910 g",
+        "image": "https://cdn.dmart.in/images/products/JUL110001943xx21JUL23_5_B.jpg",
+        "price": {
+            "selling_price": "127.00",
+            "mrp": "160.00",
+            "discount": 20.62
+        },
+        "quantity": "910 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Other Oils"
+        }
+    },
+    {
+        "name": "Tilsona Til Oil Bottle (1 L) : 915 g",
+        "image": "https://cdn.dmart.in/images/products/ISesameOil1LTISN3440xx120521_5_B.jpg",
+        "price": {
+            "selling_price": "361.00",
+            "mrp": "435.00",
+            "discount": 17.01
+        },
+        "quantity": "915 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Other Oils"
+        }
+    },
+    {
+        "name": "RRO Til Dil Premium Til Oil Bottle (1 L) : 917 g",
+        "image": "https://cdn.dmart.in/images/products/MAR110000731xx5MAR23_5_B.jpg",
+        "price": {
+            "selling_price": "293.00",
+            "mrp": "360.00",
+            "discount": 18.61
+        },
+        "quantity": "917 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Other Oils"
+        }
+    },
+    {
+        "name": "Idhayam Gingelly Oil (1 L) : 914 g",
+        "image": "https://cdn.dmart.in/images/products/JUN110000565xx15JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "392.00",
+            "mrp": "459.00",
+            "discount": 14.6
+        },
+        "quantity": "914 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Other Oils"
+        }
+    },
+    {
+        "name": "KLF Coconad Edible Coconut Oil (1 L) : 912 g",
+        "image": "https://cdn.dmart.in/images/products/FEB110001102xx18FEB23_5_B.jpg",
+        "price": {
+            "selling_price": "399.00",
+            "mrp": "420.00",
+            "discount": 5.0
+        },
+        "quantity": "912 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Other Oils"
+        }
+    },
+    {
+        "name": "Fortune Plus Soya Health Oil : 840 g",
+        "image": "https://cdn.dmart.in/images/products/MAR110000150xx26MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "141.00",
+            "mrp": "150.00",
+            "discount": 6.0
+        },
+        "quantity": "840 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Other Oils"
+        }
+    },
+    {
+        "name": "Tata Simply Better Cold Pressed Virgin Coconut Oil : 910 g",
+        "image": "https://cdn.dmart.in/images/products/SEP110004515xx9SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "549.00",
+            "mrp": "849.00",
+            "discount": 35.34
+        },
+        "quantity": "910 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Other Oils"
+        }
+    },
+    {
+        "name": "Tata Simply Better Cold Pressed Sesame Oil : 910 g",
+        "image": "https://cdn.dmart.in/images/products/SEP110004516xx9SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "419.00",
+            "mrp": "649.00",
+            "discount": 35.44
+        },
+        "quantity": "910 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Other Oils"
+        }
+    },
+    {
+        "name": "Idhayam Sesame Oil Bottle (1 L) : 914 g",
+        "image": "https://cdn.dmart.in/images/products/JSesameOil1LIdhayam491XX9321553_5_B.jpg",
+        "price": {
+            "selling_price": "392.00",
+            "mrp": "459.00",
+            "discount": 14.6
+        },
+        "quantity": "1 L",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Other Oils"
+        }
+    },
+    {
+        "name": "Gramiyaa Wood Cold Pressed Sesame Oil (1 L) : 910 g",
+        "image": "https://cdn.dmart.in/images/products/MAY110003135xx2MAY23_5_B.jpg",
+        "price": {
+            "selling_price": "449.00",
+            "mrp": "690.00",
+            "discount": 34.93
+        },
+        "quantity": "910 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Other Oils"
+        }
+    },
+    {
+        "name": "Sunny Soya Fit Refined Soyabean Oil Pouch : 860 g",
+        "image": "https://cdn.dmart.in/images/products/MAY110001942xx29MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "127.00",
+            "mrp": "165.00",
+            "discount": 23.03
+        },
+        "quantity": "860 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Other Oils"
+        }
+    },
+    {
+        "name": "Ruchi Star Refined Soyabean Oil Pouch : 840 g",
+        "image": "https://cdn.dmart.in/images/products/FEB110001571xx17FEB23_5_B.jpg",
+        "price": {
+            "selling_price": "122.00",
+            "mrp": "172.00",
+            "discount": 29.07
+        },
+        "quantity": "840 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Other Oils"
+        }
+    },
+    {
+        "name": "Fortune Xpert Pro Immunity : 1 L",
+        "image": "https://cdn.dmart.in/images/products/APR110003438xx30APR22_5_B.jpg",
+        "price": {
+            "selling_price": "140.00",
+            "mrp": "190.00",
+            "discount": 26.32
+        },
+        "quantity": "910 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Other Oils"
+        }
+    }
+]

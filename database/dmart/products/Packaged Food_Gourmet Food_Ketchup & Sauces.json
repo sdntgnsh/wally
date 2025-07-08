@@ -1,0 +1,77 @@
+[
+    {
+        "name": "Tabasco Red Pepper Sauce : 60 ml",
+        "image": "https://cdn.dmart.in/images/products/PChilliSaucesTBSC2505XX240321_5_B.jpg",
+        "price": {
+            "selling_price": "209.00",
+            "mrp": "269.00",
+            "discount": 22.3
+        },
+        "quantity": "60 ml",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Gourmet Food",
+            "sub_sub": "Ketchup & Sauces"
+        }
+    },
+    {
+        "name": "Sriracha Hot Chili Sauce : 255 gms",
+        "image": "https://cdn.dmart.in/images/products/DEC120001111xx13DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "345.00",
+            "mrp": "465.00",
+            "discount": 25.81
+        },
+        "quantity": "255 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Gourmet Food",
+            "sub_sub": "Ketchup & Sauces"
+        }
+    },
+    {
+        "name": "Sriracha Hot Chili Sauce : 481 gms",
+        "image": "https://cdn.dmart.in/images/products/KSAUCE482gmSIAH3257xx040221_4_B.jpg",
+        "price": {
+            "selling_price": "730.00",
+            "mrp": "830.00",
+            "discount": 12.05
+        },
+        "quantity": "481 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Gourmet Food",
+            "sub_sub": "Ketchup & Sauces"
+        }
+    },
+    {
+        "name": "Veeba Salsa Tomato Sauce : 360 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN120005097xx4JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "109.00",
+            "mrp": "164.00",
+            "discount": 33.54
+        },
+        "quantity": "360 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Gourmet Food",
+            "sub_sub": "Ketchup & Sauces"
+        }
+    },
+    {
+        "name": "Tabasco Mild Green Pepper Sauce : 60 ml",
+        "image": "https://cdn.dmart.in/images/products/PChilliSaucesTBSC2503XX240321_5_B.jpg",
+        "price": {
+            "selling_price": "279.00",
+            "mrp": "349.00",
+            "discount": 20.06
+        },
+        "quantity": "60 ml",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Gourmet Food",
+            "sub_sub": "Ketchup & Sauces"
+        }
+    }
+]

@@ -1,0 +1,77 @@
+[
+    {
+        "name": "Saffola Active Oil : 850 g",
+        "image": "https://cdn.dmart.in/images/products/MAY110000160xx28MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "139.00",
+            "mrp": "197.00",
+            "discount": 29.44
+        },
+        "quantity": "850 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Blended Oil"
+        }
+    },
+    {
+        "name": "Saffola Active Oil (15 L) : 12.75 kg",
+        "image": "https://cdn.dmart.in/images/products/JUN110001094xx13JUN25_5_B.jpg",
+        "price": {
+            "selling_price": "2147.00",
+            "mrp": "2805.00",
+            "discount": 23.46
+        },
+        "quantity": "12.75 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Blended Oil"
+        }
+    },
+    {
+        "name": "Saffola Gold Multi-Source Edible Oil (3 L) : 2.73 kg",
+        "image": "https://cdn.dmart.in/images/products/JUN110003468xx12JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "499.00",
+            "mrp": "621.00",
+            "discount": 19.65
+        },
+        "quantity": "2.73 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Blended Oil"
+        }
+    },
+    {
+        "name": "Saffola Gold Oil (15 L) : 13.650 kg",
+        "image": "https://cdn.dmart.in/images/products/APR110000155xx1APR22_5_B.jpg",
+        "price": {
+            "selling_price": "2509.00",
+            "mrp": "2905.00",
+            "discount": 13.63
+        },
+        "quantity": "13.650 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Blended Oil"
+        }
+    },
+    {
+        "name": "Saffola Total Pro Heart Conscious Oil Pouch (1L) : 910 g",
+        "image": "https://cdn.dmart.in/images/products/MAR110001379xx1MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "208.00",
+            "mrp": "227.00",
+            "discount": 8.37
+        },
+        "quantity": "1 L",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Blended Oil"
+        }
+    }
+]

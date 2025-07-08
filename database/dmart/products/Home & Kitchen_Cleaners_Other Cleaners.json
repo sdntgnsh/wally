@@ -1,0 +1,242 @@
+[
+    {
+        "name": "Harpic Power Plus Toilet Cleaner - Original : 2x1 L",
+        "image": "https://cdn.dmart.in/images/products/KTOILTCLNR2LHarp2xx030621_5_B.jpg",
+        "price": {
+            "selling_price": "383.00",
+            "mrp": "430.00",
+            "discount": 10.93
+        },
+        "quantity": "2 x 1L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Cleaners",
+            "sub_sub": "Other Cleaners"
+        }
+    },
+    {
+        "name": "Harpic Bathroom Cleaner Lemon : 1 L",
+        "image": "https://cdn.dmart.in/images/products/KTOILTCLNR1LHarp2xx030621_5_B.jpg",
+        "price": {
+            "selling_price": "178.00",
+            "mrp": "219.00",
+            "discount": 18.72
+        },
+        "quantity": "1 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Cleaners",
+            "sub_sub": "Other Cleaners"
+        }
+    },
+    {
+        "name": "Harpic Bathroom Cleaner - Floral : 1 L",
+        "image": "https://cdn.dmart.in/images/products/JAN150002189xx12JAN22_5_B.jpg",
+        "price": {
+            "selling_price": "189.00",
+            "mrp": "219.00",
+            "discount": 13.7
+        },
+        "quantity": "1 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Cleaners",
+            "sub_sub": "Other Cleaners"
+        }
+    },
+    {
+        "name": "Pitambari Shining Powder : 200 g",
+        "image": "https://cdn.dmart.in/images/products/MAY150000159xx27MAY22_5_B.jpg",
+        "price": {
+            "selling_price": "35.00",
+            "mrp": "60.00",
+            "discount": 41.67
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Cleaners",
+            "sub_sub": "Other Cleaners"
+        }
+    },
+    {
+        "name": "Reflect Jugmug Metal Shining Powder : 200 g",
+        "image": "https://cdn.dmart.in/images/products/FEB150001012xx13FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "20.00",
+            "mrp": "40.00",
+            "discount": 50.0
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Cleaners",
+            "sub_sub": "Other Cleaners"
+        }
+    },
+    {
+        "name": "Pitambari Rooperi Silver Shine : 50 ml",
+        "image": "https://cdn.dmart.in/images/products/DEC150000160xx14DEC21_7_B.jpg",
+        "price": {
+            "selling_price": "85.00",
+            "mrp": "110.00",
+            "discount": 22.73
+        },
+        "quantity": "50 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Cleaners",
+            "sub_sub": "Other Cleaners"
+        }
+    },
+    {
+        "name": "Mr Muscle Kitchen Cleaner : 450 ml",
+        "image": "https://cdn.dmart.in/images/products/NOV150002186xx16NOV23_5_B.jpg",
+        "price": {
+            "selling_price": "112.00",
+            "mrp": "220.00",
+            "discount": 49.09
+        },
+        "quantity": "450 g",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Cleaners",
+            "sub_sub": "Other Cleaners"
+        }
+    },
+    {
+        "name": "Kiwi Dranex Drain Cleaner (6U X 50g): 300 g",
+        "image": "https://cdn.dmart.in/images/products/NOV150002335xx16NOV23_5_B.jpg",
+        "price": {
+            "selling_price": "150.00",
+            "mrp": "183.00",
+            "discount": 18.03
+        },
+        "quantity": "300 g",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Cleaners",
+            "sub_sub": "Other Cleaners"
+        }
+    },
+    {
+        "name": "Drenfix Drain Cleaner : 50 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN150001484xx2JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "15.00",
+            "mrp": "30.00",
+            "discount": 50.0
+        },
+        "quantity": "50 g",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Cleaners",
+            "sub_sub": "Other Cleaners"
+        }
+    },
+    {
+        "name": "Harpic Drain Xpert Powder : 45 g",
+        "image": "https://cdn.dmart.in/images/products/JUL150004330xx8JUL22_5_B.jpg",
+        "price": {
+            "selling_price": "30.00",
+            "mrp": "33.00",
+            "discount": 9.09
+        },
+        "quantity": "45 g",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Cleaners",
+            "sub_sub": "Other Cleaners"
+        }
+    },
+    {
+        "name": "Drain-it Instant Drain Cleaner : 50 gms",
+        "image": "https://cdn.dmart.in/images/products/JAN150002824xx12JAN22_5_B.jpg",
+        "price": {
+            "selling_price": "15.00",
+            "mrp": "30.00",
+            "discount": 50.0
+        },
+        "quantity": "50 g",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Cleaners",
+            "sub_sub": "Other Cleaners"
+        }
+    },
+    {
+        "name": "Sparkle Disinfectant Glass Cleaner Refill : 1 L",
+        "image": "https://cdn.dmart.in/images/products/JUN150003292xx11JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "75.00",
+            "mrp": "150.00",
+            "discount": 50.0
+        },
+        "quantity": "1 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Cleaners",
+            "sub_sub": "Other Cleaners"
+        }
+    },
+    {
+        "name": "Chamak Dhamak Shining Powder : 200 g",
+        "image": "https://cdn.dmart.in/images/products/DEC150000158xx8DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "20.00",
+            "mrp": "40.00",
+            "discount": 50.0
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Cleaners",
+            "sub_sub": "Other Cleaners"
+        }
+    },
+    {
+        "name": "Pidilite WD-40 Multiple Maintenance Spray : 170 g",
+        "image": "https://cdn.dmart.in/images/products/MAY150002003xx29MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "219.00",
+            "mrp": "260.00",
+            "discount": 15.77
+        },
+        "quantity": "170 g",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Cleaners",
+            "sub_sub": "Other Cleaners"
+        }
+    },
+    {
+        "name": "Finish Classic Power Powder Machine Dishwasher Detergent : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/AUG150004357xx25AUG22_5_B.jpg",
+        "price": {
+            "selling_price": "433.00",
+            "mrp": "466.00",
+            "discount": 7.08
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Cleaners",
+            "sub_sub": "Other Cleaners"
+        }
+    },
+    {
+        "name": "Pidilite WD-40 Multiple Maintenance Spray : 63.8 g",
+        "image": "https://cdn.dmart.in/images/products/MAY150004337xx29MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "135.00",
+            "discount": 26.67
+        },
+        "quantity": "63.8 g",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Cleaners",
+            "sub_sub": "Other Cleaners"
+        }
+    }
+]

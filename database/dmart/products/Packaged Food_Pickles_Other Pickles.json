@@ -1,0 +1,137 @@
+[
+    {
+        "name": "Nasle Shenga (Groundnut) Chutney : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/KPICKLES200gmNSLE24xx26042021_5_B.jpg",
+        "price": {
+            "selling_price": "52.00",
+            "mrp": "60.00",
+            "discount": 13.33
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pickles",
+            "sub_sub": "Other Pickles"
+        }
+    },
+    {
+        "name": "Mother's Recipe Tamarind Date Chutney : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/SEP110002962xx21SEP22_5_B.jpg",
+        "price": {
+            "selling_price": "45.00",
+            "mrp": "65.00",
+            "discount": 30.77
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pickles",
+            "sub_sub": "Other Pickles"
+        }
+    },
+    {
+        "name": "Bedekar Garlic Chutney : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN120001083xx1JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "49.00",
+            "mrp": "60.00",
+            "discount": 18.33
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pickles",
+            "sub_sub": "Other Pickles"
+        }
+    },
+    {
+        "name": "Bedekar Groundnut (Singdana) Chutney : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/FEB120001452xx6FEB22_5_B.jpg",
+        "price": {
+            "selling_price": "45.00",
+            "mrp": "55.00",
+            "discount": 18.18
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pickles",
+            "sub_sub": "Other Pickles"
+        }
+    },
+    {
+        "name": "Vaidehi Lasun Chutney : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN120001012xx4JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "24.00",
+            "mrp": "48.00",
+            "discount": 50.0
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pickles",
+            "sub_sub": "Other Pickles"
+        }
+    },
+    {
+        "name": "Homepick Masala Carrots Pickle : 250 gms",
+        "image": "https://cdn.dmart.in/images/products/APR120006402xx11APR23_5_B.jpg",
+        "price": {
+            "selling_price": "125.00",
+            "mrp": "175.00",
+            "discount": 28.57
+        },
+        "quantity": "250 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pickles",
+            "sub_sub": "Other Pickles"
+        }
+    },
+    {
+        "name": "Homepick Amba Haldi Pickled Turmeric & Mango Ginger : 250 gms",
+        "image": "https://cdn.dmart.in/images/products/APR120006399xx11APR23_5_B.jpg",
+        "price": {
+            "selling_price": "124.00",
+            "mrp": "175.00",
+            "discount": 29.14
+        },
+        "quantity": "250 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pickles",
+            "sub_sub": "Other Pickles"
+        }
+    },
+    {
+        "name": "Jain Ker Ka Achar : 400 gms",
+        "image": "https://cdn.dmart.in/images/products/MAY120003852xx25MAY22_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "200.00",
+            "discount": 50.5
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pickles",
+            "sub_sub": "Other Pickles"
+        }
+    },
+    {
+        "name": "Jain DLS Ker Sangri Pickle : 400 gms",
+        "image": "https://cdn.dmart.in/images/products/DEC120003846xx10DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "110.00",
+            "mrp": "220.00",
+            "discount": 50.0
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pickles",
+            "sub_sub": "Other Pickles"
+        }
+    }
+]

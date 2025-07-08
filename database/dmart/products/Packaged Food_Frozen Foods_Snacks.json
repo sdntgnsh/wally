@@ -1,0 +1,617 @@
+[
+    {
+        "name": "McCain French Fries : 420 g",
+        "image": "https://cdn.dmart.in/images/products/LMENFOTWR420gmMcCa6xx300421_5_B.jpg",
+        "price": {
+            "selling_price": "100.00",
+            "mrp": "125.00",
+            "discount": 20.0
+        },
+        "quantity": "420 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "McCain Aloo Tikki : 760 g",
+        "image": "https://cdn.dmart.in/images/products/OCT120001513xx25OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "175.00",
+            "mrp": "250.00",
+            "discount": 30.0
+        },
+        "quantity": "760 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "McCain Chilli Garlic Potato Bites : 700 g",
+        "image": "https://cdn.dmart.in/images/products/OCT120001517xx25OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "245.00",
+            "mrp": "270.00",
+            "discount": 9.26
+        },
+        "quantity": "700 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "Godrej Yummiez French Fries : 425 g",
+        "image": "https://cdn.dmart.in/images/products/JUN120002018xx28JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "62.00",
+            "mrp": "125.00",
+            "discount": 50.4
+        },
+        "quantity": "425 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "Switz Samosa Dough 50 Sheet : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/MAR120002032xx30MAR22_5_B.jpg",
+        "price": {
+            "selling_price": "105.00",
+            "mrp": "120.00",
+            "discount": 12.5
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "McCain Veggie Fingers : 400 gms",
+        "image": "https://cdn.dmart.in/images/products/LVEGGIEFINGERS14xx300421_5_B.jpg",
+        "price": {
+            "selling_price": "160.00",
+            "mrp": "175.00",
+            "discount": 8.57
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "McCain Smiles - Crispy Happy Potatoes : 1.25 kgs",
+        "image": "https://cdn.dmart.in/images/products/OCT120001937xx25OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "269.00",
+            "mrp": "430.00",
+            "discount": 37.44
+        },
+        "quantity": "1.25 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "McCain Variety Pack - 3 Packs Inside : 550 g",
+        "image": "https://cdn.dmart.in/images/products/LVARIETYPACK550gmMcCa8xx300421_5_B.jpg",
+        "price": {
+            "selling_price": "160.00",
+            "mrp": "175.00",
+            "discount": 8.57
+        },
+        "quantity": "550 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "McCain Veggie Burger Patty : 360 gms",
+        "image": "https://cdn.dmart.in/images/products/OCT120003809xx25OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "135.00",
+            "mrp": "150.00",
+            "discount": 10.0
+        },
+        "quantity": "360 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "McCain Potato Cheese Shotz : 400 g",
+        "image": "https://cdn.dmart.in/images/products/LBOTTLES250gmMcCa18xx300421_5_B.jpg",
+        "price": {
+            "selling_price": "238.00",
+            "mrp": "265.00",
+            "discount": 10.19
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "McCain Chilli Cheesy Nuggets : 400 g",
+        "image": "https://cdn.dmart.in/images/products/JUN120004786xx8JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "222.00",
+            "mrp": "265.00",
+            "discount": 16.23
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "ITC Master Chef Chilli Garlic Potato Shots : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/LMASALA500gmITC2xx160221_5_B.jpg",
+        "price": {
+            "selling_price": "115.00",
+            "mrp": "230.00",
+            "discount": 50.0
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "Switz Spring Roll Dough 20 Sheet : 275 gms",
+        "image": "https://cdn.dmart.in/images/products/MAR120002029xx30MAR22_5_B.jpg",
+        "price": {
+            "selling_price": "110.00",
+            "mrp": "120.00",
+            "discount": 8.33
+        },
+        "quantity": "275 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "Godrej Yummiez Crispy Veg Sticks : 320 g",
+        "image": "https://cdn.dmart.in/images/products/JUN120002845xx28JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "70.00",
+            "mrp": "140.00",
+            "discount": 50.0
+        },
+        "quantity": "320 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "ITC Master Chef Veggie Pizza Pocket : 340 gms",
+        "image": "https://cdn.dmart.in/images/products/LMASTER340gmMast8xx060520211125_5_B.jpg",
+        "price": {
+            "selling_price": "129.00",
+            "mrp": "195.00",
+            "discount": 33.85
+        },
+        "quantity": "340 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "McCain French Fries Pepper Crunch : 420 gms",
+        "image": "https://cdn.dmart.in/images/products/OCT120006521xx25OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "160.00",
+            "mrp": "175.00",
+            "discount": 8.57
+        },
+        "quantity": "420 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "Prasuma Mixed Veg Frozen Momos : 15 Pieces",
+        "image": "https://cdn.dmart.in/images/products/DEC120005131xx9DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "105.00",
+            "mrp": "210.00",
+            "discount": 50.0
+        },
+        "quantity": "15 U",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "Godrej Yummiez Veg Burger Patty : 340 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN120002851xx28JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "70.00",
+            "mrp": "140.00",
+            "discount": 50.0
+        },
+        "quantity": "340 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "Godrej Yummiez Potato Cheese Bites : 400 gms",
+        "image": "https://cdn.dmart.in/images/products/LSHVCRMS400gmGodr10xx10620_5_B.jpg",
+        "price": {
+            "selling_price": "165.00",
+            "mrp": "245.00",
+            "discount": 32.65
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "Prasuma Cheesy Spicy Veg Frozen Momos : 24 Pieces",
+        "image": "https://cdn.dmart.in/images/products/MAR120005133xx24MAR23_5_B.jpg",
+        "price": {
+            "selling_price": "255.00",
+            "mrp": "325.00",
+            "discount": 21.54
+        },
+        "quantity": "24 U",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "McCain Chilli Garlic Potato Bites : 1.24 kgs",
+        "image": "https://cdn.dmart.in/images/products/OCT120004785xx25OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "399.00",
+            "mrp": "475.00",
+            "discount": 16.0
+        },
+        "quantity": "1.24 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "Mccain Masala Fries : 375 g",
+        "image": "https://cdn.dmart.in/images/products/OCT120003811xx25OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "87.00",
+            "mrp": "175.00",
+            "discount": 50.29
+        },
+        "quantity": "375 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "Prasuma Vegetable & Paneer Frozen Momos: 24 Pieces",
+        "image": "https://cdn.dmart.in/images/products/OCT120005132xx11OCT22_5_B.jpg",
+        "price": {
+            "selling_price": "225.00",
+            "mrp": "295.00",
+            "discount": 23.73
+        },
+        "quantity": "24 U",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "McCain Crispy Onion Rings : 250 g",
+        "image": "https://cdn.dmart.in/images/products/OCT120007284xx25OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "159.00",
+            "mrp": "170.00",
+            "discount": 6.47
+        },
+        "quantity": "250 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "Godrej Yummiez Veg Masala Nuggets : 400 g",
+        "image": "https://cdn.dmart.in/images/products/LSHVCRMS400gmGodr4xx10620_5_B.jpg",
+        "price": {
+            "selling_price": "120.00",
+            "mrp": "200.00",
+            "discount": 40.0
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "ITC Master Chef Cheesy Corn Triangles : 320 gms",
+        "image": "https://cdn.dmart.in/images/products/LITCMASTER320gmITC48xx030521_5_B.jpg",
+        "price": {
+            "selling_price": "129.00",
+            "mrp": "195.00",
+            "discount": 33.85
+        },
+        "quantity": "320 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "ITC Master Chef Crispy French Fries : 420 gms",
+        "image": "https://cdn.dmart.in/images/products/MAR120003209xx19MAR23_5_B.jpg",
+        "price": {
+            "selling_price": "84.00",
+            "mrp": "120.00",
+            "discount": 30.0
+        },
+        "quantity": "420 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "Wow Corn & Cheese Momos : 20 Pieces",
+        "image": "https://cdn.dmart.in/images/products/JAN120006061xx24JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "0.00",
+            "mrp": "0.00",
+            "discount": 0.0
+        },
+        "quantity": "20 U",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "McCain Cheesy Pizza Fingers : 250 g",
+        "image": "https://cdn.dmart.in/images/products/NOV120006809xx24NOV23_5_B.jpg",
+        "price": {
+            "selling_price": "202.00",
+            "mrp": "225.00",
+            "discount": 10.22
+        },
+        "quantity": "250 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "Wow Veg Darjeeling Momos : 10 Pieces",
+        "image": "https://cdn.dmart.in/images/products/JAN120006062xx24JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "119.00",
+            "mrp": "165.00",
+            "discount": 27.88
+        },
+        "quantity": "10 U",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "Bedekar Tasty Foods Sabudana Vada : 300 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN120005669xx13JUN23_5_B.jpg",
+        "price": {
+            "selling_price": "155.00",
+            "mrp": "180.00",
+            "discount": 13.89
+        },
+        "quantity": "300 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "Goeld Vegetable Spring Roll : 240 gms",
+        "image": "https://cdn.dmart.in/images/products/OCT120005934xx18OCT22_5_B.jpg",
+        "price": {
+            "selling_price": "81.00",
+            "mrp": "105.00",
+            "discount": 22.86
+        },
+        "quantity": "240 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "Bedekar Tasty Foods Ukdiche Modak : 300 gms",
+        "image": "https://cdn.dmart.in/images/products/SEP120005668xx4SEP23_5_B.jpg",
+        "price": {
+            "selling_price": "144.00",
+            "mrp": "210.00",
+            "discount": 31.43
+        },
+        "quantity": "300 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "Godrej Yummiez Veg Cheese Fingers : 400 gms",
+        "image": "https://cdn.dmart.in/images/products/MAR120001939xx19MAR23_5_B.jpg",
+        "price": {
+            "selling_price": "180.00",
+            "mrp": "250.00",
+            "discount": 28.0
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "Prasuma Veg Spring Rolls Frozen : 6 Pieces",
+        "image": "https://cdn.dmart.in/images/products/JUL120005605xx28JUL22_5_B.jpg",
+        "price": {
+            "selling_price": "120.00",
+            "mrp": "175.00",
+            "discount": 31.43
+        },
+        "quantity": "6 U",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "Bedekar Tasty Foods Kothimbir Wadi : 300 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN120005673xx13JUN23_5_B.jpg",
+        "price": {
+            "selling_price": "145.00",
+            "mrp": "180.00",
+            "discount": 19.44
+        },
+        "quantity": "300 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "Bedekar Tasty Foods Batata Vada : 300 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN120005667xx13JUN23_5_B.jpg",
+        "price": {
+            "selling_price": "135.00",
+            "mrp": "150.00",
+            "discount": 10.0
+        },
+        "quantity": "300 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "Bedekar Tasty Foods Sabudana Khichdi : 300 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN120005670xx13JUN23_5_B.jpg",
+        "price": {
+            "selling_price": "115.00",
+            "mrp": "180.00",
+            "discount": 36.11
+        },
+        "quantity": "300 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "Prasuma Pizza Minis Veg Supreme : 180 g",
+        "image": "https://cdn.dmart.in/images/products/JAN120007710xx12JAN25_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "165.00",
+            "discount": 40.0
+        },
+        "quantity": "180 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "Prasuma Pizza Minis Paneer Tikka : 180 g",
+        "image": "https://cdn.dmart.in/images/products/JAN120007711xx12JAN25_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "165.00",
+            "discount": 40.0
+        },
+        "quantity": "180 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    },
+    {
+        "name": "Prasuma Pizza Minis Corn & Cheese : 180 g",
+        "image": "https://cdn.dmart.in/images/products/JAN120007712xx12JAN25_5_B.jpg",
+        "price": {
+            "selling_price": "69.00",
+            "mrp": "200.00",
+            "discount": 65.5
+        },
+        "quantity": "180 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Frozen Foods",
+            "sub_sub": "Snacks"
+        }
+    }
+]

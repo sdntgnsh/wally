@@ -1,0 +1,47 @@
+[
+    {
+        "name": "Daawat Brown Basmati Rice : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/JAN110000349xx8JAN25_5_B.jpg",
+        "price": {
+            "selling_price": "140.00",
+            "mrp": "175.00",
+            "discount": 20.0
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Brown Rice"
+        }
+    },
+    {
+        "name": "Devaaya Brown Rice : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/APR110003753xx28APR23_5_B.jpg",
+        "price": {
+            "selling_price": "115.00",
+            "mrp": "125.00",
+            "discount": 8.0
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Brown Rice"
+        }
+    },
+    {
+        "name": "24 Mantra Organic Sonamasuri Brown Rice : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/NOV110001004xx6NOV23_5_B.jpg",
+        "price": {
+            "selling_price": "107.00",
+            "mrp": "115.00",
+            "discount": 6.96
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Brown Rice"
+        }
+    }
+]

@@ -1,0 +1,62 @@
+[
+    {
+        "name": "Kissan Mixed Fruit Jam : 700 g",
+        "image": "https://cdn.dmart.in/images/products/FEB120000200xx29FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "190.00",
+            "mrp": "270.00",
+            "discount": 29.63
+        },
+        "quantity": "700 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Jams"
+        }
+    },
+    {
+        "name": "Mala's Jambo Mix Fruit Jam Jar : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/KJAMSNSPREADS1kgMALA3002XX2104211039_4_B.jpg",
+        "price": {
+            "selling_price": "92.00",
+            "mrp": "185.00",
+            "discount": 50.27
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Jams"
+        }
+    },
+    {
+        "name": "Mapro Mix Fruit Jam : 500 g",
+        "image": "https://cdn.dmart.in/images/products/SEP120007364xx27SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "198.00",
+            "discount": 50.0
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Jams"
+        }
+    },
+    {
+        "name": "Meal Time Mixed Fruit Jam : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/JUN120000202xx8JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "94.00",
+            "mrp": "189.00",
+            "discount": 50.26
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Jams"
+        }
+    }
+]

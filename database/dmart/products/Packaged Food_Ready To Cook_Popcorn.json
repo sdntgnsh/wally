@@ -1,0 +1,257 @@
+[
+    {
+        "name": "Act II Butter Delite Flavour Popcorn : 450 g",
+        "image": "https://cdn.dmart.in/images/products/MAY120003131xx1MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "120.00",
+            "mrp": "135.00",
+            "discount": 11.11
+        },
+        "quantity": "450 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Popcorn"
+        }
+    },
+    {
+        "name": "Act II Classic Salted Popcorn : 30 gms",
+        "image": "https://cdn.dmart.in/images/products/IPapads30gA2P22xx250521_5_B.jpg",
+        "price": {
+            "selling_price": "9.00",
+            "mrp": "10.00",
+            "discount": 10.0
+        },
+        "quantity": "30 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Popcorn"
+        }
+    },
+    {
+        "name": "4700 BC Cheese Microwave Popcorn : 94 g",
+        "image": "https://cdn.dmart.in/images/products/LPOPCORNS94gm47006xx100521_5_B.jpg",
+        "price": {
+            "selling_price": "40.00",
+            "mrp": "80.00",
+            "discount": 50.0
+        },
+        "quantity": "94 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Popcorn"
+        }
+    },
+    {
+        "name": "Act II Golden Sizzle Popcorn : 30 gms",
+        "image": "https://cdn.dmart.in/images/products/MAY120000292xx1MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "9.00",
+            "mrp": "10.00",
+            "discount": 10.0
+        },
+        "quantity": "30 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Popcorn"
+        }
+    },
+    {
+        "name": "Act II Microwave Popcorn - Butter : 99 g",
+        "image": "https://cdn.dmart.in/images/products/MAY120000293xx1MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "70.00",
+            "mrp": "80.00",
+            "discount": 12.5
+        },
+        "quantity": "99 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Popcorn"
+        }
+    },
+    {
+        "name": "Act II Butter Delite Popcorn : 70 gms",
+        "image": "https://cdn.dmart.in/images/products/MAY120000290xx1MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "32.00",
+            "mrp": "35.00",
+            "discount": 8.57
+        },
+        "quantity": "70 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Popcorn"
+        }
+    },
+    {
+        "name": "4700 BC Barbeque Microwave Popcorn : 92 g",
+        "image": "https://cdn.dmart.in/images/products/LPOPCORNS92gm47008xx100521_5_B.jpg",
+        "price": {
+            "selling_price": "40.00",
+            "mrp": "80.00",
+            "discount": 50.0
+        },
+        "quantity": "92 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Popcorn"
+        }
+    },
+    {
+        "name": "4700 BC Himalayan Salt Caramel Popcorn : 60 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV120005952xx30NOV22_5_B.jpg",
+        "price": {
+            "selling_price": "24.00",
+            "mrp": "49.00",
+            "discount": 51.02
+        },
+        "quantity": "60 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Popcorn"
+        }
+    },
+    {
+        "name": "Act II Butter Pepper Popcorn : 70 g",
+        "image": "https://cdn.dmart.in/images/products/MAY120000291xx1MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "31.00",
+            "mrp": "35.00",
+            "discount": 11.43
+        },
+        "quantity": "70 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Popcorn"
+        }
+    },
+    {
+        "name": "Act II Movie Theatre Butter Flavour Popcorn : 450 g",
+        "image": "https://cdn.dmart.in/images/products/MAY120003132xx1MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "115.00",
+            "mrp": "135.00",
+            "discount": 14.81
+        },
+        "quantity": "450 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Popcorn"
+        }
+    },
+    {
+        "name": "Act II Cheese Flavour Popcorn : 210 gms",
+        "image": "https://cdn.dmart.in/images/products/MAY120003130xx1MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "95.00",
+            "mrp": "110.00",
+            "discount": 13.64
+        },
+        "quantity": "210 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Popcorn"
+        }
+    },
+    {
+        "name": "Act II Tomato Chilli Popcorn : 59 g",
+        "image": "https://cdn.dmart.in/images/products/MAY120000295xx1MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "31.00",
+            "mrp": "33.00",
+            "discount": 6.06
+        },
+        "quantity": "59 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Popcorn"
+        }
+    },
+    {
+        "name": "Act II Microwave Popcorn - Original : 99 g",
+        "image": "https://cdn.dmart.in/images/products/MAY120000294xx1MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "72.00",
+            "mrp": "80.00",
+            "discount": 10.0
+        },
+        "quantity": "99 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Popcorn"
+        }
+    },
+    {
+        "name": "Act II Tandoori Tadka Popcorn : 70 g",
+        "image": "https://cdn.dmart.in/images/products/MAY120000289xx1MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "32.00",
+            "mrp": "35.00",
+            "discount": 8.57
+        },
+        "quantity": "70 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Popcorn"
+        }
+    },
+    {
+        "name": "4700 BC Instant Butter Popcorn : 30 g",
+        "image": "https://cdn.dmart.in/images/products/LPOPCORNS30gm47004xx8521400_5_B.jpg",
+        "price": {
+            "selling_price": "7.00",
+            "mrp": "10.00",
+            "discount": 30.0
+        },
+        "quantity": "30 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Popcorn"
+        }
+    },
+    {
+        "name": "4700 BC Instant Barbeque Popcorn : 30 g",
+        "image": "https://cdn.dmart.in/images/products/LPOPCORNS30gm47006xx8521400_5_B.jpg",
+        "price": {
+            "selling_price": "7.00",
+            "mrp": "10.00",
+            "discount": 30.0
+        },
+        "quantity": "30 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Popcorn"
+        }
+    },
+    {
+        "name": "Act II Barbeque Flavour Popcorn : 106 gms",
+        "image": "https://cdn.dmart.in/images/products/JUL120006541xx10JUL23_5_B.jpg",
+        "price": {
+            "selling_price": "77.00",
+            "mrp": "80.00",
+            "discount": 3.75
+        },
+        "quantity": "106 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Popcorn"
+        }
+    }
+]

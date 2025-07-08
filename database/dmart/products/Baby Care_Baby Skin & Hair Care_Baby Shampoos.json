@@ -1,0 +1,107 @@
+[
+    {
+        "name": "Himalaya Gentle Baby Shampoo : 400 ml",
+        "image": "https://cdn.dmart.in/images/products/FEB210000195xx19FEB22_5_B.jpg",
+        "price": {
+            "selling_price": "252.00",
+            "mrp": "400.00",
+            "discount": 37.0
+        },
+        "quantity": "400 ml",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Shampoos"
+        }
+    },
+    {
+        "name": "Cetaphil Baby Gentle Wash & Shampoo : 230 ml",
+        "image": "https://cdn.dmart.in/images/products/FEB210000613xx6FEB23_5_B.jpg",
+        "price": {
+            "selling_price": "669.00",
+            "mrp": "829.00",
+            "discount": 19.3
+        },
+        "quantity": "230 ml",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Shampoos"
+        }
+    },
+    {
+        "name": "Sebamed Baby Shampoo With Camomile : 150 ml",
+        "image": "https://cdn.dmart.in/images/products/NOV210000664xx1NOV23_5_B.jpg",
+        "price": {
+            "selling_price": "477.00",
+            "mrp": "530.00",
+            "discount": 10.0
+        },
+        "quantity": "150 ml",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Shampoos"
+        }
+    },
+    {
+        "name": "Johnson's Baby Shampoo : 500 ml",
+        "image": "https://cdn.dmart.in/images/products/IShampoos475ml4762xx290720_5_B.jpg",
+        "price": {
+            "selling_price": "475.00",
+            "mrp": "525.00",
+            "discount": 9.52
+        },
+        "quantity": "500 ml",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Shampoos"
+        }
+    },
+    {
+        "name": "Aveeno Baby Daily Moisture Wash & Shampoo : 354 ml",
+        "image": "https://cdn.dmart.in/images/products/JUL210000743xx4JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "795.00",
+            "mrp": "970.00",
+            "discount": 18.04
+        },
+        "quantity": "354 ml",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Shampoos"
+        }
+    },
+    {
+        "name": "Aveeno Baby Daily Moisture Wash & Shampoo : 100 ml",
+        "image": "https://cdn.dmart.in/images/products/JUL210000744xx4JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "288.00",
+            "mrp": "360.00",
+            "discount": 20.0
+        },
+        "quantity": "100 ml",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Shampoos"
+        }
+    },
+    {
+        "name": "Chicco Baby Moments Gentle Body Wash And Shampoo : 200 ml",
+        "image": "https://cdn.dmart.in/images/products/APR140006588xx15APR25_5_B.jpg",
+        "price": {
+            "selling_price": "279.00",
+            "mrp": "319.00",
+            "discount": 12.54
+        },
+        "quantity": "200 ml",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Shampoos"
+        }
+    }
+]

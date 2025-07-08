@@ -1,0 +1,92 @@
+[
+    {
+        "name": "Red Bull Energy Drink Pack : 6x250 ml",
+        "image": "https://cdn.dmart.in/images/products/APR130001518xx21APR23_5_B.jpg",
+        "price": {
+            "selling_price": "529.00",
+            "mrp": "700.00",
+            "discount": 24.43
+        },
+        "quantity": "6 x 250 ml",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Energy Drinks"
+        }
+    },
+    {
+        "name": "Monster Energy Drink Tin : 350 ml",
+        "image": "https://cdn.dmart.in/images/products/KENERGYDRINK350mlMONS17XX140220_5_B.jpg",
+        "price": {
+            "selling_price": "100.00",
+            "mrp": "125.00",
+            "discount": 20.0
+        },
+        "quantity": "350 ml",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Energy Drinks"
+        }
+    },
+    {
+        "name": "Rio Boom Energy Drink : 250 ml",
+        "image": "https://cdn.dmart.in/images/products/MAY130002085xx15MAY23_5_B.jpg",
+        "price": {
+            "selling_price": "25.00",
+            "mrp": "50.00",
+            "discount": 50.0
+        },
+        "quantity": "250 ml",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Energy Drinks"
+        }
+    },
+    {
+        "name": "Red Bull Sugarfree : 250 ml",
+        "image": "https://cdn.dmart.in/images/products/MAR130001516xx5MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "80.00",
+            "mrp": "125.00",
+            "discount": 36.0
+        },
+        "quantity": "250 ml",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Energy Drinks"
+        }
+    },
+    {
+        "name": "Red Bull Tropical Yellow Edition : 250 ml",
+        "image": "https://cdn.dmart.in/images/products/LENRGDRINK250mlRed4xx201220_5_B.jpg",
+        "price": {
+            "selling_price": "80.00",
+            "mrp": "125.00",
+            "discount": 36.0
+        },
+        "quantity": "250 ml",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Energy Drinks"
+        }
+    },
+    {
+        "name": "Red Bull Watermelon Flavour Energy Drink : 250 ml",
+        "image": "https://cdn.dmart.in/images/products/MAR130002512xx14MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "80.00",
+            "mrp": "125.00",
+            "discount": 36.0
+        },
+        "quantity": "250 ml",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Energy Drinks"
+        }
+    }
+]

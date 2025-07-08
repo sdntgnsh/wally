@@ -1,0 +1,152 @@
+[
+    {
+        "name": "Cetaphil Baby Daily Lotion : 400 ml",
+        "image": "https://cdn.dmart.in/images/products/FEB210000612xx6FEB23_5_B.jpg",
+        "price": {
+            "selling_price": "760.00",
+            "mrp": "950.00",
+            "discount": 20.0
+        },
+        "quantity": "400 ml",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Lotion"
+        }
+    },
+    {
+        "name": "Himalaya Baby Lotion : 400 ml",
+        "image": "https://cdn.dmart.in/images/products/MAR210000008xx14MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "230.00",
+            "mrp": "370.00",
+            "discount": 37.84
+        },
+        "quantity": "400 ml",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Lotion"
+        }
+    },
+    {
+        "name": "Himalaya Extra Soft & Gentle Baby Cream : 200 ml",
+        "image": "https://cdn.dmart.in/images/products/JUN210000194xx29JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "250.00",
+            "mrp": "310.00",
+            "discount": 19.35
+        },
+        "quantity": "200 ml",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Lotion"
+        }
+    },
+    {
+        "name": "Sebamed Baby Body Lotion With Camomile : 100 ml",
+        "image": "https://cdn.dmart.in/images/products/NOV210000661xx1NOV23_5_B.jpg",
+        "price": {
+            "selling_price": "531.00",
+            "mrp": "590.00",
+            "discount": 10.0
+        },
+        "quantity": "100 ml",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Lotion"
+        }
+    },
+    {
+        "name": "Johnson's Baby Lotion : 500 ml",
+        "image": "https://cdn.dmart.in/images/products/DEC210000009xx31DEC22_5_B.jpg",
+        "price": {
+            "selling_price": "237.00",
+            "mrp": "475.00",
+            "discount": 50.11
+        },
+        "quantity": "500 ml",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Lotion"
+        }
+    },
+    {
+        "name": "Cetaphil Baby Advanced Protection Cream : 85 g",
+        "image": "https://cdn.dmart.in/images/products/FEB210000614xx6FEB23_5_B.jpg",
+        "price": {
+            "selling_price": "545.00",
+            "mrp": "689.00",
+            "discount": 20.9
+        },
+        "quantity": "85 g",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Lotion"
+        }
+    },
+    {
+        "name": "Himalaya Baby Care Gift Pack : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAR210000332xx19MAR23_5_B.jpg",
+        "price": {
+            "selling_price": "449.00",
+            "mrp": "690.00",
+            "discount": 34.93
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Lotion"
+        }
+    },
+    {
+        "name": "Aveeno Baby Daily Moisture Lotion : 227 g",
+        "image": "https://cdn.dmart.in/images/products/JUL210000742xx4JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "825.00",
+            "mrp": "970.00",
+            "discount": 14.95
+        },
+        "quantity": "227 g",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Lotion"
+        }
+    },
+    {
+        "name": "Chicco Baby Moments Body Lotion Almond Milk & Murumuru Butter : 500 ml",
+        "image": "https://cdn.dmart.in/images/products/APR210000847xx15APR25_5_B.jpg",
+        "price": {
+            "selling_price": "590.00",
+            "mrp": "679.00",
+            "discount": 13.11
+        },
+        "quantity": "500 ml",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Lotion"
+        }
+    },
+    {
+        "name": "Himalaya Pure Cow Ghee Baby Lotion : 400 ml",
+        "image": "https://cdn.dmart.in/images/products/MAY210000851xx15MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "249.00",
+            "mrp": "450.00",
+            "discount": 44.67
+        },
+        "quantity": "400 ml",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Baby Skin & Hair Care",
+            "sub_sub": "Baby Lotion"
+        }
+    }
+]

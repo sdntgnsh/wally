@@ -1,0 +1,212 @@
+[
+    {
+        "name": "Kissan Tomato Ketchup : 1.1 kgs",
+        "image": "https://cdn.dmart.in/images/products/FEB120005170xx29FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "91.00",
+            "mrp": "150.00",
+            "discount": 39.33
+        },
+        "quantity": "1.1 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ketchup & Sauce",
+            "sub_sub": "Ketchup"
+        }
+    },
+    {
+        "name": "Home Chef Tomato Ketchup : 1.2 kgs",
+        "image": "https://cdn.dmart.in/images/products/JUN120005578xx24JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "72.00",
+            "mrp": "145.00",
+            "discount": 50.34
+        },
+        "quantity": "1.2 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ketchup & Sauce",
+            "sub_sub": "Ketchup"
+        }
+    },
+    {
+        "name": "Maggi Hot & Sweet Tomato Chilli Sauce : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/MAY120000405xx21MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "137.00",
+            "mrp": "185.00",
+            "discount": 25.95
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ketchup & Sauce",
+            "sub_sub": "Ketchup"
+        }
+    },
+    {
+        "name": "Kissan Tomato Sauce - No Onion No Garlic : 850 g",
+        "image": "https://cdn.dmart.in/images/products/NOV120004893xx23NOV22_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "130.00",
+            "discount": 23.85
+        },
+        "quantity": "850 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ketchup & Sauce",
+            "sub_sub": "Ketchup"
+        }
+    },
+    {
+        "name": "Home Chef Tomato Ketchup No Onion No Garlic : 900 g",
+        "image": "https://cdn.dmart.in/images/products/OCT120006695xx11OCT23_5_B.jpg",
+        "price": {
+            "selling_price": "60.00",
+            "mrp": "120.00",
+            "discount": 50.0
+        },
+        "quantity": "900 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ketchup & Sauce",
+            "sub_sub": "Ketchup"
+        }
+    },
+    {
+        "name": "Del Monte Tomato Ketchup : 900 g",
+        "image": "https://cdn.dmart.in/images/products/FEB120000390xx5FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "79.00",
+            "mrp": "130.00",
+            "discount": 39.23
+        },
+        "quantity": "900 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ketchup & Sauce",
+            "sub_sub": "Ketchup"
+        }
+    },
+    {
+        "name": "Maggi Rich Tomato Ketchup : 960 g",
+        "image": "https://cdn.dmart.in/images/products/JUN120000668xx7JUN23_5_B.jpg",
+        "price": {
+            "selling_price": "148.00",
+            "mrp": "170.00",
+            "discount": 12.94
+        },
+        "quantity": "960 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ketchup & Sauce",
+            "sub_sub": "Ketchup"
+        }
+    },
+    {
+        "name": "Surabhi D-Lite Tomato Ketchup No Onion No Garlic : 900 gms",
+        "image": "https://cdn.dmart.in/images/products/DEC120000672xx16DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "67.00",
+            "mrp": "135.00",
+            "discount": 50.37
+        },
+        "quantity": "900 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ketchup & Sauce",
+            "sub_sub": "Ketchup"
+        }
+    },
+    {
+        "name": "Kissan Tomato Sauce - Sweet & Spicy : 850 g",
+        "image": "https://cdn.dmart.in/images/products/May140004798xx5May25_5_B.jpg",
+        "price": {
+            "selling_price": "85.00",
+            "mrp": "140.00",
+            "discount": 39.29
+        },
+        "quantity": "850 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ketchup & Sauce",
+            "sub_sub": "Ketchup"
+        }
+    },
+    {
+        "name": "Maggi Tomato Ketchup Pichkoo : 75 g",
+        "image": "https://cdn.dmart.in/images/products/MAY120001569xx15MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "14.00",
+            "mrp": "15.00",
+            "discount": 6.67
+        },
+        "quantity": "75 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ketchup & Sauce",
+            "sub_sub": "Ketchup"
+        }
+    },
+    {
+        "name": "Del Monte Sweet & Spicy Tomato Ketchup : 900 g",
+        "image": "https://cdn.dmart.in/images/products/APR120007059xx23APR24_5_B.jpg",
+        "price": {
+            "selling_price": "67.00",
+            "mrp": "135.00",
+            "discount": 50.37
+        },
+        "quantity": "900 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ketchup & Sauce",
+            "sub_sub": "Ketchup"
+        }
+    },
+    {
+        "name": "Veeba Truly Tomato Ketchup Bottle : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/FEB120005523xx6FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "105.00",
+            "mrp": "169.00",
+            "discount": 37.87
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ketchup & Sauce",
+            "sub_sub": "Ketchup"
+        }
+    },
+    {
+        "name": "Veeba Salsa Tomato Sauce : 360 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN120005097xx4JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "109.00",
+            "mrp": "164.00",
+            "discount": 33.54
+        },
+        "quantity": "360 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ketchup & Sauce",
+            "sub_sub": "Ketchup"
+        }
+    },
+    {
+        "name": "Del Monte Tomato Ketchup Pouch : 450 g",
+        "image": "https://cdn.dmart.in/images/products/MAY120007942xx6MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "47.00",
+            "mrp": "95.00",
+            "discount": 50.53
+        },
+        "quantity": "450 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ketchup & Sauce",
+            "sub_sub": "Ketchup"
+        }
+    }
+]

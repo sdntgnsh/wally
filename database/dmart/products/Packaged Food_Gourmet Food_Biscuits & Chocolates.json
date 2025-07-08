@@ -1,0 +1,77 @@
+[
+    {
+        "name": "Didier & Frank Intense Dark 75% Dark Chocolate : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN120004756xx21JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "199.00",
+            "mrp": "399.00",
+            "discount": 50.13
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Gourmet Food",
+            "sub_sub": "Biscuits & Chocolates"
+        }
+    },
+    {
+        "name": "Lotus Biscoff Biscuit : 250 gms",
+        "image": "https://cdn.dmart.in/images/products/LCOOKIES250gmLotu22xx8521400_5_B.jpg",
+        "price": {
+            "selling_price": "240.00",
+            "mrp": "299.00",
+            "discount": 19.73
+        },
+        "quantity": "250 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Gourmet Food",
+            "sub_sub": "Biscuits & Chocolates"
+        }
+    },
+    {
+        "name": "Lindt Milk Ball Lindor : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/LSKINPROT200gmLind2xx020521_5_B.jpg",
+        "price": {
+            "selling_price": "899.00",
+            "mrp": "1199.00",
+            "discount": 25.02
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Gourmet Food",
+            "sub_sub": "Biscuits & Chocolates"
+        }
+    },
+    {
+        "name": "Lindt Excellence 85% Cocoa Dark Chocolate : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/DEC120001933xx6DEC22_5_B.jpg",
+        "price": {
+            "selling_price": "315.00",
+            "mrp": "450.00",
+            "discount": 30.0
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Gourmet Food",
+            "sub_sub": "Biscuits & Chocolates"
+        }
+    },
+    {
+        "name": "Lindt Excellence Intense Orange Dark Chocolate : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/DEC120001931xx6DEC22_5_B.jpg",
+        "price": {
+            "selling_price": "499.00",
+            "mrp": "599.00",
+            "discount": 16.69
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Gourmet Food",
+            "sub_sub": "Biscuits & Chocolates"
+        }
+    }
+]

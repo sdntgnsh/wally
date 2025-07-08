@@ -1,0 +1,572 @@
+[
+    {
+        "name": "Daawat Rozana Super Basmati Rice : 5 kgs",
+        "image": "https://cdn.dmart.in/images/products/IBasmatiRice5kgDAWT3571xx260221_5_B.jpg",
+        "price": {
+            "selling_price": "379.00",
+            "mrp": "495.00",
+            "discount": 23.43
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "India Gate Super Basmati Rice : 5 kgs",
+        "image": "https://cdn.dmart.in/images/products/JAN110000352xx14JAN25_5_B.jpg",
+        "price": {
+            "selling_price": "736.00",
+            "mrp": "1100.00",
+            "discount": 33.09
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "Daawat Devaaya Premium Rice: 5 kg",
+        "image": "https://cdn.dmart.in/images/products/JAN110000348xx4JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "465.00",
+            "mrp": "845.00",
+            "discount": 44.97
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "India Gate Pure Basmati Rice Feast Rozzana : 5 kg",
+        "image": "https://cdn.dmart.in/images/products/DEC110000343xx17DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "385.00",
+            "mrp": "585.00",
+            "discount": 34.19
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "Daawat Rozana Basmati Rice - Gold : 5 kgs",
+        "image": "https://cdn.dmart.in/images/products/KPRiceDAWT2034xx260221_5_B.jpg",
+        "price": {
+            "selling_price": "400.00",
+            "mrp": "600.00",
+            "discount": 33.33
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "Daawat Super Basmati Rice : 5 kgs",
+        "image": "https://cdn.dmart.in/images/products/IBasmatiRice5kgDAWT3574xx260221_5_B.jpg",
+        "price": {
+            "selling_price": "729.00",
+            "mrp": "995.00",
+            "discount": 26.73
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "Basmati Rice Mogra : 10 kgs",
+        "image": "https://cdn.dmart.in/images/products/MAY110001152xx23MAY22_4_B.jpg",
+        "price": {
+            "selling_price": "563.00",
+            "mrp": "750.00",
+            "discount": 24.93
+        },
+        "quantity": "10 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "Daawat Heritage Daily Feast Tukda Basmati Rice (Broken) : 5 kg",
+        "image": "https://cdn.dmart.in/images/products/JUN110001383xx26JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "325.00",
+            "mrp": "650.00",
+            "discount": 50.0
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "India Gate Mini Mogra (Broken) Basmati Rice : 10 kgs",
+        "image": "https://cdn.dmart.in/images/products/DEC110001089xx30DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "520.00",
+            "mrp": "735.00",
+            "discount": 29.25
+        },
+        "quantity": "10 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "Daawat Biryani Basmati Rice : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/KRICE1kgDaaw6xx260221_5_B.jpg",
+        "price": {
+            "selling_price": "189.00",
+            "mrp": "250.00",
+            "discount": 24.4
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "India Gate Pure Basmati Rice - Daily Delight : 5 Kgs",
+        "image": "https://cdn.dmart.in/images/products/DEC110004058xx5DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "316.00",
+            "mrp": "417.00",
+            "discount": 24.22
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "India Gate Basmati Rice - Mini Mogra-II - Kanki (Broken) : 10 kg",
+        "image": "https://cdn.dmart.in/images/products/JAN110000329xx5JAN25_5_B.jpg",
+        "price": {
+            "selling_price": "489.00",
+            "mrp": "599.00",
+            "discount": 18.36
+        },
+        "quantity": "10 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "India Gate Basmati Rice - Classic : 5 kgs",
+        "image": "https://cdn.dmart.in/images/products/JUN110000338xx14JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "1009.00",
+            "mrp": "1255.00",
+            "discount": 19.6
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "DMart Premia Basmati Rice : 5 Kg",
+        "image": "https://cdn.dmart.in/images/products/DEC110004134xx28DEC23_5_B.jpg",
+        "price": {
+            "selling_price": "466.00",
+            "mrp": "584.00",
+            "discount": 20.21
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "India Gate Basmati Rice - Mogra : 5 kgs",
+        "image": "https://cdn.dmart.in/images/products/JAN110000345xx22JAN25_5_B.jpg",
+        "price": {
+            "selling_price": "274.00",
+            "mrp": "460.00",
+            "discount": 40.43
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "Kohinoor Charminar Everyday Rice : 5 kg",
+        "image": "https://cdn.dmart.in/images/products/APR110000705xx25APR24_5_B.jpg",
+        "price": {
+            "selling_price": "255.00",
+            "mrp": "550.00",
+            "discount": 53.64
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "Basmati Rice Mini Mogra Broken : 10 kg",
+        "image": "https://cdn.dmart.in/images/products/DEC110001154xx29DEC23_5_B.jpg",
+        "price": {
+            "selling_price": "442.00",
+            "mrp": "500.00",
+            "discount": 11.6
+        },
+        "quantity": "10 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "DMart Premia Mogra Basmati Rice : 5 Kg",
+        "image": "https://cdn.dmart.in/images/products/DEC110004144xx12DEC23_5_B.jpg",
+        "price": {
+            "selling_price": "264.00",
+            "mrp": "344.00",
+            "discount": 23.26
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "India Gate Tibar Basmati Rice (Broken) : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/JUN110000356xx14JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "143.00",
+            "mrp": "157.00",
+            "discount": 8.92
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "Daawat Rozana Mini Mogra Basmati Rice (Broken) : 5 kg",
+        "image": "https://cdn.dmart.in/images/products/JUN110000746xx28JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "269.00",
+            "mrp": "360.00",
+            "discount": 25.28
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "India Gate Dubar Basmati Rice (Broken) : 5 kg",
+        "image": "https://cdn.dmart.in/images/products/DEC110000814xx23DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "650.00",
+            "mrp": "750.00",
+            "discount": 13.33
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "Basmati Rice Mini Mogra (Broken) : 10 kgs",
+        "image": "https://cdn.dmart.in/images/products/JUN110001153xx20JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "493.00",
+            "mrp": "650.00",
+            "discount": 24.15
+        },
+        "quantity": "10 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "Fortune Biryani Special Basmati Rice : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/JAN110002095xx28JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "145.00",
+            "mrp": "210.00",
+            "discount": 30.95
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "India Gate Everyday Basmati Rice : 5 kgs",
+        "image": "https://cdn.dmart.in/images/products/DEC110004014xx30DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "349.00",
+            "mrp": "480.00",
+            "discount": 27.29
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "Daawat Pulav Basmati Rice : 5 kgs",
+        "image": "https://cdn.dmart.in/images/products/LRICE5kgDaaw36xx260221_5_B.jpg",
+        "price": {
+            "selling_price": "559.00",
+            "mrp": "880.00",
+            "discount": 36.48
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "Fortune Hamesha Mini Dubar Basmati Rice (Broken) : 5 kg",
+        "image": "https://cdn.dmart.in/images/products/FEB110000771xx1FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "355.00",
+            "mrp": "465.00",
+            "discount": 23.66
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "Daawat Traditional Basmati Rice : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/IBasmatiRice1kgDAWT3576xx260221_5_B.jpg",
+        "price": {
+            "selling_price": "205.00",
+            "mrp": "250.00",
+            "discount": 18.0
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "Daawat Brown Basmati Rice : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/JAN110000349xx8JAN25_5_B.jpg",
+        "price": {
+            "selling_price": "140.00",
+            "mrp": "175.00",
+            "discount": 20.0
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "Devaaya Biryani Basmati Rice : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/MAR110003041xx19MAR23_5_B.jpg",
+        "price": {
+            "selling_price": "125.00",
+            "mrp": "250.00",
+            "discount": 50.0
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "GB Tini Basmati Rice Mini Mogra : 5 kgs",
+        "image": "https://cdn.dmart.in/images/products/DEC110004049xx24DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "235.00",
+            "mrp": "350.00",
+            "discount": 32.86
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "India Gate Basmati (Broken) Rice Mini Mogra-II : 5 kg",
+        "image": "https://cdn.dmart.in/images/products/JUN110004278xx14JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "269.00",
+            "mrp": "308.00",
+            "discount": 12.66
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "GB Evergreen Basmati Rice : 5 kgs",
+        "image": "https://cdn.dmart.in/images/products/JUN110004048xx26JUN23_5_B.jpg",
+        "price": {
+            "selling_price": "398.00",
+            "mrp": "600.00",
+            "discount": 33.67
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "GB Rozana Basmati Rice : 5 kgs",
+        "image": "https://cdn.dmart.in/images/products/JUN110004016xx13JUN23_5_B.jpg",
+        "price": {
+            "selling_price": "318.00",
+            "mrp": "400.00",
+            "discount": 20.5
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "CHIRAG GB Daily Basmati Rice Mogra : 5 kg",
+        "image": "https://cdn.dmart.in/images/products/MAR110004017xx4MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "280.00",
+            "mrp": "375.00",
+            "discount": 25.33
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "India Gate Biryani Pure Basmati Rice : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/MAR110004912xx21MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "179.00",
+            "mrp": "215.00",
+            "discount": 16.74
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "Fortune Mini Mogra Basmati Rice : 10 kg",
+        "image": "https://cdn.dmart.in/images/products/AUG110004547xx26AUG24_5_B.jpg",
+        "price": {
+            "selling_price": "499.00",
+            "mrp": "700.00",
+            "discount": 28.71
+        },
+        "quantity": "10 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "India Gate Pulav Pure Basmati Rice : 500 g",
+        "image": "https://cdn.dmart.in/images/products/APR110005007xx5APR25_5_B.jpg",
+        "price": {
+            "selling_price": "49.00",
+            "mrp": "80.00",
+            "discount": 38.75
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    },
+    {
+        "name": "Pulav Basmati Rice : 500 g",
+        "image": "https://cdn.dmart.in/images/products/MAY110005066xx30MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "49.00",
+            "mrp": "99.00",
+            "discount": 50.51
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Basmati Rice"
+        }
+    }
+]

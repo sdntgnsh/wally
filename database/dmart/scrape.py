@@ -1,6 +1,6 @@
 import json
 from concurrent.futures import ThreadPoolExecutor
-from .scrapepage import scrape_dmart_category
+from scrapepage import scrape_dmart_category
 from pathlib import Path
 import re
 

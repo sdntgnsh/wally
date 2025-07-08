@@ -1,0 +1,92 @@
+[
+    {
+        "name": "DMart Premia Moong Whole: 1 Kg",
+        "image": "https://cdn.dmart.in/images/products/OCT110004120xx23OCT23_4_B.jpg",
+        "price": {
+            "selling_price": "147.00",
+            "mrp": "192.00",
+            "discount": 23.44
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Pulses",
+            "sub_sub": "Moong"
+        }
+    },
+    {
+        "name": "DMart Premia Moong Whole Small : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/SEP110004119xx19SEP23_5_B.jpg",
+        "price": {
+            "selling_price": "64.00",
+            "mrp": "89.00",
+            "discount": 28.09
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Pulses",
+            "sub_sub": "Moong"
+        }
+    },
+    {
+        "name": "Satyam Moong Whole : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/JWholePulses500gmSTYM572xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "119.00",
+            "mrp": "142.00",
+            "discount": 16.2
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Pulses",
+            "sub_sub": "Moong"
+        }
+    },
+    {
+        "name": "DMart Premia Matki : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/FEB110004108xx3FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "106.00",
+            "mrp": "137.00",
+            "discount": 22.63
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Pulses",
+            "sub_sub": "Moong"
+        }
+    },
+    {
+        "name": "DMart Premia Vatana Black : 500 g",
+        "image": "https://cdn.dmart.in/images/products/OCT110004170xx19OCT23_5_B.jpg",
+        "price": {
+            "selling_price": "52.00",
+            "mrp": "73.00",
+            "discount": 28.77
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Pulses",
+            "sub_sub": "Moong"
+        }
+    },
+    {
+        "name": "Fortune Unpolished Moong Dal : 500 g",
+        "image": "https://cdn.dmart.in/images/products/MAR110004958xx28MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "78.00",
+            "mrp": "100.00",
+            "discount": 22.0
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Pulses",
+            "sub_sub": "Moong"
+        }
+    }
+]

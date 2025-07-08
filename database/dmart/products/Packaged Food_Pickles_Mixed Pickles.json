@@ -1,0 +1,107 @@
+[
+    {
+        "name": "Mother's Recipe Mixed Pickle Jar : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/JUN120001006xx29JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "135.00",
+            "mrp": "270.00",
+            "discount": 50.0
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pickles",
+            "sub_sub": "Mixed Pickles"
+        }
+    },
+    {
+        "name": "Ram Bandhu Mixed Pickle : 500 g",
+        "image": "https://cdn.dmart.in/images/products/DEC120007553xx18DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "65.00",
+            "mrp": "130.00",
+            "discount": 50.0
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pickles",
+            "sub_sub": "Mixed Pickles"
+        }
+    },
+    {
+        "name": "Pravin Mixed Pickle : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/IMixedPickles1kgPRVN2197XX4421516_5_B.jpg",
+        "price": {
+            "selling_price": "149.00",
+            "mrp": "250.00",
+            "discount": 40.4
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pickles",
+            "sub_sub": "Mixed Pickles"
+        }
+    },
+    {
+        "name": "Bedekar Mixed Pickle : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/MAY120002361xx25MAY22_5_B.jpg",
+        "price": {
+            "selling_price": "130.00",
+            "mrp": "260.00",
+            "discount": 50.0
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pickles",
+            "sub_sub": "Mixed Pickles"
+        }
+    },
+    {
+        "name": "Shree Siddhivinayak Mixed Pickle : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/IMixedPickles500gSDVK2326XX4421516_5_B.jpg",
+        "price": {
+            "selling_price": "85.00",
+            "mrp": "130.00",
+            "discount": 34.62
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pickles",
+            "sub_sub": "Mixed Pickles"
+        }
+    },
+    {
+        "name": "ADF Soul Mixed Pickle In Olive Oil : 275 g",
+        "image": "https://cdn.dmart.in/images/products/FEB120007770xx13FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "169.00",
+            "mrp": "249.00",
+            "discount": 32.13
+        },
+        "quantity": "275 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pickles",
+            "sub_sub": "Mixed Pickles"
+        }
+    },
+    {
+        "name": "Homepick Haldi Ka Achar 250 : g",
+        "image": "https://cdn.dmart.in/images/products/FEB120007777xx14FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "124.00",
+            "mrp": "175.00",
+            "discount": 29.14
+        },
+        "quantity": "250 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pickles",
+            "sub_sub": "Mixed Pickles"
+        }
+    }
+]

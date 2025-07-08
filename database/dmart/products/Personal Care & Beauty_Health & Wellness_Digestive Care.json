@@ -1,0 +1,302 @@
+[
+    {
+        "name": "Eno Fruit Salt Regular : 100 g",
+        "image": "https://cdn.dmart.in/images/products/JAN140000753xx20JAN22_4_B.jpg",
+        "price": {
+            "selling_price": "170.00",
+            "mrp": "185.00",
+            "discount": 8.11
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Digestive Care"
+        }
+    },
+    {
+        "name": "Sat - Isabgol Psyllium Husk Powder : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/DEC140001133xx13DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "160.00",
+            "mrp": "175.00",
+            "discount": 8.57
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Digestive Care"
+        }
+    },
+    {
+        "name": "Eno Fruit Salt Lemon Flavour : 100 g",
+        "image": "https://cdn.dmart.in/images/products/JAN140000750xx20JAN22_5_B.jpg",
+        "price": {
+            "selling_price": "169.00",
+            "mrp": "185.00",
+            "discount": 8.65
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Digestive Care"
+        }
+    },
+    {
+        "name": "Fast & Up Reload Instant Electrolytes Tablet - Lime & Lemon : 20 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP120006954xx18SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "177.00",
+            "mrp": "295.00",
+            "discount": 40.0
+        },
+        "quantity": "20 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Digestive Care"
+        }
+    },
+    {
+        "name": "Fast & Up Reload Instant Electrolytes Tablet - Orange : 20 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP120006955xx18SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "177.00",
+            "mrp": "295.00",
+            "discount": 40.0
+        },
+        "quantity": "20 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Digestive Care"
+        }
+    },
+    {
+        "name": "Dabur Hajmola Anardana : 120 Tablets",
+        "image": "https://cdn.dmart.in/images/products/JUN140000754xx14JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "63.00",
+            "mrp": "70.00",
+            "discount": 10.0
+        },
+        "quantity": "120 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Digestive Care"
+        }
+    },
+    {
+        "name": "Dabur Hajmola Regular : 120 Tablets",
+        "image": "https://cdn.dmart.in/images/products/JUN140000756xx14JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "63.00",
+            "mrp": "70.00",
+            "discount": 10.0
+        },
+        "quantity": "120 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Digestive Care"
+        }
+    },
+    {
+        "name": "Dabur Hajmola Imli : 120 Tablets",
+        "image": "https://cdn.dmart.in/images/products/JUN140000755xx14JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "63.00",
+            "mrp": "70.00",
+            "discount": 10.0
+        },
+        "quantity": "120 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Digestive Care"
+        }
+    },
+    {
+        "name": "Zandu Pancharishta Digestive Tonic : 450 ml",
+        "image": "https://cdn.dmart.in/images/products/KDIGECARE450mlEmam44xx280421_5_B.jpg",
+        "price": {
+            "selling_price": "140.00",
+            "mrp": "155.00",
+            "discount": 9.68
+        },
+        "quantity": "450 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Digestive Care"
+        }
+    },
+    {
+        "name": "Hawaban Harde Goli : 90 gms",
+        "image": "https://cdn.dmart.in/images/products/DEC140000960xx10DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "95.00",
+            "mrp": "110.00",
+            "discount": 13.64
+        },
+        "quantity": "90 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Digestive Care"
+        }
+    },
+    {
+        "name": "Kayam Churna : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/DEC140000961xx10DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "100.00",
+            "mrp": "115.00",
+            "discount": 13.04
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Digestive Care"
+        }
+    },
+    {
+        "name": "Hamdard Safi Natural Blood Purifier : 500 ml",
+        "image": "https://cdn.dmart.in/images/products/DEC140000966xx10DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "225.00",
+            "mrp": "250.00",
+            "discount": 10.0
+        },
+        "quantity": "500 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Digestive Care"
+        }
+    },
+    {
+        "name": "Eno Chewy Bites Tablet - Lemon Flavour : 10 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR140005610xx26APR24_5_B.jpg",
+        "price": {
+            "selling_price": "62.00",
+            "mrp": "70.00",
+            "discount": 11.43
+        },
+        "quantity": "10 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Digestive Care"
+        }
+    },
+    {
+        "name": "Eno Chewy Bites Tablet - Orange Flavour : 10 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR140005609xx26APR24_5_B.jpg",
+        "price": {
+            "selling_price": "60.00",
+            "mrp": "70.00",
+            "discount": 14.29
+        },
+        "quantity": "10 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Digestive Care"
+        }
+    },
+    {
+        "name": "Dabur Pudin Hara Liquid : 30 ml",
+        "image": "https://cdn.dmart.in/images/products/KDigestCare30mlPDHA1830xx220621_5_B.jpg",
+        "price": {
+            "selling_price": "47.00",
+            "mrp": "60.00",
+            "discount": 21.67
+        },
+        "quantity": "30 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Digestive Care"
+        }
+    },
+    {
+        "name": "Swad Digestive Drops : 60 Unit",
+        "image": "https://cdn.dmart.in/images/products/JAN140005391xx16JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "120.00",
+            "discount": 17.5
+        },
+        "quantity": "60 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Digestive Care"
+        }
+    },
+    {
+        "name": "Woodward's Gripe Water : 130 ml",
+        "image": "https://cdn.dmart.in/images/products/MAR140001092xx19MAR23_5_B.jpg",
+        "price": {
+            "selling_price": "49.00",
+            "mrp": "60.00",
+            "discount": 18.33
+        },
+        "quantity": "130 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Digestive Care"
+        }
+    },
+    {
+        "name": "Gas-O-Fast Active Jeera Gas Relief : 30 gms",
+        "image": "https://cdn.dmart.in/images/products/MAR140003708xx14MAR22_5_B.jpg",
+        "price": {
+            "selling_price": "45.00",
+            "mrp": "60.00",
+            "discount": 25.0
+        },
+        "quantity": "30 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Digestive Care"
+        }
+    },
+    {
+        "name": "Safi Syurp : 200 ml",
+        "image": "https://cdn.dmart.in/images/products/JAN140001776xx28JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "120.00",
+            "discount": 17.5
+        },
+        "quantity": "200 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Digestive Care"
+        }
+    },
+    {
+        "name": "Manforce Epic Thunder Vibrating Ring : 1 U",
+        "image": "https://cdn.dmart.in/images/products/APR140006631xx25APR25_5_B.jpg",
+        "price": {
+            "selling_price": "600.00",
+            "mrp": "799.00",
+            "discount": 24.91
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Digestive Care"
+        }
+    }
+]

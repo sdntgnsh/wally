@@ -1,0 +1,362 @@
+[
+    {
+        "name": "Epigamia Low Fat Greek Yogurt Natural : 85 gms",
+        "image": "https://cdn.dmart.in/images/products/JAN130000479xx5JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "45.00",
+            "mrp": "60.00",
+            "discount": 25.0
+        },
+        "quantity": "85 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Dairy",
+            "sub_sub": "Curd"
+        }
+    },
+    {
+        "name": "Epigamia Low Fat Greek Yogurt Wild Raspberry : 85 gms",
+        "image": "https://cdn.dmart.in/images/products/JAN130000478xx5JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "44.00",
+            "mrp": "60.00",
+            "discount": 26.67
+        },
+        "quantity": "85 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Dairy",
+            "sub_sub": "Curd"
+        }
+    },
+    {
+        "name": "Epigamia Low Fat Greek Yogurt Blueberry : 85 gms",
+        "image": "https://cdn.dmart.in/images/products/JAN130000483xx5JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "45.00",
+            "mrp": "60.00",
+            "discount": 25.0
+        },
+        "quantity": "85 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Dairy",
+            "sub_sub": "Curd"
+        }
+    },
+    {
+        "name": "Milky Mist Fruit Yogurt Blueberry : 100 g",
+        "image": "https://cdn.dmart.in/images/products/APR130001197xx5APR22_5_B.jpg",
+        "price": {
+            "selling_price": "25.00",
+            "mrp": "30.00",
+            "discount": 16.67
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Dairy",
+            "sub_sub": "Curd"
+        }
+    },
+    {
+        "name": "Epigamia Greek Yogurt Smoothie - Strawberry : 180 ml",
+        "image": "https://cdn.dmart.in/images/products/DEC130001202xx27DEC22_5_B.jpg",
+        "price": {
+            "selling_price": "65.00",
+            "mrp": "80.00",
+            "discount": 18.75
+        },
+        "quantity": "180 ml",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Dairy",
+            "sub_sub": "Curd"
+        }
+    },
+    {
+        "name": "Epigamia Low Fat Greek Yogurt Strawberry : 85 gms",
+        "image": "https://cdn.dmart.in/images/products/JAN130000481xx5JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "45.00",
+            "mrp": "60.00",
+            "discount": 25.0
+        },
+        "quantity": "85 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Dairy",
+            "sub_sub": "Curd"
+        }
+    },
+    {
+        "name": "Milky Mist Fruit Yogurt Strawberry : 100 g",
+        "image": "https://cdn.dmart.in/images/products/APR130001196xx12APR22_5_B.jpg",
+        "price": {
+            "selling_price": "25.00",
+            "mrp": "30.00",
+            "discount": 16.67
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Dairy",
+            "sub_sub": "Curd"
+        }
+    },
+    {
+        "name": "Milky Mist Mango Fruit Yogurt : 100 g",
+        "image": "https://cdn.dmart.in/images/products/APR130001199xx5APR22_5_B.jpg",
+        "price": {
+            "selling_price": "25.00",
+            "mrp": "30.00",
+            "discount": 16.67
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Dairy",
+            "sub_sub": "Curd"
+        }
+    },
+    {
+        "name": "Epigamia Low Fat Greek Yogurt Alphonso Mango : 85 g",
+        "image": "https://cdn.dmart.in/images/products/JAN130000552xx28JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "45.00",
+            "mrp": "60.00",
+            "discount": 25.0
+        },
+        "quantity": "85 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Dairy",
+            "sub_sub": "Curd"
+        }
+    },
+    {
+        "name": "Milky Mist Curd : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/APR130001191xx5APR22_5_B.jpg",
+        "price": {
+            "selling_price": "79.00",
+            "mrp": "120.00",
+            "discount": 34.17
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Dairy",
+            "sub_sub": "Curd"
+        }
+    },
+    {
+        "name": "Govind Dahi Pouch : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/MAR130001991xx17MAR23_5_B.jpg",
+        "price": {
+            "selling_price": "69.00",
+            "mrp": "80.00",
+            "discount": 13.75
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Dairy",
+            "sub_sub": "Curd"
+        }
+    },
+    {
+        "name": "Chitale Dahi Pouch : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/DEC130000729xx30DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "79.00",
+            "mrp": "86.00",
+            "discount": 8.14
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Dairy",
+            "sub_sub": "Curd"
+        }
+    },
+    {
+        "name": "Milky Mist Pro Biotic Curd : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/DEC130002411xx27DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "79.00",
+            "mrp": "120.00",
+            "discount": 34.17
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Dairy",
+            "sub_sub": "Curd"
+        }
+    },
+    {
+        "name": "Chitale Dahi : 400 gms",
+        "image": "https://cdn.dmart.in/images/products/LDAHI400gmChit2xx310521_5_B.jpg",
+        "price": {
+            "selling_price": "55.00",
+            "mrp": "60.00",
+            "discount": 8.33
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Dairy",
+            "sub_sub": "Curd"
+        }
+    },
+    {
+        "name": "Amul Masti Dahi : 400 gms",
+        "image": "https://cdn.dmart.in/images/products/MAY130000452xx3MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "45.00",
+            "mrp": "47.00",
+            "discount": 4.26
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Dairy",
+            "sub_sub": "Curd"
+        }
+    },
+    {
+        "name": "Chitale Dahi Pouch : 400 g",
+        "image": "https://cdn.dmart.in/images/products/DEC130002001xx30DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "34.00",
+            "mrp": "37.00",
+            "discount": 8.11
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Dairy",
+            "sub_sub": "Curd"
+        }
+    },
+    {
+        "name": "Amul Premium Dahi : 400 gms",
+        "image": "https://cdn.dmart.in/images/products/APR130000451xx14APR25_5_B.jpg",
+        "price": {
+            "selling_price": "51.00",
+            "mrp": "65.00",
+            "discount": 21.54
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Dairy",
+            "sub_sub": "Curd"
+        }
+    },
+    {
+        "name": "Prabhat Dairy Cup Dahi : 400 gms",
+        "image": "https://cdn.dmart.in/images/products/DEC130001511xx18DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "39.00",
+            "mrp": "80.00",
+            "discount": 51.25
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Dairy",
+            "sub_sub": "Curd"
+        }
+    },
+    {
+        "name": "Epigamia Artisanal Mishti Doi : 80 gms",
+        "image": "https://cdn.dmart.in/images/products/DEC130000563xx9DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "27.00",
+            "mrp": "35.00",
+            "discount": 22.86
+        },
+        "quantity": "80 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Dairy",
+            "sub_sub": "Curd"
+        }
+    },
+    {
+        "name": "ID Creamy Thick Curd Dahi : 400 g",
+        "image": "https://cdn.dmart.in/images/products/APR130002550xx15APR25_5_B.jpg",
+        "price": {
+            "selling_price": "45.00",
+            "mrp": "50.00",
+            "discount": 10.0
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Dairy",
+            "sub_sub": "Curd"
+        }
+    },
+    {
+        "name": "Mother Dairy Classic Curd : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/KDAHI1kgMoth2xx22319_1_B.jpg",
+        "price": {
+            "selling_price": "74.00",
+            "mrp": "82.00",
+            "discount": 9.76
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Dairy",
+            "sub_sub": "Curd"
+        }
+    },
+    {
+        "name": "Mother Dairy Mishti Doi : 400 gms",
+        "image": "https://cdn.dmart.in/images/products/MAY130000553xx26MAY22_5_B.jpg",
+        "price": {
+            "selling_price": "69.00",
+            "mrp": "75.00",
+            "discount": 8.0
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Dairy",
+            "sub_sub": "Curd"
+        }
+    },
+    {
+        "name": "Mother Dairy Classic Dahi : 400 gms",
+        "image": "https://cdn.dmart.in/images/products/FEB130000594xx24FEB23_5_B.jpg",
+        "price": {
+            "selling_price": "45.00",
+            "mrp": "50.00",
+            "discount": 10.0
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Dairy",
+            "sub_sub": "Curd"
+        }
+    },
+    {
+        "name": "Mother Dairy Mishti Doi : 80 g",
+        "image": "https://cdn.dmart.in/images/products/JUL130000592xx5JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "18.00",
+            "mrp": "20.00",
+            "discount": 10.0
+        },
+        "quantity": "80 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Dairy",
+            "sub_sub": "Curd"
+        }
+    }
+]

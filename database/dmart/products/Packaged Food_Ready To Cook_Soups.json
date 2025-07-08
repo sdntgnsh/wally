@@ -1,0 +1,272 @@
+[
+    {
+        "name": "Knorr Instant Tomato Chatpata Cup A Soup : 13.5 g",
+        "image": "https://cdn.dmart.in/images/products/DEC120000344xx31DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "9.00",
+            "mrp": "10.00",
+            "discount": 10.0
+        },
+        "quantity": "13.5 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Soups"
+        }
+    },
+    {
+        "name": "Knorr Manchow Veg Cup-A-Soup : 11 g",
+        "image": "https://cdn.dmart.in/images/products/DEC120000341xx5DEC22_5_B.jpg",
+        "price": {
+            "selling_price": "9.00",
+            "mrp": "10.00",
+            "discount": 10.0
+        },
+        "quantity": "11 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Soups"
+        }
+    },
+    {
+        "name": "Knorr Thick Tomato Soup : 51 g",
+        "image": "https://cdn.dmart.in/images/products/FEB120000339xx29FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "48.00",
+            "mrp": "65.00",
+            "discount": 26.15
+        },
+        "quantity": "51 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Soups"
+        }
+    },
+    {
+        "name": "Knorr Hot & Sour Veg Soup : 41 g",
+        "image": "https://cdn.dmart.in/images/products/AUG120000340xx20AUG22_5_B.jpg",
+        "price": {
+            "selling_price": "48.00",
+            "mrp": "65.00",
+            "discount": 26.15
+        },
+        "quantity": "41 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Soups"
+        }
+    },
+    {
+        "name": "Knorr Sweet Corn Veg Cup-A-Soup : 9.5 g",
+        "image": "https://cdn.dmart.in/images/products/DEC120000343xx5DEC22_5_B.jpg",
+        "price": {
+            "selling_price": "9.00",
+            "mrp": "10.00",
+            "discount": 10.0
+        },
+        "quantity": "9.5 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Soups"
+        }
+    },
+    {
+        "name": "Knorr International Hong Kong Manchow Noodle Soup : 44 g",
+        "image": "https://cdn.dmart.in/images/products/DEC120000335xx31DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "55.00",
+            "mrp": "75.00",
+            "discount": 26.67
+        },
+        "quantity": "44 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Soups"
+        }
+    },
+    {
+        "name": "Knorr Chicken Delite Soup : 42 g",
+        "image": "https://cdn.dmart.in/images/products/AUG120000337xx14AUG24_5_B.jpg",
+        "price": {
+            "selling_price": "55.00",
+            "mrp": "70.00",
+            "discount": 21.43
+        },
+        "quantity": "42 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Soups"
+        }
+    },
+    {
+        "name": "Knorr Mixed Vegetable Soup : 40 g",
+        "image": "https://cdn.dmart.in/images/products/DEC120000342xx31DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "53.00",
+            "mrp": "65.00",
+            "discount": 18.46
+        },
+        "quantity": "40 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Soups"
+        }
+    },
+    {
+        "name": "Knorr Hot & Sour Veg Cup-A-Soup : 10.5 g",
+        "image": "https://cdn.dmart.in/images/products/DEC120000515xx6DEC22_5_B.jpg",
+        "price": {
+            "selling_price": "9.00",
+            "mrp": "10.00",
+            "discount": 10.0
+        },
+        "quantity": "10.5 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Soups"
+        }
+    },
+    {
+        "name": "Ching's Manchow Soup : 12 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV120000635xx21NOV22_4_B.jpg",
+        "price": {
+            "selling_price": "8.00",
+            "mrp": "10.00",
+            "discount": 20.0
+        },
+        "quantity": "12 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Soups"
+        }
+    },
+    {
+        "name": "Knorr Mixed Vegetable Cup-A-Soup : 9.5 g",
+        "image": "https://cdn.dmart.in/images/products/NOV120000514xx14NOV22_5_B.jpg",
+        "price": {
+            "selling_price": "9.00",
+            "mrp": "10.00",
+            "discount": 10.0
+        },
+        "quantity": "9.5 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Soups"
+        }
+    },
+    {
+        "name": "Knorr International Cream of Broccoli Soup : 50 g",
+        "image": "https://cdn.dmart.in/images/products/JUN120007151xx24JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "55.00",
+            "mrp": "75.00",
+            "discount": 26.67
+        },
+        "quantity": "50 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Soups"
+        }
+    },
+    {
+        "name": "Knorr International Mexican Tomato Corn Soup : 50 g",
+        "image": "https://cdn.dmart.in/images/products/JUL120000516xx26JUL22_5_B.jpg",
+        "price": {
+            "selling_price": "65.00",
+            "mrp": "75.00",
+            "discount": 13.33
+        },
+        "quantity": "50 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Soups"
+        }
+    },
+    {
+        "name": "Knorr International Shanghai Hot & Sour Chicken Soup : 36 gms",
+        "image": "https://cdn.dmart.in/images/products/AUG120000334xx14AUG24_5_B.jpg",
+        "price": {
+            "selling_price": "55.00",
+            "mrp": "75.00",
+            "discount": 26.67
+        },
+        "quantity": "36 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Soups"
+        }
+    },
+    {
+        "name": "Ching's Hot & Sour Instant Soup : 55 g",
+        "image": "https://cdn.dmart.in/images/products/KSOUPS55gmCHG2981xx250521_4_B.jpg",
+        "price": {
+            "selling_price": "30.00",
+            "mrp": "60.00",
+            "discount": 50.0
+        },
+        "quantity": "55 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Soups"
+        }
+    },
+    {
+        "name": "Ching's Tomato Instant Soup : 55 g",
+        "image": "https://cdn.dmart.in/images/products/JUN120000736xx16JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "35.00",
+            "mrp": "60.00",
+            "discount": 41.67
+        },
+        "quantity": "55 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Soups"
+        }
+    },
+    {
+        "name": "Ching's Sweet Corn Veg Instant Soup : 55 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN120000739xx16JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "45.00",
+            "mrp": "60.00",
+            "discount": 25.0
+        },
+        "quantity": "55 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Soups"
+        }
+    },
+    {
+        "name": "Ching's Mix Veg Instant Soup : 55 g",
+        "image": "https://cdn.dmart.in/images/products/NOV120000737xx24NOV22_5_B.jpg",
+        "price": {
+            "selling_price": "30.00",
+            "mrp": "60.00",
+            "discount": 50.0
+        },
+        "quantity": "55 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Ready To Cook",
+            "sub_sub": "Soups"
+        }
+    }
+]

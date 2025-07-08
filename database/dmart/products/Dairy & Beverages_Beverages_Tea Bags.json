@@ -1,0 +1,227 @@
+[
+    {
+        "name": "Tetley Green Tea Lemon & Honey : 100 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/JUN130000560xx4JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "441.00",
+            "mrp": "675.00",
+            "discount": 34.67
+        },
+        "quantity": "100 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea Bags"
+        }
+    },
+    {
+        "name": "Girnar Detox Desi Kahwa Green Tea : 50 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/LSKINPROT125gmGirn2xx110521_3_B.jpg",
+        "price": {
+            "selling_price": "450.00",
+            "mrp": "490.00",
+            "discount": 8.16
+        },
+        "quantity": "50 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea Bags"
+        }
+    },
+    {
+        "name": "Lipton Green Tea Honey Lemon : 100 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/FEB130000501xx29FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "625.00",
+            "mrp": "675.00",
+            "discount": 7.41
+        },
+        "quantity": "100 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea Bags"
+        }
+    },
+    {
+        "name": "Tetley Green Tea Ginger Mint & Lemon : 100 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/JUN130000654xx4JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "549.00",
+            "mrp": "675.00",
+            "discount": 18.67
+        },
+        "quantity": "100 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea Bags"
+        }
+    },
+    {
+        "name": "Lipton Green Tea - Clear & Light: 25 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/FEB130000204xx29FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "155.00",
+            "mrp": "180.00",
+            "discount": 13.89
+        },
+        "quantity": "25 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea Bags"
+        }
+    },
+    {
+        "name": "Lipton Green Tea - Lemon Zest : 25 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/FEB130000193xx29FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "165.00",
+            "mrp": "180.00",
+            "discount": 8.33
+        },
+        "quantity": "25 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea Bags"
+        }
+    },
+    {
+        "name": "Organic India Tulsi Green Tea - Lemon Ginger : 25 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/DEC130000491xx11DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "205.00",
+            "mrp": "225.00",
+            "discount": 8.89
+        },
+        "quantity": "25 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea Bags"
+        }
+    },
+    {
+        "name": "Organic India Tulsi Detox Kahwa : 25 Unit",
+        "image": "https://cdn.dmart.in/images/products/JAN130002430xx27JAN25_5_B.jpg",
+        "price": {
+            "selling_price": "165.00",
+            "mrp": "225.00",
+            "discount": 26.67
+        },
+        "quantity": "25 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea Bags"
+        }
+    },
+    {
+        "name": "Tea Country Tulsi Green Tea : 25 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/MAY130001557xx29MAY23_5_B.jpg",
+        "price": {
+            "selling_price": "65.00",
+            "mrp": "130.00",
+            "discount": 50.0
+        },
+        "quantity": "25 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea Bags"
+        }
+    },
+    {
+        "name": "Twinings Origins Darjeeling Tea : 25 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/KTEABAGS25UTWNG75XX211020201553_5_B.jpg",
+        "price": {
+            "selling_price": "279.00",
+            "mrp": "345.00",
+            "discount": 19.13
+        },
+        "quantity": "25 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea Bags"
+        }
+    },
+    {
+        "name": "Tea Culture Of The World Soothing Chamomile Exotic Tea : 16 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/NOV130001786xx27NOV23_5_B.jpg",
+        "price": {
+            "selling_price": "210.00",
+            "mrp": "349.00",
+            "discount": 39.83
+        },
+        "quantity": "16 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea Bags"
+        }
+    },
+    {
+        "name": "Tea Culture Of The World Moroccan Mint Exotic Tea : 16 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/NOV130001790xx27NOV23_5_B.jpg",
+        "price": {
+            "selling_price": "175.00",
+            "mrp": "299.00",
+            "discount": 41.47
+        },
+        "quantity": "16 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea Bags"
+        }
+    },
+    {
+        "name": "Tea Culture Of The World Tulsi Ritual Exotic Tea : 16 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/NOV130001784xx27NOV23_5_B.jpg",
+        "price": {
+            "selling_price": "159.00",
+            "mrp": "249.00",
+            "discount": 36.14
+        },
+        "quantity": "16 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea Bags"
+        }
+    },
+    {
+        "name": "Tea Culture Of The World Kashmiri Kahwa Exotic Tea : 16 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/NOV130001787xx27NOV23_5_B.jpg",
+        "price": {
+            "selling_price": "219.00",
+            "mrp": "349.00",
+            "discount": 37.25
+        },
+        "quantity": "16 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea Bags"
+        }
+    },
+    {
+        "name": "Tea Culture Of The World Flowery Bouquet Exotic Tea : 16 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/NOV130001785xx27NOV23_5_B.jpg",
+        "price": {
+            "selling_price": "175.00",
+            "mrp": "249.00",
+            "discount": 29.72
+        },
+        "quantity": "16 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea Bags"
+        }
+    }
+]

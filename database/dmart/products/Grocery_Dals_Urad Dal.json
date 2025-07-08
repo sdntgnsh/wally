@@ -1,0 +1,137 @@
+[
+    {
+        "name": "DMart Premia Udid (Urad) Dal : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/OCT110004165xx31OCT23_3_B.jpg",
+        "price": {
+            "selling_price": "150.00",
+            "mrp": "196.00",
+            "discount": 23.47
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dals",
+            "sub_sub": "Urad Dal"
+        }
+    },
+    {
+        "name": "DMart Swaad Urad Dal : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/FEB110004837xx14FEB25_4_B.jpg",
+        "price": {
+            "selling_price": "116.00",
+            "mrp": "151.00",
+            "discount": 23.18
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dals",
+            "sub_sub": "Urad Dal"
+        }
+    },
+    {
+        "name": "Tata Sampann Urad Dal : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/JUN110000916xx30JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "167.00",
+            "mrp": "230.00",
+            "discount": 27.39
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dals",
+            "sub_sub": "Urad Dal"
+        }
+    },
+    {
+        "name": "DMart Premia Udid (Urad) Dal Chilti : 500 g",
+        "image": "https://cdn.dmart.in/images/products/SEP110004164xx19SEP23_4_B.jpg",
+        "price": {
+            "selling_price": "70.00",
+            "mrp": "98.00",
+            "discount": 28.57
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dals",
+            "sub_sub": "Urad Dal"
+        }
+    },
+    {
+        "name": "DMart Premia Urad Dal Premium : 500 g",
+        "image": "https://cdn.dmart.in/images/products/JAN110004168xx24JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "85.00",
+            "mrp": "119.00",
+            "discount": 28.57
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dals",
+            "sub_sub": "Urad Dal"
+        }
+    },
+    {
+        "name": "Satyam Udid (Urad) Dal : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/IUradDal500gmSTYM3245xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "126.00",
+            "mrp": "136.00",
+            "discount": 7.35
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dals",
+            "sub_sub": "Urad Dal"
+        }
+    },
+    {
+        "name": "Organic Tattva Urad Dal Whole White : 500 g",
+        "image": "https://cdn.dmart.in/images/products/JUN110001372xx9JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "142.00",
+            "mrp": "175.00",
+            "discount": 18.86
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dals",
+            "sub_sub": "Urad Dal"
+        }
+    },
+    {
+        "name": "Tata Sampann Organic Unpolished Urad Dal : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN110003200xx4JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "119.00",
+            "mrp": "150.00",
+            "discount": 20.67
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dals",
+            "sub_sub": "Urad Dal"
+        }
+    },
+    {
+        "name": "Organic Tattva Urad Dal White Split : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN110001371xx9JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "135.00",
+            "mrp": "170.00",
+            "discount": 20.59
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dals",
+            "sub_sub": "Urad Dal"
+        }
+    }
+]

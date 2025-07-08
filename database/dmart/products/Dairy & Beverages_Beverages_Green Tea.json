@@ -1,0 +1,287 @@
+[
+    {
+        "name": "Tetley Green Tea Lemon & Honey : 100 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/JUN130000560xx4JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "441.00",
+            "mrp": "675.00",
+            "discount": 34.67
+        },
+        "quantity": "100 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Green Tea"
+        }
+    },
+    {
+        "name": "Lipton Green Tea Honey Lemon : 100 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/FEB130000501xx29FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "625.00",
+            "mrp": "675.00",
+            "discount": 7.41
+        },
+        "quantity": "100 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Green Tea"
+        }
+    },
+    {
+        "name": "Tea Country Original Green Tea : 25 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/MAY130000613xx29MAY23_5_B.jpg",
+        "price": {
+            "selling_price": "65.00",
+            "mrp": "130.00",
+            "discount": 50.0
+        },
+        "quantity": "25 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Green Tea"
+        }
+    },
+    {
+        "name": "Tea Country Honey & Lemon Green Tea : 25 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/MAY130000614xx29MAY23_5_B.jpg",
+        "price": {
+            "selling_price": "65.00",
+            "mrp": "130.00",
+            "discount": 50.0
+        },
+        "quantity": "25 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Green Tea"
+        }
+    },
+    {
+        "name": "Tetley Green Tea Ginger Mint & Lemon : 100 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/JUN130000654xx4JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "549.00",
+            "mrp": "675.00",
+            "discount": 18.67
+        },
+        "quantity": "100 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Green Tea"
+        }
+    },
+    {
+        "name": "Lipton Pure & Light Green Tea : 250 g",
+        "image": "https://cdn.dmart.in/images/products/JUN130000210xx11JUN25_5_B.jpg",
+        "price": {
+            "selling_price": "379.00",
+            "mrp": "410.00",
+            "discount": 7.56
+        },
+        "quantity": "250 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Green Tea"
+        }
+    },
+    {
+        "name": "Lipton Green Tea - Clear & Light: 25 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/FEB130000204xx29FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "155.00",
+            "mrp": "180.00",
+            "discount": 13.89
+        },
+        "quantity": "25 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Green Tea"
+        }
+    },
+    {
+        "name": "Lipton Green Tea - Lemon Zest : 25 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/FEB130000193xx29FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "165.00",
+            "mrp": "180.00",
+            "discount": 8.33
+        },
+        "quantity": "25 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Green Tea"
+        }
+    },
+    {
+        "name": "Tetley Long Leaf Green Tea Powder : 250 g",
+        "image": "https://cdn.dmart.in/images/products/DEC130000195xx11DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "329.00",
+            "mrp": "399.00",
+            "discount": 17.54
+        },
+        "quantity": "250 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Green Tea"
+        }
+    },
+    {
+        "name": "Tetley Classic Immune Green Tea : 100 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/JUN130000638xx4JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "509.00",
+            "mrp": "675.00",
+            "discount": 24.59
+        },
+        "quantity": "100 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Green Tea"
+        }
+    },
+    {
+        "name": "Organic India Tulsi Green Tea - Lemon Ginger : 25 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/DEC130000491xx11DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "205.00",
+            "mrp": "225.00",
+            "discount": 8.89
+        },
+        "quantity": "25 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Green Tea"
+        }
+    },
+    {
+        "name": "Organic Tulsi Ginger Turmeric : 25 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/JUN130001313xx10JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "215.00",
+            "mrp": "245.00",
+            "discount": 12.24
+        },
+        "quantity": "25 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Green Tea"
+        }
+    },
+    {
+        "name": "Twinings Pure Green Tea : 100 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/JUN130001478xx4JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "859.00",
+            "mrp": "1110.00",
+            "discount": 22.61
+        },
+        "quantity": "100 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Green Tea"
+        }
+    },
+    {
+        "name": "TGL Co. Mogo Mogo Green Tea : 16 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/APR130001840xx15APR22_5_B.jpg",
+        "price": {
+            "selling_price": "425.00",
+            "mrp": "549.00",
+            "discount": 22.59
+        },
+        "quantity": "16 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Green Tea"
+        }
+    },
+    {
+        "name": "Twinings Green Tea & Lemon : 100 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/JUN130001477xx4JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "915.00",
+            "mrp": "1110.00",
+            "discount": 17.57
+        },
+        "quantity": "100 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Green Tea"
+        }
+    },
+    {
+        "name": "Twinings Green Tea Lemon & Honey : 100 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/JUN130001479xx4JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "950.00",
+            "mrp": "1050.00",
+            "discount": 9.52
+        },
+        "quantity": "100 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Green Tea"
+        }
+    },
+    {
+        "name": "TGL Co. Kashmiri Kahwa Green Tea : 16 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/APR130001841xx15APR22_5_B.jpg",
+        "price": {
+            "selling_price": "339.00",
+            "mrp": "449.00",
+            "discount": 24.5
+        },
+        "quantity": "16 U",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Green Tea"
+        }
+    },
+    {
+        "name": "Raw Pressery Iced Green Tea Lemon : 250 ml",
+        "image": "https://cdn.dmart.in/images/products/DEC130002402xx18DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "45.00",
+            "mrp": "60.00",
+            "discount": 25.0
+        },
+        "quantity": "250 ml",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Green Tea"
+        }
+    },
+    {
+        "name": "Raw Pressery Iced Green Tea Peach : 250 ml",
+        "image": "https://cdn.dmart.in/images/products/DEC130002401xx18DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "50.00",
+            "mrp": "60.00",
+            "discount": 16.67
+        },
+        "quantity": "250 ml",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Green Tea"
+        }
+    }
+]

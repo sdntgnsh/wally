@@ -1,0 +1,107 @@
+[
+    {
+        "name": "Nutraj Dried Figs (Anjeer) : 500 g",
+        "image": "https://cdn.dmart.in/images/products/APR110003446xx1APR23_5_B.jpg",
+        "price": {
+            "selling_price": "679.00",
+            "mrp": "1149.00",
+            "discount": 40.91
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Anjeer"
+        }
+    },
+    {
+        "name": "DMart Premia Dried Figs (Anjeer) : 500 g",
+        "image": "https://cdn.dmart.in/images/products/OCT110004664xx11NOV24_5_B.jpg",
+        "price": {
+            "selling_price": "745.00",
+            "mrp": "966.00",
+            "discount": 22.88
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Anjeer"
+        }
+    },
+    {
+        "name": "Nutraj Dried Anjeer : 250 g",
+        "image": "https://cdn.dmart.in/images/products/FEB110003445xx16FEB23_5_B.jpg",
+        "price": {
+            "selling_price": "339.00",
+            "mrp": "499.00",
+            "discount": 32.06
+        },
+        "quantity": "250 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Anjeer"
+        }
+    },
+    {
+        "name": "Prov Select Figs Anjeer : 200 g",
+        "image": "https://cdn.dmart.in/images/products/JAN110004594xx7JAN25_5_B.jpg",
+        "price": {
+            "selling_price": "289.00",
+            "mrp": "475.00",
+            "discount": 39.16
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Anjeer"
+        }
+    },
+    {
+        "name": "Healthy Crunch Anjeer (Figs) : 250 g",
+        "image": "https://cdn.dmart.in/images/products/MAR110003182xx19MAR23_5_B.jpg",
+        "price": {
+            "selling_price": "339.00",
+            "mrp": "375.00",
+            "discount": 9.6
+        },
+        "quantity": "250 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Anjeer"
+        }
+    },
+    {
+        "name": "KMK Anjeer (Figs) : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/OCT110001311xx12OCT22_5_B.jpg",
+        "price": {
+            "selling_price": "315.00",
+            "mrp": "429.00",
+            "discount": 26.57
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Anjeer"
+        }
+    },
+    {
+        "name": "Prov Select Figs Anjeer : 400 g",
+        "image": "https://cdn.dmart.in/images/products/APR110005020xx18APR25_5_B.jpg",
+        "price": {
+            "selling_price": "499.00",
+            "mrp": "899.00",
+            "discount": 44.49
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Anjeer"
+        }
+    }
+]

@@ -1,0 +1,542 @@
+[
+    {
+        "name": "Colgate Ultra Soft Sensitive Toothbrush: 4 Units",
+        "image": "https://cdn.dmart.in/images/products/JUL140001078xx4JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "145.00",
+            "mrp": "170.00",
+            "discount": 14.71
+        },
+        "quantity": "4 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "OralDent Deep Clean Sensitive Toothbrush : 4 Units",
+        "image": "https://cdn.dmart.in/images/products/OCT140004130xx29OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "65.00",
+            "mrp": "99.00",
+            "discount": 34.34
+        },
+        "quantity": "4 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Sensodyne Sensitive Soft Toothbrush : 4 Pieces",
+        "image": "https://cdn.dmart.in/images/products/SEP140001394xx3SEP22_5_B.jpg",
+        "price": {
+            "selling_price": "125.00",
+            "mrp": "180.00",
+            "discount": 30.56
+        },
+        "quantity": "4 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Oral-B Cavity Defence Soft Toothbrush : 6 Units",
+        "image": "https://cdn.dmart.in/images/products/SEP140001259xx18SEP22_5_B.jpg",
+        "price": {
+            "selling_price": "109.00",
+            "mrp": "135.00",
+            "discount": 19.26
+        },
+        "quantity": "6 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Oral-B Gum Care Medium Toothbrush : 2 Unit",
+        "image": "https://cdn.dmart.in/images/products/DEC140000659xx06DEC23_5_B.jpg",
+        "price": {
+            "selling_price": "159.00",
+            "mrp": "190.00",
+            "discount": 16.32
+        },
+        "quantity": "2 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Colgate Zigzag Medium Toothbrush: 6 Units",
+        "image": "https://cdn.dmart.in/images/products/JUL140001268xx4JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "117.00",
+            "mrp": "135.00",
+            "discount": 13.33
+        },
+        "quantity": "6 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Colgate Gentle Enamel Ultra Soft Toothbrush : 2 Units",
+        "image": "https://cdn.dmart.in/images/products/JUL140003196xx4JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "255.00",
+            "mrp": "320.00",
+            "discount": 20.31
+        },
+        "quantity": "2 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Sensodyne Soft Toothbrush : 2 Units",
+        "image": "https://cdn.dmart.in/images/products/SEP140000664xx3SEP22_5_B.jpg",
+        "price": {
+            "selling_price": "109.00",
+            "mrp": "140.00",
+            "discount": 22.14
+        },
+        "quantity": "2 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Colgate Slim Soft Charcoal Toothbrush: 2 Units",
+        "image": "https://cdn.dmart.in/images/products/JUL140001457xx4JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "160.00",
+            "mrp": "220.00",
+            "discount": 27.27
+        },
+        "quantity": "2 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Colgate Gentle Ultrafoam Ultra Soft Toothbrush : 2 Units",
+        "image": "https://cdn.dmart.in/images/products/JUL140005105xx4JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "199.00",
+            "mrp": "299.00",
+            "discount": 33.44
+        },
+        "quantity": "2 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Oral-B Sensitive Care Extra Soft Toothbrush : 5 U",
+        "image": "https://cdn.dmart.in/images/products/NOV140001795xx07NOV22_5_B.jpg",
+        "price": {
+            "selling_price": "109.00",
+            "mrp": "135.00",
+            "discount": 19.26
+        },
+        "quantity": "5 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Colgate Zig Zag Charcoal Medium Toothbrush: 4 Units",
+        "image": "https://cdn.dmart.in/images/products/JUL140001556xx4JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "89.00",
+            "mrp": "120.00",
+            "discount": 25.83
+        },
+        "quantity": "4 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Colgate Zigzag Soft Toothbrush: 6 Units",
+        "image": "https://cdn.dmart.in/images/products/JUL140001267xx4JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "117.00",
+            "mrp": "135.00",
+            "discount": 13.33
+        },
+        "quantity": "6 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Oral-B Sensitive & Gums Pro Clean Toothbrush : 4 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUL140000969xx9JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "125.00",
+            "mrp": "160.00",
+            "discount": 21.88
+        },
+        "quantity": "4 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Oral-B Pro Health Gum Care Soft Toothbrush : 2 Unit",
+        "image": "https://cdn.dmart.in/images/products/DEC140000658xx06DEC23_5_B.jpg",
+        "price": {
+            "selling_price": "159.00",
+            "mrp": "190.00",
+            "discount": 16.32
+        },
+        "quantity": "2 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Colgate Visible White Ultra Soft Toothbrush : 2 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUL140005631xx4JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "185.00",
+            "mrp": "275.00",
+            "discount": 32.73
+        },
+        "quantity": "2 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Oraldent Deep Clean Toothbrush : 6 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140005657xx3JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "66.00",
+            "mrp": "90.00",
+            "discount": 26.67
+        },
+        "quantity": "6 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Oral-B Kids 2+ Years Toothbrush : 3 Unit",
+        "image": "https://cdn.dmart.in/images/products/LTOTHBRSH3UOral44xx210621_5_B.jpg",
+        "price": {
+            "selling_price": "49.00",
+            "mrp": "60.00",
+            "discount": 18.33
+        },
+        "quantity": "3 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Oraldent Kids Toothbrush (2+ Years) : 3 Units",
+        "image": "https://cdn.dmart.in/images/products/JUN140005059xx20JUN23_5_B.jpg",
+        "price": {
+            "selling_price": "40.00",
+            "mrp": "60.00",
+            "discount": 33.33
+        },
+        "quantity": "3 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Oraldent Deep Clean Medium Toothbrush : 4 Units",
+        "image": "https://cdn.dmart.in/images/products/OCT140001867xx29OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "45.00",
+            "mrp": "64.00",
+            "discount": 29.69
+        },
+        "quantity": "4 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Caresmith Spark One Electric Toothbrush - White : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/AUG140005849xx12AUG24_5_B.jpg",
+        "price": {
+            "selling_price": "359.00",
+            "mrp": "1100.00",
+            "discount": 67.36
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Colgate Kids Barbie Extra Soft Toothbrush (5+ Years) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUL140000646xx4JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "54.00",
+            "mrp": "89.00",
+            "discount": 39.33
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Oral Dent Kids Toothbrush (5+ Years) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JAN140001515xx16JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "30.00",
+            "mrp": "39.00",
+            "discount": 23.08
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Oral-B Cavity Defense 123 Black Medium Toothbrush : 4 Units",
+        "image": "https://cdn.dmart.in/images/products/DEC140001260xx06DEC23_5_B.jpg",
+        "price": {
+            "selling_price": "105.00",
+            "mrp": "120.00",
+            "discount": 12.5
+        },
+        "quantity": "4 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Colgate Kids Superhero Extra Soft Toothbrush (5+ Years) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUL140000647xx4JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "54.00",
+            "mrp": "89.00",
+            "discount": 39.33
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Oraldent Deep Clean Soft Toothbrush : 4 Units",
+        "image": "https://cdn.dmart.in/images/products/OCT140001265xx29OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "45.00",
+            "mrp": "64.00",
+            "discount": 29.69
+        },
+        "quantity": "4 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Oral Dent Bamboo Toothbrush : 2 Units",
+        "image": "https://cdn.dmart.in/images/products/DEC140003664xx25DEC23_5_B.jpg",
+        "price": {
+            "selling_price": "70.00",
+            "mrp": "99.00",
+            "discount": 29.29
+        },
+        "quantity": "2 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "BECO Bamboo Toothbrush : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/FEB140004570xx24FEB23_5_B.jpg",
+        "price": {
+            "selling_price": "45.00",
+            "mrp": "90.00",
+            "discount": 50.0
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Oraldent Regular Toothbrush : 1 U",
+        "image": "https://cdn.dmart.in/images/products/JAN140003011xx19JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "10.00",
+            "mrp": "18.00",
+            "discount": 44.44
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Colgate Extra Soft Kids Toothbrush : 3 Units",
+        "image": "https://cdn.dmart.in/images/products/JUL140002114xx4JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "65.00",
+            "mrp": "70.00",
+            "discount": 7.14
+        },
+        "quantity": "3 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Perfora Electric Toothbrush Dark Night : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/AUG140005867xx12AUG24_5_B.jpg",
+        "price": {
+            "selling_price": "524.00",
+            "mrp": "749.00",
+            "discount": 30.04
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Perfora Electric Toothbrush Lilac Lavender : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/AUG140005866xx12AUG24_5_B.jpg",
+        "price": {
+            "selling_price": "519.00",
+            "mrp": "749.00",
+            "discount": 30.71
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Oral-B Sensitive & Gums Precision Clean Toothbrush : 4 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140002258xx9JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "139.00",
+            "mrp": "170.00",
+            "discount": 18.24
+        },
+        "quantity": "4 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Vega Care One Electric Tooth Brush (VETB-02) - Black : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/DEC140006081xx18DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "449.00",
+            "mrp": "799.00",
+            "discount": 43.8
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Caresmith Spark Junior Kids Battery Toothbrush (Blue) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/DEC180001220xx23DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "369.00",
+            "mrp": "1100.00",
+            "discount": 66.45
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    },
+    {
+        "name": "Caresmith Spark One Battery Powered Toothbrush (Blue) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/DEC180001216xx23DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "349.00",
+            "mrp": "1100.00",
+            "discount": 68.27
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Oral Care",
+            "sub_sub": "Toothbrushes"
+        }
+    }
+]

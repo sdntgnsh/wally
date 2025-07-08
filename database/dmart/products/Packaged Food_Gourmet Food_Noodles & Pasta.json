@@ -1,0 +1,47 @@
+[
+    {
+        "name": "Barilla Penne Rigate : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/LPASTA500gmBari26xx211220_5_B.jpg",
+        "price": {
+            "selling_price": "278.00",
+            "mrp": "329.00",
+            "discount": 15.5
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Gourmet Food",
+            "sub_sub": "Noodles & Pasta"
+        }
+    },
+    {
+        "name": "Barilla Farfalle : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/LPASTA500gmBari9xx9521_5_B.jpg",
+        "price": {
+            "selling_price": "259.00",
+            "mrp": "329.00",
+            "discount": 21.28
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Gourmet Food",
+            "sub_sub": "Noodles & Pasta"
+        }
+    },
+    {
+        "name": "Barilla Fusilli Pasta : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/LPASTA500gmBari2xx8521400_5_B.jpg",
+        "price": {
+            "selling_price": "264.00",
+            "mrp": "329.00",
+            "discount": 19.76
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Gourmet Food",
+            "sub_sub": "Noodles & Pasta"
+        }
+    }
+]

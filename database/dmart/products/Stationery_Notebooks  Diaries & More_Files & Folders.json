@@ -1,0 +1,527 @@
+[
+    {
+        "name": "Executive Folder Full Case Size - 12 Pockets : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/LFILEFOLDER1U04xx260321_5_B.jpg",
+        "price": {
+            "selling_price": "199.00",
+            "mrp": "290.00",
+            "discount": 31.38
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "ECCOS Premier File Folder A4 Size (Warm Grey) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR230001041xx11APR25_5_B.jpg",
+        "price": {
+            "selling_price": "149.00",
+            "mrp": "195.00",
+            "discount": 23.59
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "SPS Button File Folder FC Size (Transparent) - 5 Pieces : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAR230000951xx9MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "199.00",
+            "mrp": "350.00",
+            "discount": 43.14
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "SPS Aristocrat File Folder (Grey) 24 Pocket : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAR230000949xx9MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "299.00",
+            "mrp": "490.00",
+            "discount": 38.98
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "SPS Button File Folder FC Size (Multicolour) - 5 Pieces : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAR230000950xx9MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "199.00",
+            "mrp": "350.00",
+            "discount": 43.14
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "SPS Card Holder (Black) 480 Pockets : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAR230000948xx10MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "119.00",
+            "mrp": "190.00",
+            "discount": 37.37
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "SPS Currency And Coin Album 420 Pockets : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAR230000958xx9MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "379.00",
+            "mrp": "500.00",
+            "discount": 24.2
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "SPS Dotted Button File Folder A4 Size (Multicolour) - 5 Pieces : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAR230000952xx9MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "189.00",
+            "mrp": "300.00",
+            "discount": 37.0
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "SPS Expanding File Folder FC Size (Black) 13 Pocket : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAR230000944xx9MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "179.00",
+            "mrp": "290.00",
+            "discount": 38.28
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "SPS Expanding File Folder FC Size (Grey) 13 Pocket : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAR230000945xx9MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "179.00",
+            "mrp": "290.00",
+            "discount": 38.28
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "SPS L Folder A4 Size (Transparent) - 20 Pieces : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAR230000955xx9MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "109.00",
+            "mrp": "200.00",
+            "discount": 45.5
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "SPS Ring Binder File Folder A4 Size (Blue) - 4 Pieces : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAR230000953xx9MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "229.00",
+            "mrp": "400.00",
+            "discount": 42.75
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "SPS Ring Binder File Folder A4 Size (Grey) - 4 Pieces : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAR230000954xx9MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "229.00",
+            "mrp": "400.00",
+            "discount": 42.75
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "SPS Sheet Protector A4 Size (100 Micron) - 50 Pieces : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAR230000946xx9MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "160.00",
+            "discount": 38.12
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "SPS Sheet Protector A4 Size (200 Micron) - 25 Pieces : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAR230000947xx9MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "109.00",
+            "mrp": "190.00",
+            "discount": 42.63
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "SPS Strip File Folder A4 Size (Multicolour) - 10 Pieces : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAR230000957xx9MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "109.00",
+            "mrp": "200.00",
+            "discount": 45.5
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "SPS Strip File Folder A4 Size (Transparent) - 10 Pieces : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAR230000956xx9MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "109.00",
+            "mrp": "200.00",
+            "discount": 45.5
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "ECCOS Premier File Folder A4 Size (French Grey) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR230001042xx11APR25_5_B.jpg",
+        "price": {
+            "selling_price": "149.00",
+            "mrp": "195.00",
+            "discount": 23.59
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "ECCOS Premier File Folder A4 Size (Light Blue) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR230001043xx11APR25_5_B.jpg",
+        "price": {
+            "selling_price": "149.00",
+            "mrp": "195.00",
+            "discount": 23.59
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "ECCOS Elite Display Book 20 Pockets A4 Size (Light Blue) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR230001044xx11APR25_5_B.jpg",
+        "price": {
+            "selling_price": "179.00",
+            "mrp": "245.00",
+            "discount": 26.94
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "ECCOS Elite Paper Organiser (Sorrell Brown) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR230001045xx11APR25_5_B.jpg",
+        "price": {
+            "selling_price": "289.00",
+            "mrp": "385.00",
+            "discount": 24.94
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "ECCOS Elite Paper Organiser (French Grey) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR230001046xx11APR25_5_B.jpg",
+        "price": {
+            "selling_price": "289.00",
+            "mrp": "385.00",
+            "discount": 24.94
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "ECCOS Executive File Organiser (French Grey) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR230001049xx11APR25_5_B.jpg",
+        "price": {
+            "selling_price": "539.00",
+            "mrp": "749.00",
+            "discount": 28.04
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "ECCOS Executive File Organiser (Light Blue) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAY230001050xx20MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "539.00",
+            "mrp": "749.00",
+            "discount": 28.04
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "ECCOS Two Ring Binder File Folder-Full Scape Size (Watermelon Red) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR230001051xx11APR25_5_B.jpg",
+        "price": {
+            "selling_price": "159.00",
+            "mrp": "215.00",
+            "discount": 26.05
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "ECCOS Two Ring Binder File Folder-Full Scape Size (Carbon Grey) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR230001052xx11APR25_5_B.jpg",
+        "price": {
+            "selling_price": "159.00",
+            "mrp": "215.00",
+            "discount": 26.05
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "ECCOS Lever Arch File Full Scape Size (French Grey) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR230001053xx11APR25_5_B.jpg",
+        "price": {
+            "selling_price": "199.00",
+            "mrp": "280.00",
+            "discount": 28.93
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "ECCOS Expanding File 01 A4 Size 13 Pockets (Grey) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR230001054xx11APR25_5_B.jpg",
+        "price": {
+            "selling_price": "219.00",
+            "mrp": "285.00",
+            "discount": 23.16
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "SPS Expanding File Folder (Blue) 5 Pocket : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAR230000942xx9MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "79.00",
+            "mrp": "110.00",
+            "discount": 28.18
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "SPS Expanding File Folder (Lavender) 5 Pocket : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAR230000943xx9MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "79.00",
+            "mrp": "110.00",
+            "discount": 28.18
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "ECCOS Executive Clip Board A4 Size (Light Blue) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR230001039xx10APR25_5_B.jpg",
+        "price": {
+            "selling_price": "129.00",
+            "mrp": "165.00",
+            "discount": 21.82
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "ECCOS Executive Clip Board A4 Size ( Sorrell Brown) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR230001040xx10APR25_5_B.jpg",
+        "price": {
+            "selling_price": "129.00",
+            "mrp": "165.00",
+            "discount": 21.82
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "ECCOS Pen Holder (French Grey) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR230001047xx10APR25_5_B.jpg",
+        "price": {
+            "selling_price": "119.00",
+            "mrp": "149.00",
+            "discount": 20.13
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "ECCOS Pen Holder (Sorrell Brown) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR230001048xx10APR25_5_B.jpg",
+        "price": {
+            "selling_price": "119.00",
+            "mrp": "149.00",
+            "discount": 20.13
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    },
+    {
+        "name": "ECCOS PP File Folder A4 Size 8 Pocket (Grey) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR230001055xx10APR25_5_B.jpg",
+        "price": {
+            "selling_price": "129.00",
+            "mrp": "165.00",
+            "discount": 21.82
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Stationery",
+            "sub": "Notebooks / Diaries & More",
+            "sub_sub": "Files & Folders"
+        }
+    }
+]

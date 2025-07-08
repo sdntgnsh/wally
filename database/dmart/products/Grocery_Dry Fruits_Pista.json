@@ -1,0 +1,197 @@
+[
+    {
+        "name": "Nutraj Pista : 400 g",
+        "image": "https://cdn.dmart.in/images/products/NOV110003571xx28NOV22_5_B.jpg",
+        "price": {
+            "selling_price": "439.00",
+            "mrp": "699.00",
+            "discount": 37.2
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Pista"
+        }
+    },
+    {
+        "name": "DMart Swaad Pista : 400 g",
+        "image": "https://cdn.dmart.in/images/products/APR110003869xx2APR23_5_B.jpg",
+        "price": {
+            "selling_price": "412.00",
+            "mrp": "577.00",
+            "discount": 28.6
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Pista"
+        }
+    },
+    {
+        "name": "ProV Select California Roasted & Salted Pistachios : 400 g",
+        "image": "https://cdn.dmart.in/images/products/APR110003532xx9APR25_5_B.jpg",
+        "price": {
+            "selling_price": "459.00",
+            "mrp": "799.00",
+            "discount": 42.55
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Pista"
+        }
+    },
+    {
+        "name": "DMart Premia Pista Plain (Pistachios) : 100 g",
+        "image": "https://cdn.dmart.in/images/products/JUN110000057xx30JUN22_4_B.jpg",
+        "price": {
+            "selling_price": "264.00",
+            "mrp": "370.00",
+            "discount": 28.65
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Pista"
+        }
+    },
+    {
+        "name": "DMart Premia Pista Salty : 100 g",
+        "image": "https://cdn.dmart.in/images/products/JUN110000058xx30JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "152.00",
+            "mrp": "213.00",
+            "discount": 28.64
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Pista"
+        }
+    },
+    {
+        "name": "Nutraj Premium California Pistachios (Pista) : 200 g",
+        "image": "https://cdn.dmart.in/images/products/NOV110001117xx15NOV22_5_B.jpg",
+        "price": {
+            "selling_price": "279.00",
+            "mrp": "379.00",
+            "discount": 26.39
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Pista"
+        }
+    },
+    {
+        "name": "Prov Select Pistachio Roasted & Salted : 750 g",
+        "image": "https://cdn.dmart.in/images/products/JAN110004596xx21JAN25_5_B.jpg",
+        "price": {
+            "selling_price": "789.00",
+            "mrp": "1499.00",
+            "discount": 47.36
+        },
+        "quantity": "750 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Pista"
+        }
+    },
+    {
+        "name": "Wonderland Roasted & Salted California Pista : 400 g",
+        "image": "https://cdn.dmart.in/images/products/FEB110003570xx17FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "449.00",
+            "mrp": "725.00",
+            "discount": 38.07
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Pista"
+        }
+    },
+    {
+        "name": "KMK Pista Magaz : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/OCT110003026xx12OCT22_5_B.jpg",
+        "price": {
+            "selling_price": "475.00",
+            "mrp": "575.00",
+            "discount": 17.39
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Pista"
+        }
+    },
+    {
+        "name": "Tata Sampann Pistachios Roasted & Salted : 200 g",
+        "image": "https://cdn.dmart.in/images/products/DEC110004708xx30DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "315.00",
+            "mrp": "395.00",
+            "discount": 20.25
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Pista"
+        }
+    },
+    {
+        "name": "Nutraj Plain Pistachio Kernel : 100 g",
+        "image": "https://cdn.dmart.in/images/products/OCT110003189xx16OCT21_5_B.jpg",
+        "price": {
+            "selling_price": "249.00",
+            "mrp": "379.00",
+            "discount": 34.3
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Pista"
+        }
+    },
+    {
+        "name": "KMK Pista Salted Irani (Pistachios) : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/OCT110001314xx12OCT22_5_B.jpg",
+        "price": {
+            "selling_price": "255.00",
+            "mrp": "319.00",
+            "discount": 20.06
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Pista"
+        }
+    },
+    {
+        "name": "Mahaa Rajaa Ayush Pistachios : 225 g",
+        "image": "https://cdn.dmart.in/images/products/MAR110004972xx27MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "315.00",
+            "mrp": "489.00",
+            "discount": 35.58
+        },
+        "quantity": "225 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Pista"
+        }
+    }
+]

@@ -1,0 +1,137 @@
+[
+    {
+        "name": "Gillette Shaving Cream - Lime : 70 g",
+        "image": "https://cdn.dmart.in/images/products/SEP140000027xx3SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "67.00",
+            "mrp": "75.00",
+            "discount": 10.67
+        },
+        "quantity": "70 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Men's Grooming",
+            "sub_sub": "Shaving Cream & Brushes"
+        }
+    },
+    {
+        "name": "Gillette Sensitive Skin Shave Gel : 60 g",
+        "image": "https://cdn.dmart.in/images/products/JUN140001685xx11JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "89.00",
+            "mrp": "99.00",
+            "discount": 10.1
+        },
+        "quantity": "60 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Men's Grooming",
+            "sub_sub": "Shaving Cream & Brushes"
+        }
+    },
+    {
+        "name": "Gillette Shaving Cream - Regular : 70 g",
+        "image": "https://cdn.dmart.in/images/products/JUN140000028xx11JUN22_3_B.jpg",
+        "price": {
+            "selling_price": "67.00",
+            "mrp": "75.00",
+            "discount": 10.67
+        },
+        "quantity": "70 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Men's Grooming",
+            "sub_sub": "Shaving Cream & Brushes"
+        }
+    },
+    {
+        "name": "Gillette Shave Brush : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR140000983xx6APR24_5_B.jpg",
+        "price": {
+            "selling_price": "73.00",
+            "mrp": "80.00",
+            "discount": 8.75
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Men's Grooming",
+            "sub_sub": "Shaving Cream & Brushes"
+        }
+    },
+    {
+        "name": "Yardley Gold Shaving Cream : 70 gms",
+        "image": "https://cdn.dmart.in/images/products/LSHVCRMS100gmCand66xx300421_5_B.jpg",
+        "price": {
+            "selling_price": "40.00",
+            "mrp": "80.00",
+            "discount": 50.0
+        },
+        "quantity": "70 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Men's Grooming",
+            "sub_sub": "Shaving Cream & Brushes"
+        }
+    },
+    {
+        "name": "Yardley Elegance Lather Shaving Cream : 70 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV140002496xx29NOV22_5_B.jpg",
+        "price": {
+            "selling_price": "50.00",
+            "mrp": "80.00",
+            "discount": 37.5
+        },
+        "quantity": "70 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Men's Grooming",
+            "sub_sub": "Shaving Cream & Brushes"
+        }
+    },
+    {
+        "name": "Vicco Turmeric Shaving Cream : 70 gms",
+        "image": "https://cdn.dmart.in/images/products/FEB140002270xx14FEB23_5_B.jpg",
+        "price": {
+            "selling_price": "52.00",
+            "mrp": "105.00",
+            "discount": 50.48
+        },
+        "quantity": "70 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Men's Grooming",
+            "sub_sub": "Shaving Cream & Brushes"
+        }
+    },
+    {
+        "name": "Bombay Shaving Company Charcoal Shaving Cream : 78 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV140004392xx21NOV22_5_B.jpg",
+        "price": {
+            "selling_price": "47.00",
+            "mrp": "95.00",
+            "discount": 50.53
+        },
+        "quantity": "78 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Men's Grooming",
+            "sub_sub": "Shaving Cream & Brushes"
+        }
+    },
+    {
+        "name": "Mancode Glow Kit - 350 g : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAR140006287xx3MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "399.00",
+            "mrp": "799.00",
+            "discount": 50.06
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Men's Grooming",
+            "sub_sub": "Shaving Cream & Brushes"
+        }
+    }
+]

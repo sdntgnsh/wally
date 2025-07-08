@@ -1,0 +1,107 @@
+[
+    {
+        "name": "DMart Premia Chana Dal : 1 Kgs",
+        "image": "https://cdn.dmart.in/images/products/SEP110004074xx19SEP23_4_B.jpg",
+        "price": {
+            "selling_price": "98.00",
+            "mrp": "128.00",
+            "discount": 23.44
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dals",
+            "sub_sub": "Chana Dal"
+        }
+    },
+    {
+        "name": "DMart Swaad Chana Dal : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/FEB110004835xx14FEB25_4_B.jpg",
+        "price": {
+            "selling_price": "86.00",
+            "mrp": "112.00",
+            "discount": 23.21
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dals",
+            "sub_sub": "Chana Dal"
+        }
+    },
+    {
+        "name": "Tata Sampann Chana Dal : 500 g",
+        "image": "https://cdn.dmart.in/images/products/JUN110000920xx18JUN25vvG500g_5_B.jpg",
+        "price": {
+            "selling_price": "56.00",
+            "mrp": "75.00",
+            "discount": 25.33
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dals",
+            "sub_sub": "Chana Dal"
+        }
+    },
+    {
+        "name": "Tata Sampann Organic Unpolished Chana Dal : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/LCHANADal1kgTATA30xx190521_5_B.jpg",
+        "price": {
+            "selling_price": "179.00",
+            "mrp": "230.00",
+            "discount": 22.17
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dals",
+            "sub_sub": "Chana Dal"
+        }
+    },
+    {
+        "name": "DMart Healthy Choice Unpolished Chana Dal : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/SEP110001148xx9SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "115.00",
+            "mrp": "150.00",
+            "discount": 23.33
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dals",
+            "sub_sub": "Chana Dal"
+        }
+    },
+    {
+        "name": "Satyam Chana Dal : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/IWholePulses500gmSTYM3277xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "83.00",
+            "mrp": "90.00",
+            "discount": 7.78
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dals",
+            "sub_sub": "Chana Dal"
+        }
+    },
+    {
+        "name": "Fortune Unpolished Chana Dal : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/MAR110004954xx28MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "138.00",
+            "mrp": "180.00",
+            "discount": 23.33
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dals",
+            "sub_sub": "Chana Dal"
+        }
+    }
+]

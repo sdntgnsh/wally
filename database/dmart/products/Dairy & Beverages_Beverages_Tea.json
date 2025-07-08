@@ -1,0 +1,437 @@
+[
+    {
+        "name": "Society Tea : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/JUN130000220xx11JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "550.00",
+            "mrp": "620.00",
+            "discount": 11.29
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Wagh Bakri Premium Leaf Tea Pouch : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/FEB130000205xx12FEB22_4_B.jpg",
+        "price": {
+            "selling_price": "509.00",
+            "mrp": "620.00",
+            "discount": 17.9
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Brooke Bond Red Label Natural Care Tea : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/FEB130000348xx29FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "473.00",
+            "mrp": "620.00",
+            "discount": 23.71
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Brooke Bond Red Label Tea : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/FEB130000200xx29FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "530.00",
+            "mrp": "570.00",
+            "discount": 7.02
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Tata Tea Agni : 1.5 kgs",
+        "image": "https://cdn.dmart.in/images/products/LTEA1.5kgTata14xx090621_5_B.jpg",
+        "price": {
+            "selling_price": "300.00",
+            "mrp": "367.00",
+            "discount": 18.26
+        },
+        "quantity": "1.5 kg",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Taj Mahal Tea : 500 g",
+        "image": "https://cdn.dmart.in/images/products/FEB130000361xx29FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "299.00",
+            "mrp": "380.00",
+            "discount": 21.32
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Tata Tea Premium : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/ITea1kgTATA3120xx310521_5_B.jpg",
+        "price": {
+            "selling_price": "403.00",
+            "mrp": "620.00",
+            "discount": 35.0
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Girnar Royal Cup Tea : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/ITea1kgGRNR3086xx110521_5_B.jpg",
+        "price": {
+            "selling_price": "520.00",
+            "mrp": "620.00",
+            "discount": 16.13
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Tata Tea Gold : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/NOV130000370xx27NOV24_5_B.jpg",
+        "price": {
+            "selling_price": "434.00",
+            "mrp": "640.00",
+            "discount": 32.19
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Society Masala Flavour Tea Pouch : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/LFRESHNERS1kgSoci18xx090621_5_B.jpg",
+        "price": {
+            "selling_price": "680.00",
+            "mrp": "740.00",
+            "discount": 8.11
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Brooke Bond Taaza Tea : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/MAY130000744xx9MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "230.00",
+            "mrp": "250.00",
+            "discount": 8.0
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Girnar Royal Assam CTC Leaf Tea Jar : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/FEB130000634xx21FEB23_5_B.jpg",
+        "price": {
+            "selling_price": "495.00",
+            "mrp": "640.00",
+            "discount": 22.66
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Tata Tea Elaichi Chai : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/IPTEA0Ekta61xx090621_5_B.jpg",
+        "price": {
+            "selling_price": "299.00",
+            "mrp": "360.00",
+            "discount": 16.94
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Society Tea Pouch : 1.5 kg",
+        "image": "https://cdn.dmart.in/images/products/DEC130002393xx16DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "739.00",
+            "mrp": "900.00",
+            "discount": 17.89
+        },
+        "quantity": "1.5 kg",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Wagh Bakri Spiced Tea : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/OCT130000776xx16OCT21_5_B.jpg",
+        "price": {
+            "selling_price": "289.00",
+            "mrp": "340.00",
+            "discount": 15.0
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Wagh Bakri Navchetan Tea : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/JAN130000368xx01JAN21_5_B.jpg",
+        "price": {
+            "selling_price": "200.00",
+            "mrp": "240.00",
+            "discount": 16.67
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Society Premium Tea : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/KTEA1kgSoci16xx090621_5_B.jpg",
+        "price": {
+            "selling_price": "580.00",
+            "mrp": "680.00",
+            "discount": 14.71
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Society Elaichi Adrak Flavour Tea Pouch : 250 gms",
+        "image": "https://cdn.dmart.in/images/products/MAY130002105xx31MAY23_5_B.jpg",
+        "price": {
+            "selling_price": "230.00",
+            "mrp": "250.00",
+            "discount": 8.0
+        },
+        "quantity": "250 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Maharashtra Special Tea Jar : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/JAN130001343xx30JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "150.00",
+            "mrp": "300.00",
+            "discount": 50.0
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Girnar Jumbo Gulabi CTC Leaf Tea : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/DEC130000633xx9DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "349.00",
+            "mrp": "500.00",
+            "discount": 30.2
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Wagh Bakri Masala Tea : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/JAN130000899xx25JAN22_5_B.jpg",
+        "price": {
+            "selling_price": "145.00",
+            "mrp": "170.00",
+            "discount": 14.71
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Girnar Masala Instant Premix Chai : 140 gms",
+        "image": "https://cdn.dmart.in/images/products/KTEA140gmGRNR18xx110521_5_B.jpg",
+        "price": {
+            "selling_price": "130.00",
+            "mrp": "150.00",
+            "discount": 13.33
+        },
+        "quantity": "140 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Tata Tea Teaveda : 250 g",
+        "image": "https://cdn.dmart.in/images/products/MAY130000369xx25MAY22_5_B.jpg",
+        "price": {
+            "selling_price": "159.00",
+            "mrp": "190.00",
+            "discount": 16.32
+        },
+        "quantity": "250 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "DMart Premia Tea Masala : 50 g",
+        "image": "https://cdn.dmart.in/images/products/MAY110001319xx25MAY22_5_B.jpg",
+        "price": {
+            "selling_price": "46.00",
+            "mrp": "67.00",
+            "discount": 31.34
+        },
+        "quantity": "50 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Girnar Cardamom Instant Premix Chai : 140 gms",
+        "image": "https://cdn.dmart.in/images/products/APR130000509xx2APR25_5_B.jpg",
+        "price": {
+            "selling_price": "130.00",
+            "mrp": "150.00",
+            "discount": 13.33
+        },
+        "quantity": "140 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Society Chahat Leaf Tea Pouch : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/MAY130002104xx31MAY23_5_B.jpg",
+        "price": {
+            "selling_price": "185.00",
+            "mrp": "270.00",
+            "discount": 31.48
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Blue Tea Caffeine Free Chamomile Flower Tea : 30 g",
+        "image": "https://cdn.dmart.in/images/products/DEC130002416xx23DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "265.00",
+            "mrp": "399.00",
+            "discount": 33.58
+        },
+        "quantity": "30 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Blue Tea Caffeine Free Butterfly Pea Flower Tea : 30 g",
+        "image": "https://cdn.dmart.in/images/products/DEC130002415xx23DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "265.00",
+            "mrp": "399.00",
+            "discount": 33.58
+        },
+        "quantity": "30 g",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    },
+    {
+        "name": "Society Lemon Flavour Iced Tea : 250 ml",
+        "image": "https://cdn.dmart.in/images/products/MAY130002579xx1MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "36.00",
+            "mrp": "65.00",
+            "discount": 44.62
+        },
+        "quantity": "250 ml",
+        "category": {
+            "main": "Dairy & Beverages",
+            "sub": "Beverages",
+            "sub_sub": "Tea"
+        }
+    }
+]

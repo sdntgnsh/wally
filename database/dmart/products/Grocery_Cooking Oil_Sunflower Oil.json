@@ -1,0 +1,317 @@
+[
+    {
+        "name": "Fortune Sunlite Refined Sunflower Oil : 870 g",
+        "image": "https://cdn.dmart.in/images/products/MAR110000125xx26MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "158.00",
+            "mrp": "180.00",
+            "discount": 12.22
+        },
+        "quantity": "870 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Sunflower Oil"
+        }
+    },
+    {
+        "name": "Fortune Refined Sunflower Oil Tin : 13 kg",
+        "image": "https://cdn.dmart.in/images/products/MAR110000805xx26MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "2089.00",
+            "mrp": "2750.00",
+            "discount": 24.04
+        },
+        "quantity": "13 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Sunflower Oil"
+        }
+    },
+    {
+        "name": "Sunrich Refined Sunflower Oil : 850 g",
+        "image": "https://cdn.dmart.in/images/products/MAR110000127xx13MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "133.00",
+            "mrp": "163.00",
+            "discount": 18.4
+        },
+        "quantity": "850 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Sunflower Oil"
+        }
+    },
+    {
+        "name": "Gemini Refined Sunflower Oil : 4.35 kg",
+        "image": "https://cdn.dmart.in/images/products/OCT110000116xx17OCT22_5_B.jpg",
+        "price": {
+            "selling_price": "786.00",
+            "mrp": "940.00",
+            "discount": 16.38
+        },
+        "quantity": "4.35 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Sunflower Oil"
+        }
+    },
+    {
+        "name": "Gulab Sunflower Oil Tin : 13 kg",
+        "image": "https://cdn.dmart.in/images/products/MAY110001539xx19MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "2077.00",
+            "mrp": "3197.00",
+            "discount": 35.03
+        },
+        "quantity": "13 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Sunflower Oil"
+        }
+    },
+    {
+        "name": "Sunday Refined Sunflower Oil : 4.250 kg",
+        "image": "https://cdn.dmart.in/images/products/MAY110000120xx6MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "750.00",
+            "mrp": "980.00",
+            "discount": 23.47
+        },
+        "quantity": "4.250 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Sunflower Oil"
+        }
+    },
+    {
+        "name": "Swad Refined Sunflower Oil Jar : 4.55 kg",
+        "image": "https://cdn.dmart.in/images/products/APR110001104xx3APR25_5_B.jpg",
+        "price": {
+            "selling_price": "728.00",
+            "mrp": "850.00",
+            "discount": 14.35
+        },
+        "quantity": "4.55 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Sunflower Oil"
+        }
+    },
+    {
+        "name": "Fortune Sunlite Refined Sunflower Oil : 13 kg",
+        "image": "https://cdn.dmart.in/images/products/MAR110000124xx26MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "2217.00",
+            "mrp": "2750.00",
+            "discount": 19.38
+        },
+        "quantity": "13 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Sunflower Oil"
+        }
+    },
+    {
+        "name": "Dhara Refined Sunflower Oil : 840 g",
+        "image": "https://cdn.dmart.in/images/products/JUN110000111xx28JUN25vvG840g_5_B.jpg",
+        "price": {
+            "selling_price": "151.00",
+            "mrp": "195.00",
+            "discount": 22.56
+        },
+        "quantity": "840 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Sunflower Oil"
+        }
+    },
+    {
+        "name": "Gemini Sunflower Oil Tin : 13 kg",
+        "image": "https://cdn.dmart.in/images/products/MAY110001917xx3MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "2215.00",
+            "mrp": "2650.00",
+            "discount": 16.42
+        },
+        "quantity": "13 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Sunflower Oil"
+        }
+    },
+    {
+        "name": "Gemini Refined Sunflower Oil : 13 kg",
+        "image": "https://cdn.dmart.in/images/products/APR110000115xx17APR25_5_B.jpg",
+        "price": {
+            "selling_price": "2267.00",
+            "mrp": "2700.00",
+            "discount": 16.04
+        },
+        "quantity": "13 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Sunflower Oil"
+        }
+    },
+    {
+        "name": "Sunny Sun Lite Refined Sunflower Oil : 860 g",
+        "image": "https://cdn.dmart.in/images/products/MAY110000982xx29MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "135.00",
+            "mrp": "165.00",
+            "discount": 18.18
+        },
+        "quantity": "860 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Sunflower Oil"
+        }
+    },
+    {
+        "name": "Dalda Refined Sunflower Oil Pouch (1 L) : 830 g",
+        "image": "https://cdn.dmart.in/images/products/JUN110000121xx16JUN25_5_B.jpg",
+        "price": {
+            "selling_price": "139.00",
+            "mrp": "185.00",
+            "discount": 24.86
+        },
+        "quantity": "830 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Sunflower Oil"
+        }
+    },
+    {
+        "name": "Aadhar Refined Sunflower Oil Pouch : 840 g",
+        "image": "https://cdn.dmart.in/images/products/MAY110000123xx2MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "130.00",
+            "mrp": "175.00",
+            "discount": 25.71
+        },
+        "quantity": "840 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Sunflower Oil"
+        }
+    },
+    {
+        "name": "Dhara Refined Sunflower Oil (15 L) : 13.65 kg",
+        "image": "https://cdn.dmart.in/images/products/KPSunflowerOilDHRA3455XX20417_3_B.jpg",
+        "price": {
+            "selling_price": "2249.00",
+            "mrp": "2970.00",
+            "discount": 24.28
+        },
+        "quantity": "13.65 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Sunflower Oil"
+        }
+    },
+    {
+        "name": "Sunday Refined Sunflower Oil : 12.900 kg",
+        "image": "https://cdn.dmart.in/images/products/MAY110000118xx6MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "2255.00",
+            "mrp": "2965.00",
+            "discount": 23.95
+        },
+        "quantity": "12.900 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Sunflower Oil"
+        }
+    },
+    {
+        "name": "Gulab Sunflower Oil : 4.35 kg",
+        "image": "https://cdn.dmart.in/images/products/MAY110001531xx19MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "699.00",
+            "mrp": "1112.00",
+            "discount": 37.14
+        },
+        "quantity": "4.35 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Sunflower Oil"
+        }
+    },
+    {
+        "name": "Sweekar Refined Sunflower Oil Jar : 13 kg",
+        "image": "https://cdn.dmart.in/images/products/APR110000114xx17APR25_5_B.jpg",
+        "price": {
+            "selling_price": "2295.00",
+            "mrp": "2675.00",
+            "discount": 14.21
+        },
+        "quantity": "13 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Sunflower Oil"
+        }
+    },
+    {
+        "name": "Sunny Sun Lite Refined Sunflower Oil Tin : 13 kg",
+        "image": "https://cdn.dmart.in/images/products/MAY110001922xx6MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "2155.00",
+            "mrp": "2675.00",
+            "discount": 19.44
+        },
+        "quantity": "13 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Sunflower Oil"
+        }
+    },
+    {
+        "name": "Sunrich Refined Sunflower Oil : 13 kg",
+        "image": "https://cdn.dmart.in/images/products/OCT110004597xx16OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "2045.00",
+            "mrp": "2615.00",
+            "discount": 21.8
+        },
+        "quantity": "13 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Sunflower Oil"
+        }
+    },
+    {
+        "name": "Sundrop Superlite Advanced Sunflower Oil (1 L) : 910 g",
+        "image": "https://cdn.dmart.in/images/products/NOV110001096xx30NOV22_5_B.jpg",
+        "price": {
+            "selling_price": "229.00",
+            "mrp": "240.00",
+            "discount": 4.58
+        },
+        "quantity": "910 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Cooking Oil",
+            "sub_sub": "Sunflower Oil"
+        }
+    }
+]

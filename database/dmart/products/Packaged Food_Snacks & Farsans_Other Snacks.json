@@ -1,0 +1,122 @@
+[
+    {
+        "name": "Charliee Kurmura Laddu : 75 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN120000790xx1JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "24.00",
+            "mrp": "48.00",
+            "discount": 50.0
+        },
+        "quantity": "75 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Other Snacks"
+        }
+    },
+    {
+        "name": "Charliee Peanut Laddu : 150 gms",
+        "image": "https://cdn.dmart.in/images/products/APR120000791xx13APR25_5_B.jpg",
+        "price": {
+            "selling_price": "48.00",
+            "mrp": "96.00",
+            "discount": 50.0
+        },
+        "quantity": "150 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Other Snacks"
+        }
+    },
+    {
+        "name": "Charliee Rajgira Laddu : 75 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN120000792xx1JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "24.00",
+            "mrp": "48.00",
+            "discount": 50.0
+        },
+        "quantity": "75 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Other Snacks"
+        }
+    },
+    {
+        "name": "Makhanawala's Himalayan Pink Salt Makhana : 28 g",
+        "image": "https://cdn.dmart.in/images/products/JAN110003326xx5JAN22_5_B.jpg",
+        "price": {
+            "selling_price": "60.00",
+            "mrp": "120.00",
+            "discount": 50.0
+        },
+        "quantity": "28 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Other Snacks"
+        }
+    },
+    {
+        "name": "Makhanawala's Peri-Peri Makhana : 28 g",
+        "image": "https://cdn.dmart.in/images/products/JAN110003327xx5JAN22_5_B.jpg",
+        "price": {
+            "selling_price": "60.00",
+            "mrp": "120.00",
+            "discount": 50.0
+        },
+        "quantity": "28 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Other Snacks"
+        }
+    },
+    {
+        "name": "Makhanawala's Spicy Treat Makhana : 28 g",
+        "image": "https://cdn.dmart.in/images/products/JAN110003328xx5JAN22_5_B.jpg",
+        "price": {
+            "selling_price": "60.00",
+            "mrp": "120.00",
+            "discount": 50.0
+        },
+        "quantity": "28 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Other Snacks"
+        }
+    },
+    {
+        "name": "Makhanawala's Cream & Onion Makhana : 28 g",
+        "image": "https://cdn.dmart.in/images/products/JAN110003329xx5JAN22_5_B.jpg",
+        "price": {
+            "selling_price": "60.00",
+            "mrp": "120.00",
+            "discount": 50.0
+        },
+        "quantity": "28 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Other Snacks"
+        }
+    },
+    {
+        "name": "Nutraj Phool Makhana (Fox Nuts) : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/OCT110003558xx26OCT22_5_B.jpg",
+        "price": {
+            "selling_price": "335.00",
+            "mrp": "629.00",
+            "discount": 46.74
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Snacks & Farsans",
+            "sub_sub": "Other Snacks"
+        }
+    }
+]

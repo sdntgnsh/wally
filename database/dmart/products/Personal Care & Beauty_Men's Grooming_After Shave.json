@@ -1,0 +1,47 @@
+[
+    {
+        "name": "Gillette After Shave Splash - Refreshing Breeze : 100 ml",
+        "image": "https://cdn.dmart.in/images/products/FEB140004083xx12FEB22_5_B.jpg",
+        "price": {
+            "selling_price": "459.00",
+            "mrp": "499.00",
+            "discount": 8.02
+        },
+        "quantity": "100 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Men's Grooming",
+            "sub_sub": "After Shave"
+        }
+    },
+    {
+        "name": "Mancode Fitkari After Shave Gel : 100 g",
+        "image": "https://cdn.dmart.in/images/products/MAY140005649xx17MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "124.00",
+            "mrp": "249.00",
+            "discount": 50.2
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Men's Grooming",
+            "sub_sub": "After Shave"
+        }
+    },
+    {
+        "name": "Gillette Pro After Shave Splash - Icy Cool : 50 ml",
+        "image": "https://cdn.dmart.in/images/products/APR140004082xx6APR24_5_B.jpg",
+        "price": {
+            "selling_price": "299.00",
+            "mrp": "325.00",
+            "discount": 8.0
+        },
+        "quantity": "50 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Men's Grooming",
+            "sub_sub": "After Shave"
+        }
+    }
+]

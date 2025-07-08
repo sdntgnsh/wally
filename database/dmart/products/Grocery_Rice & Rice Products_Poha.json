@@ -1,0 +1,152 @@
+[
+    {
+        "name": "DMart Premia Poha Jada : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/NOV110000427xx20NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "66.00",
+            "mrp": "86.00",
+            "discount": 23.26
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Poha"
+        }
+    },
+    {
+        "name": "Tata Sampann Poha : 500 g",
+        "image": "https://cdn.dmart.in/images/products/DEC110002285xx11DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "41.00",
+            "mrp": "57.00",
+            "discount": 28.07
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Poha"
+        }
+    },
+    {
+        "name": "DMart Premia Poha Patla : 500 g",
+        "image": "https://cdn.dmart.in/images/products/NOV110000323xx20NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "38.00",
+            "mrp": "53.00",
+            "discount": 28.3
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Poha"
+        }
+    },
+    {
+        "name": "Satyam Poha Jada : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/IPoha500gmSTYM3632xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "49.00",
+            "mrp": "53.00",
+            "discount": 7.55
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Poha"
+        }
+    },
+    {
+        "name": "DMart Premia Poha Basmati : 500 g",
+        "image": "https://cdn.dmart.in/images/products/NOV110000322xx20NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "53.00",
+            "mrp": "74.00",
+            "discount": 28.38
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Poha"
+        }
+    },
+    {
+        "name": "Fortune Indori Poha : 500 g",
+        "image": "https://cdn.dmart.in/images/products/OCT110003898xx23OCT23_5_B.jpg",
+        "price": {
+            "selling_price": "37.00",
+            "mrp": "75.00",
+            "discount": 50.67
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Poha"
+        }
+    },
+    {
+        "name": "DMart Premia Red Poha : 500 g",
+        "image": "https://cdn.dmart.in/images/products/JUN110003183xx30JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "43.00",
+            "mrp": "61.00",
+            "discount": 29.51
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Poha"
+        }
+    },
+    {
+        "name": "Satyam Poha (Powa) Patla : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/IPoha500gmSTYM3630xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "55.00",
+            "mrp": "60.00",
+            "discount": 8.33
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Poha"
+        }
+    },
+    {
+        "name": "Tata Sampann Red Rice Aval Poha : 500 g",
+        "image": "https://cdn.dmart.in/images/products/DEC110004704xx30DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "49.00",
+            "mrp": "61.00",
+            "discount": 19.67
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Poha"
+        }
+    },
+    {
+        "name": "Organic Tattva Red Poha : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/MAY110001354xx24MAY22_5_B.jpg",
+        "price": {
+            "selling_price": "60.00",
+            "mrp": "85.00",
+            "discount": 29.41
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Poha"
+        }
+    }
+]

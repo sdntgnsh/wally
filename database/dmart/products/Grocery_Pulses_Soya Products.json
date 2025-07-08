@@ -1,0 +1,107 @@
+[
+    {
+        "name": "DMart Premia Soyawadi : 200 g",
+        "image": "https://cdn.dmart.in/images/products/NOV110000022xx11NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "24.00",
+            "mrp": "33.00",
+            "discount": 27.27
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Pulses",
+            "sub_sub": "Soya Products"
+        }
+    },
+    {
+        "name": "Nutrela Soya Mini Chunks : 200 g",
+        "image": "https://cdn.dmart.in/images/products/AUG110000699xx8AUG24_5_B.jpg",
+        "price": {
+            "selling_price": "42.00",
+            "mrp": "50.00",
+            "discount": 16.0
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Pulses",
+            "sub_sub": "Soya Products"
+        }
+    },
+    {
+        "name": "DMart Premia Soyabean : 500 g",
+        "image": "https://cdn.dmart.in/images/products/MAY110000021xx12MAY23_5_B.jpg",
+        "price": {
+            "selling_price": "46.00",
+            "mrp": "65.00",
+            "discount": 29.23
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Pulses",
+            "sub_sub": "Soya Products"
+        }
+    },
+    {
+        "name": "Saffola Mealmaker Soya Chunks : 400 g",
+        "image": "https://cdn.dmart.in/images/products/APR110003048xx1APR22_5_B.jpg",
+        "price": {
+            "selling_price": "75.00",
+            "mrp": "150.00",
+            "discount": 50.0
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Pulses",
+            "sub_sub": "Soya Products"
+        }
+    },
+    {
+        "name": "DMart Premia Mini Soya Chunks : 200 g",
+        "image": "https://cdn.dmart.in/images/products/MAY110003045xx24MAY22_4_B.jpg",
+        "price": {
+            "selling_price": "26.00",
+            "mrp": "36.00",
+            "discount": 27.78
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Pulses",
+            "sub_sub": "Soya Products"
+        }
+    },
+    {
+        "name": "Nutrela Soya Chunks : 200 g",
+        "image": "https://cdn.dmart.in/images/products/AUG110000698xx8AUG24_5_B.jpg",
+        "price": {
+            "selling_price": "42.00",
+            "mrp": "50.00",
+            "discount": 16.0
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Pulses",
+            "sub_sub": "Soya Products"
+        }
+    },
+    {
+        "name": "Nutrela Soya Granules : 200 g",
+        "image": "https://cdn.dmart.in/images/products/AUG110000700xx8AUG24_5_B.jpg",
+        "price": {
+            "selling_price": "42.00",
+            "mrp": "50.00",
+            "discount": 16.0
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Pulses",
+            "sub_sub": "Soya Products"
+        }
+    }
+]

@@ -1,0 +1,242 @@
+[
+    {
+        "name": "Milton Thermosteel Flask : 1 L",
+        "image": "https://cdn.dmart.in/images/products/KBOTTLES1LMILT14xx220119_1_B.jpg",
+        "price": {
+            "selling_price": "964.00",
+            "mrp": "1205.00",
+            "discount": 20.0
+        },
+        "quantity": "1 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Serveware",
+            "sub_sub": "Flasks"
+        }
+    },
+    {
+        "name": "Milton Thermosteel Flask : 500 ml",
+        "image": "https://cdn.dmart.in/images/products/KBOTTLES500MLMILT12xx220119_5_B.jpg",
+        "price": {
+            "selling_price": "648.00",
+            "mrp": "810.00",
+            "discount": 20.0
+        },
+        "quantity": "500 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Serveware",
+            "sub_sub": "Flasks"
+        }
+    },
+    {
+        "name": "Pinnacle Prudence Ice Box (Sea Green) - 11 L : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JAN150004887xx30JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "899.00",
+            "mrp": "1650.00",
+            "discount": 45.52
+        },
+        "quantity": "11 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Serveware",
+            "sub_sub": "Flasks"
+        }
+    },
+    {
+        "name": "Femora You Are Unique Thermosteel Double Wall Kids Water Bottle With Bag Pink : 550 ml",
+        "image": "https://cdn.dmart.in/images/products/JUN150006655xx06JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "549.00",
+            "mrp": "880.00",
+            "discount": 37.61
+        },
+        "quantity": "550 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Serveware",
+            "sub_sub": "Flasks"
+        }
+    },
+    {
+        "name": "Borosil Thermo Stainless Steel Flask - Black : 500 ml",
+        "image": "https://cdn.dmart.in/images/products/JAN150004936xx13JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "625.00",
+            "mrp": "805.00",
+            "discount": 22.36
+        },
+        "quantity": "500 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Serveware",
+            "sub_sub": "Flasks"
+        }
+    },
+    {
+        "name": "Pinnacle Platino Cooler Jug (Cool Blue) - 4 L : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/FEB150004890xx21FEB23_5_B.jpg",
+        "price": {
+            "selling_price": "425.00",
+            "mrp": "720.00",
+            "discount": 40.97
+        },
+        "quantity": "4 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Serveware",
+            "sub_sub": "Flasks"
+        }
+    },
+    {
+        "name": "Borosil Travelese Vacuum Insulated Water Bottle - Brown : 360 ml",
+        "image": "https://cdn.dmart.in/images/products/JUL150005387xx14JUL23_5_B.jpg",
+        "price": {
+            "selling_price": "599.00",
+            "mrp": "795.00",
+            "discount": 24.65
+        },
+        "quantity": "360 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Serveware",
+            "sub_sub": "Flasks"
+        }
+    },
+    {
+        "name": "Borosil Thermo Stainless Steel Flask - Black : 750 ml",
+        "image": "https://cdn.dmart.in/images/products/JAN150004950xx13JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "825.00",
+            "mrp": "1075.00",
+            "discount": 23.26
+        },
+        "quantity": "750 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Serveware",
+            "sub_sub": "Flasks"
+        }
+    },
+    {
+        "name": "Pinnacle Prudence Ice Box (Cool Blue) - 4.5 L : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JAN150004888xx30JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "589.00",
+            "mrp": "990.00",
+            "discount": 40.51
+        },
+        "quantity": "4.5 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Serveware",
+            "sub_sub": "Flasks"
+        }
+    },
+    {
+        "name": "Borosil Travelsmart Vacuum Insulated Water Bottle - Rose Gold : 200 ml",
+        "image": "https://cdn.dmart.in/images/products/JUL150005389xx14JUL23_5_B.jpg",
+        "price": {
+            "selling_price": "515.00",
+            "mrp": "675.00",
+            "discount": 23.7
+        },
+        "quantity": "200 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Serveware",
+            "sub_sub": "Flasks"
+        }
+    },
+    {
+        "name": "Pinnacle Prudence Ice Box (Sea Green) - 4.5 L : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JAN150004889xx30JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "589.00",
+            "mrp": "990.00",
+            "discount": 40.51
+        },
+        "quantity": "4.5 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Serveware",
+            "sub_sub": "Flasks"
+        }
+    },
+    {
+        "name": "Pinnacle Platino Cooler Jug (Sea Green) - 4 L : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/FEB150004891xx21FEB23_5_B.jpg",
+        "price": {
+            "selling_price": "425.00",
+            "mrp": "720.00",
+            "discount": 40.97
+        },
+        "quantity": "4 L",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Serveware",
+            "sub_sub": "Flasks"
+        }
+    },
+    {
+        "name": "Cello Armour Stainless Steel Double Walled Carafe (Black) : 800 ml",
+        "image": "https://cdn.dmart.in/images/products/JUL150006988xx23JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "999.00",
+            "mrp": "1399.00",
+            "discount": 28.59
+        },
+        "quantity": "800 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Serveware",
+            "sub_sub": "Flasks"
+        }
+    },
+    {
+        "name": "Cello Duro Kent Thermosteel Flask (Dark Blue) - 550 ml : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP150007693xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "729.00",
+            "mrp": "999.00",
+            "discount": 27.03
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Serveware",
+            "sub_sub": "Flasks"
+        }
+    },
+    {
+        "name": "Borosil Travelmate Insulated Mug - Black : 350 ml",
+        "image": "https://cdn.dmart.in/images/products/JUL150005390xx14JUL23_5_B.jpg",
+        "price": {
+            "selling_price": "549.00",
+            "mrp": "1095.00",
+            "discount": 49.86
+        },
+        "quantity": "350 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Serveware",
+            "sub_sub": "Flasks"
+        }
+    },
+    {
+        "name": "Cello Maestro Stainless Steel Insulated Flask (Black) : 750 ml",
+        "image": "https://cdn.dmart.in/images/products/JUL150006986xx23JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "899.00",
+            "mrp": "1175.00",
+            "discount": 23.49
+        },
+        "quantity": "750 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Serveware",
+            "sub_sub": "Flasks"
+        }
+    }
+]

@@ -1,0 +1,407 @@
+[
+    {
+        "name": "Good Knight Gold Flash Refill : 4x45 ml",
+        "image": "https://cdn.dmart.in/images/products/FEB150002254xx10FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "249.00",
+            "mrp": "325.00",
+            "discount": 23.38
+        },
+        "quantity": "4 x 45 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "Hit For Hidden Cockroaches : 625 ml",
+        "image": "https://cdn.dmart.in/images/products/DEC150000322xx10DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "230.00",
+            "mrp": "260.00",
+            "discount": 11.54
+        },
+        "quantity": "625 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "Hit Spray Mosquitoes and Flies : 625 ml",
+        "image": "https://cdn.dmart.in/images/products/MAY150000323xx13MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "220.00",
+            "mrp": "250.00",
+            "discount": 12.0
+        },
+        "quantity": "625 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "CamPure Camphor Power Mosquito Repellent : 45 ml",
+        "image": "https://cdn.dmart.in/images/products/APR150004660xx23APR25_5_B.jpg",
+        "price": {
+            "selling_price": "55.00",
+            "mrp": "99.00",
+            "discount": 44.44
+        },
+        "quantity": "45 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "Good Knight Activ + Refill : 2x45 ml",
+        "image": "https://cdn.dmart.in/images/products/JUN150000313xx6JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "144.00",
+            "mrp": "165.00",
+            "discount": 12.73
+        },
+        "quantity": "2 x 45 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "Good Knight Gold Flash (1 Machine + 2 Refills x 45 ml) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAY150002253xx28MAY22_5_B.jpg",
+        "price": {
+            "selling_price": "130.00",
+            "mrp": "190.00",
+            "discount": 31.58
+        },
+        "quantity": "1 Unit",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "All Out Ultra Power + Refill : 4x45 ml",
+        "image": "https://cdn.dmart.in/images/products/NOV150002167xx16NOV23_5_B.jpg",
+        "price": {
+            "selling_price": "240.00",
+            "mrp": "325.00",
+            "discount": 26.15
+        },
+        "quantity": "4 x 45 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "Hit Anti-Roach Gel : 20 g",
+        "image": "https://cdn.dmart.in/images/products/FEB150000321xx21FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "169.00",
+            "mrp": "199.00",
+            "discount": 15.08
+        },
+        "quantity": "20 g",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "Good Knight Gold Flash Liquid Vapouriser Lavender : 2x45 ml",
+        "image": "https://cdn.dmart.in/images/products/MAY150003486xx1MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "139.00",
+            "mrp": "165.00",
+            "discount": 15.76
+        },
+        "quantity": "2 x 45 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "D Homes Rechargeable Mosquito Racket With Torch : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/OCT150001035xx14OCT21_5_B.jpg",
+        "price": {
+            "selling_price": "329.00",
+            "mrp": "370.00",
+            "discount": 11.08
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "All Out 1 Machine + 2 Refills : 45 ml",
+        "image": "https://cdn.dmart.in/images/products/NOV150001351xx16NOV23_5_B.jpg",
+        "price": {
+            "selling_price": "125.00",
+            "mrp": "190.00",
+            "discount": 34.21
+        },
+        "quantity": "2 x 45 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "Hit Spray Flying Insect Killer - Lime Fragrance : 625 ml",
+        "image": "https://cdn.dmart.in/images/products/DEC150000668xx10DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "279.00",
+            "mrp": "300.00",
+            "discount": 7.0
+        },
+        "quantity": "625 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "Good Knight Gold Flash : 45 ml",
+        "image": "https://cdn.dmart.in/images/products/MAY150002319xx28MAY22_5_B.jpg",
+        "price": {
+            "selling_price": "79.00",
+            "mrp": "85.00",
+            "discount": 7.06
+        },
+        "quantity": "45 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "Khatnil : 500 ml",
+        "image": "https://cdn.dmart.in/images/products/JUN150001239xx4JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "219.00",
+            "mrp": "280.00",
+            "discount": 21.79
+        },
+        "quantity": "500 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "Good Knight Gold Flash Machine & Refill : 45 ml",
+        "image": "https://cdn.dmart.in/images/products/FEB150002036xx22FEB22_5_B.jpg",
+        "price": {
+            "selling_price": "95.00",
+            "mrp": "105.00",
+            "discount": 9.52
+        },
+        "quantity": "45 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "Everfresh Naphthalene Balls : 200 g",
+        "image": "https://cdn.dmart.in/images/products/DEC150002037xx9DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "44.00",
+            "mrp": "88.00",
+            "discount": 50.0
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "Godrej HIT Anti Mosquito Racquet : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/LMOSQRACKET1UGodr26xx31220_5_B.jpg",
+        "price": {
+            "selling_price": "447.00",
+            "mrp": "600.00",
+            "discount": 25.5
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "Winall Naphthalene Balls : 400 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN150000328xx4JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "77.00",
+            "mrp": "154.00",
+            "discount": 50.0
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "Mortein All-Insect Killer (AIK) : 600 ml",
+        "image": "https://cdn.dmart.in/images/products/IRepellents625mlMRTN1659xx030621_5_B.jpg",
+        "price": {
+            "selling_price": "299.00",
+            "mrp": "350.00",
+            "discount": 14.57
+        },
+        "quantity": "600 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "All Out Floral Fragrance Power Refill : 2x45 ml",
+        "image": "https://cdn.dmart.in/images/products/NOV150005123xx16NOV23_5_B.jpg",
+        "price": {
+            "selling_price": "130.00",
+            "mrp": "165.00",
+            "discount": 21.21
+        },
+        "quantity": "2 x 45 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "Maxo Genius Calming Aroma : 2x45 ml",
+        "image": "https://cdn.dmart.in/images/products/MAR150002487xx19MAR23_5_B.jpg",
+        "price": {
+            "selling_price": "109.00",
+            "mrp": "160.00",
+            "discount": 31.87
+        },
+        "quantity": "2 x 45 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "Odomos Naturals Non-Sticky Mosquito Repellent Cream : 100 g",
+        "image": "https://cdn.dmart.in/images/products/JUN140001545xx8JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "110.00",
+            "mrp": "120.00",
+            "discount": 8.33
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "Mortein Cockroach Killer Spray : 400 ml",
+        "image": "https://cdn.dmart.in/images/products/JUNE150004328xx29JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "260.00",
+            "mrp": "280.00",
+            "discount": 7.14
+        },
+        "quantity": "400 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "Mangalam Campure Camphor Mini Sticks : 12x4 gms",
+        "image": "https://cdn.dmart.in/images/products/APR150001811xx23APR25_5_B.jpg",
+        "price": {
+            "selling_price": "140.00",
+            "mrp": "150.00",
+            "discount": 6.67
+        },
+        "quantity": "48 g",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "Winall Premium Naphthalene Balls : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV150003985xx13NOV22_4_B.jpg",
+        "price": {
+            "selling_price": "20.00",
+            "mrp": "40.00",
+            "discount": 50.0
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "Original Laxmanrekhaa Chalks : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/DEC150000325xx14DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "16.00",
+            "mrp": "20.00",
+            "discount": 20.0
+        },
+        "quantity": "1 Unit",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    },
+    {
+        "name": "BitteR Rat Repellent Camphor Spray : 100 ml",
+        "image": "https://cdn.dmart.in/images/products/DEC150004872xx29DEC22_5_B.jpg",
+        "price": {
+            "selling_price": "149.00",
+            "mrp": "299.00",
+            "discount": 50.17
+        },
+        "quantity": "100 ml",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Freshener & Repellents",
+            "sub_sub": "Repellents"
+        }
+    }
+]

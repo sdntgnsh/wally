@@ -1,0 +1,152 @@
+[
+    {
+        "name": "Ambemohar Rice : 5 kgs",
+        "image": "https://cdn.dmart.in/images/products/JUN110003014xx27JUN22_4_B.jpg",
+        "price": {
+            "selling_price": "749.00",
+            "mrp": "950.00",
+            "discount": 21.16
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Other Rice"
+        }
+    },
+    {
+        "name": "DMart Premia Rice Idli : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/FEB110004140xx3FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "61.00",
+            "mrp": "79.00",
+            "discount": 22.78
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Other Rice"
+        }
+    },
+    {
+        "name": "Charminar Long Grain Rice : 5 kg",
+        "image": "https://cdn.dmart.in/images/products/JUN110000367xx11JUN25_4_B.jpg",
+        "price": {
+            "selling_price": "299.00",
+            "mrp": "599.00",
+            "discount": 50.08
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Other Rice"
+        }
+    },
+    {
+        "name": "Daawat Rozana Mini Mogra-II Basmati Rice (Broken) : 10 kg",
+        "image": "https://cdn.dmart.in/images/products/JUN110002093xx17JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "455.00",
+            "mrp": "545.00",
+            "discount": 16.51
+        },
+        "quantity": "10 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Other Rice"
+        }
+    },
+    {
+        "name": "DMart Premia Rice Red : 1Kg",
+        "image": "https://cdn.dmart.in/images/products/JAN110004149xx8JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "68.00",
+            "mrp": "89.00",
+            "discount": 23.6
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Other Rice"
+        }
+    },
+    {
+        "name": "Anutilam Aromatic Indrayani White Rice : 5 kg",
+        "image": "https://cdn.dmart.in/images/products/FEB110004899xx29FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "359.00",
+            "mrp": "495.00",
+            "discount": 27.47
+        },
+        "quantity": "5 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Other Rice"
+        }
+    },
+    {
+        "name": "DMart Premia IR Boiled Rice : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/JUL110004141xx2JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "54.00",
+            "mrp": "70.00",
+            "discount": 22.86
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Other Rice"
+        }
+    },
+    {
+        "name": "DMart Premia Dal Khichadi (Dal / Rice Mix) : 500 g",
+        "image": "https://cdn.dmart.in/images/products/FEB110004082xx9FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "47.00",
+            "mrp": "66.00",
+            "discount": 28.79
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Other Rice"
+        }
+    },
+    {
+        "name": "Satyam Sama : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/IPowderMasala500gmSTYM3853xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "95.00",
+            "mrp": "103.00",
+            "discount": 7.77
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Other Rice"
+        }
+    },
+    {
+        "name": "DMart Premia Rice Masoori Boiled : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/SEP110004142xx19SEP23_5_B.jpg",
+        "price": {
+            "selling_price": "57.00",
+            "mrp": "75.00",
+            "discount": 24.0
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Rice & Rice Products",
+            "sub_sub": "Other Rice"
+        }
+    }
+]

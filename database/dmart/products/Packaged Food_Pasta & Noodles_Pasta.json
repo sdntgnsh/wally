@@ -1,0 +1,422 @@
+[
+    {
+        "name": "Borges Penne Rigate Durum Wheat Pasta : 500 g",
+        "image": "https://cdn.dmart.in/images/products/JUN120000257xx27JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "175.00",
+            "mrp": "350.00",
+            "discount": 50.0
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Maggi Pazzta Cheese Macaroni : 70 g",
+        "image": "https://cdn.dmart.in/images/products/KMacaroni70MGGI1450XX290421_5_B.jpg",
+        "price": {
+            "selling_price": "30.00",
+            "mrp": "35.00",
+            "discount": 14.29
+        },
+        "quantity": "70 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Borges Fusilli Durum Wheat Pasta : 500 g",
+        "image": "https://cdn.dmart.in/images/products/JUN120000252xx27JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "149.00",
+            "mrp": "350.00",
+            "discount": 57.43
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Borges Spaghetti Durum Wheat Pasta : 500 g",
+        "image": "https://cdn.dmart.in/images/products/JUN120000258xx27JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "175.00",
+            "mrp": "350.00",
+            "discount": 50.0
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Maggi Pazzta Masala Penne : 65 g",
+        "image": "https://cdn.dmart.in/images/products/KPasta65gmMGGI2381XX3000421_5_B.jpg",
+        "price": {
+            "selling_price": "30.00",
+            "mrp": "35.00",
+            "discount": 14.29
+        },
+        "quantity": "65 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Homechef Macaroni Elbow Pasta : 850 g",
+        "image": "https://cdn.dmart.in/images/products/JAN120006844xx2JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "63.00",
+            "mrp": "95.00",
+            "discount": 33.68
+        },
+        "quantity": "850 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Borges Mini Penne Rigate Durum Wheat Pasta : 350 g",
+        "image": "https://cdn.dmart.in/images/products/OCT120000255xx5OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "49.00",
+            "mrp": "160.00",
+            "discount": 69.38
+        },
+        "quantity": "350 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Borges Macaroni Durum Wheat Pasta : 350 g",
+        "image": "https://cdn.dmart.in/images/products/OCT120006601xx5OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "80.00",
+            "mrp": "160.00",
+            "discount": 50.0
+        },
+        "quantity": "350 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Maggi Pazzta Tomato Twist : 64 g",
+        "image": "https://cdn.dmart.in/images/products/KPastaNNoodles64gmMGGI2454XX300421_5_B.jpg",
+        "price": {
+            "selling_price": "33.00",
+            "mrp": "35.00",
+            "discount": 5.71
+        },
+        "quantity": "64 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Borges Mini Fusilli Durum Wheat Pasta : 350 g",
+        "image": "https://cdn.dmart.in/images/products/OCT120000254xx5OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "49.00",
+            "mrp": "160.00",
+            "discount": 69.38
+        },
+        "quantity": "350 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Blue Bird Penne Pasta : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN120000530xx1JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "67.00",
+            "mrp": "135.00",
+            "discount": 50.37
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Blue Bird Elbow Macaroni Pasta : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN120000532xx1JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "67.00",
+            "mrp": "135.00",
+            "discount": 50.37
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Home Chef Pasta Fusilli : 500 g",
+        "image": "https://cdn.dmart.in/images/products/AUG120006609xx2AUG23_5_B.jpg",
+        "price": {
+            "selling_price": "55.00",
+            "mrp": "100.00",
+            "discount": 45.0
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Borges Farfalle Durum Wheat Pasta : 500 g",
+        "image": "https://cdn.dmart.in/images/products/JUN120000251xx27JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "149.00",
+            "mrp": "350.00",
+            "discount": 57.43
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Home Chef Pasta Penne : 500 g",
+        "image": "https://cdn.dmart.in/images/products/OCT120005123xx9OCT21_5_B.jpg",
+        "price": {
+            "selling_price": "55.00",
+            "mrp": "100.00",
+            "discount": 45.0
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Sunfeast Yippee Masala Pasta : 65 g",
+        "image": "https://cdn.dmart.in/images/products/IPasta70gSFST2452xx100521_5_B.jpg",
+        "price": {
+            "selling_price": "27.00",
+            "mrp": "35.00",
+            "discount": 22.86
+        },
+        "quantity": "65 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Blue Bird Fusilli Pasta : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN120000531xx1JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "67.00",
+            "mrp": "135.00",
+            "discount": 50.37
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Sunfeast Yippee Pasta Cheese : 65 gms",
+        "image": "https://cdn.dmart.in/images/products/DEC120000265xx2DEC22_5_B.jpg",
+        "price": {
+            "selling_price": "27.00",
+            "mrp": "35.00",
+            "discount": 22.86
+        },
+        "quantity": "65 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Sunfeast Yippee Creamy Corn Tricolour Pasta : 65 g",
+        "image": "https://cdn.dmart.in/images/products/DEC120000269xx13DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "27.00",
+            "mrp": "35.00",
+            "discount": 22.86
+        },
+        "quantity": "65 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Barilla Penne Rigate : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/LPASTA500gmBari26xx211220_5_B.jpg",
+        "price": {
+            "selling_price": "278.00",
+            "mrp": "329.00",
+            "discount": 15.5
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Home Chef Pasta Macaroni Elbow : 400 g",
+        "image": "https://cdn.dmart.in/images/products/OCT120002933xx11OCT23_5_B.jpg",
+        "price": {
+            "selling_price": "39.00",
+            "mrp": "45.00",
+            "discount": 13.33
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Barilla Farfalle : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/LPASTA500gmBari9xx9521_5_B.jpg",
+        "price": {
+            "selling_price": "259.00",
+            "mrp": "329.00",
+            "discount": 21.28
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Barilla Fusilli Pasta : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/LPASTA500gmBari2xx8521400_5_B.jpg",
+        "price": {
+            "selling_price": "264.00",
+            "mrp": "329.00",
+            "discount": 19.76
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Home Chef Instant Pasta Masala Classic : 69.5 g",
+        "image": "https://cdn.dmart.in/images/products/FEB120007758xx3FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "19.00",
+            "mrp": "32.00",
+            "discount": 40.62
+        },
+        "quantity": "69.5 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Home Chef Instant Pasta Tangy Tomato : 68.5 g",
+        "image": "https://cdn.dmart.in/images/products/FEB120007759xx3FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "19.00",
+            "mrp": "32.00",
+            "discount": 40.62
+        },
+        "quantity": "68.5 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Home Chef Instant Pasta Cheesy Macaroni : 75 g",
+        "image": "https://cdn.dmart.in/images/products/FEB120007760xx3FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "19.00",
+            "mrp": "32.00",
+            "discount": 40.62
+        },
+        "quantity": "75 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Borges Macaroni Durum Wheat Pasta : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/APR120007929xx11APR25_5_B.jpg",
+        "price": {
+            "selling_price": "150.00",
+            "mrp": "300.00",
+            "discount": 50.0
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    },
+    {
+        "name": "Borges Penne Rigate Durum Wheat Pasta : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/APR120007930xx11APR25_5_B.jpg",
+        "price": {
+            "selling_price": "150.00",
+            "mrp": "300.00",
+            "discount": 50.0
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Pasta"
+        }
+    }
+]

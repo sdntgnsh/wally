@@ -1,0 +1,182 @@
+[
+    {
+        "name": "DMart Premia Makhana : 200 g",
+        "image": "https://cdn.dmart.in/images/products/SEP110004101xx19SEP23_4_B.jpg",
+        "price": {
+            "selling_price": "408.00",
+            "mrp": "573.00",
+            "discount": 28.8
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Makhana"
+        }
+    },
+    {
+        "name": "DMart Swaad Makhana : 100 g",
+        "image": "https://cdn.dmart.in/images/products/NOV110004667xx18NOV24_5_B.jpg",
+        "price": {
+            "selling_price": "164.00",
+            "mrp": "230.00",
+            "discount": 28.7
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Makhana"
+        }
+    },
+    {
+        "name": "Khetika Naturale Premium Raw Makhana : 250 g",
+        "image": "https://cdn.dmart.in/images/products/DEC110004694xx18DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "425.00",
+            "mrp": "649.00",
+            "discount": 34.51
+        },
+        "quantity": "250 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Makhana"
+        }
+    },
+    {
+        "name": "Farmley Prasadam Makhana Pouch : 200 g",
+        "image": "https://cdn.dmart.in/images/products/FEB120006123xx16FEB23_5_B.jpg",
+        "price": {
+            "selling_price": "349.00",
+            "mrp": "595.00",
+            "discount": 41.34
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Makhana"
+        }
+    },
+    {
+        "name": "Morya Phool Makhana : 200 g",
+        "image": "https://cdn.dmart.in/images/products/JAN110004266xx5JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "315.00",
+            "mrp": "499.00",
+            "discount": 36.87
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Makhana"
+        }
+    },
+    {
+        "name": "Satyam Makhana : 50 gms",
+        "image": "https://cdn.dmart.in/images/products/JDryFruits50gmSTYM578xx280521_5_B.jpg",
+        "price": {
+            "selling_price": "141.00",
+            "mrp": "152.00",
+            "discount": 7.24
+        },
+        "quantity": "50 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Makhana"
+        }
+    },
+    {
+        "name": "Farmley Himalayan Salted Makhana Jar : 83 g",
+        "image": "https://cdn.dmart.in/images/products/MAY120006415xx3MAY23_5_B.jpg",
+        "price": {
+            "selling_price": "205.00",
+            "mrp": "259.00",
+            "discount": 20.85
+        },
+        "quantity": "83 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Makhana"
+        }
+    },
+    {
+        "name": "Farmley Peri Peri Makhana Jar : 83 g",
+        "image": "https://cdn.dmart.in/images/products/FEB120006121xx23FEB23_5_B.jpg",
+        "price": {
+            "selling_price": "205.00",
+            "mrp": "259.00",
+            "discount": 20.85
+        },
+        "quantity": "83 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Makhana"
+        }
+    },
+    {
+        "name": "Farmley Cream & Onion Makhana Jar : 83 g",
+        "image": "https://cdn.dmart.in/images/products/FEB120006122xx16FEB23_5_B.jpg",
+        "price": {
+            "selling_price": "204.00",
+            "mrp": "259.00",
+            "discount": 21.24
+        },
+        "quantity": "83 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Makhana"
+        }
+    },
+    {
+        "name": "Farmley Minty Pudina Makhana Jar : 83 g",
+        "image": "https://cdn.dmart.in/images/products/MAY120006416xx3MAY23_5_B.jpg",
+        "price": {
+            "selling_price": "165.00",
+            "mrp": "259.00",
+            "discount": 36.29
+        },
+        "quantity": "83 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Makhana"
+        }
+    },
+    {
+        "name": "Farmley Cheese & Herbs Makhana : 83 g",
+        "image": "https://cdn.dmart.in/images/products/FEB120006913xx16FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "205.00",
+            "mrp": "259.00",
+            "discount": 20.85
+        },
+        "quantity": "83 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Makhana"
+        }
+    },
+    {
+        "name": "Farmley Tangy Tomato Makhana Jar : 83 g",
+        "image": "https://cdn.dmart.in/images/products/MAY120006417xx3MAY23_5_B.jpg",
+        "price": {
+            "selling_price": "205.00",
+            "mrp": "259.00",
+            "discount": 20.85
+        },
+        "quantity": "83 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Makhana"
+        }
+    }
+]

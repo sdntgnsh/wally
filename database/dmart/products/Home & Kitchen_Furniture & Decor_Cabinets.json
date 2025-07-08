@@ -1,0 +1,32 @@
+[
+    {
+        "name": "Prima Alfa 1 Mini Plastic Cabinet Weather Brown : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUL220000105xx1JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "2499.00",
+            "mrp": "3515.00",
+            "discount": 28.9
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Furniture & Decor",
+            "sub_sub": "Cabinets"
+        }
+    },
+    {
+        "name": "Prima Alfa 1 Mini Plastic Cabinet Camel Brown : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUL220000106xx1JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "2499.00",
+            "mrp": "3515.00",
+            "discount": 28.9
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Furniture & Decor",
+            "sub_sub": "Cabinets"
+        }
+    }
+]

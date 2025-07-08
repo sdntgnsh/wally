@@ -1,0 +1,212 @@
+[
+    {
+        "name": "Amul Pure Ghee Pouch (500 ml) : 452 g",
+        "image": "https://cdn.dmart.in/images/products/JGhee500mlAmul479xx260521_4_B.jpg",
+        "price": {
+            "selling_price": "307.00",
+            "mrp": "330.00",
+            "discount": 6.97
+        },
+        "quantity": "452 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Ghee & Vanaspati",
+            "sub_sub": "Ghee"
+        }
+    },
+    {
+        "name": "Haldiram's Deshi Ghee (1 L) : 905 g",
+        "image": "https://cdn.dmart.in/images/products/NOV110003642xx7NOV22_5_B.jpg",
+        "price": {
+            "selling_price": "545.00",
+            "mrp": "660.00",
+            "discount": 17.42
+        },
+        "quantity": "905 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Ghee & Vanaspati",
+            "sub_sub": "Ghee"
+        }
+    },
+    {
+        "name": "Sagar Pure Ghee Pouch (1 L) : 905 g",
+        "image": "https://cdn.dmart.in/images/products/JGhee5LSagar487xx010621_5_B.jpg",
+        "price": {
+            "selling_price": "599.00",
+            "mrp": "650.00",
+            "discount": 7.85
+        },
+        "quantity": "905 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Ghee & Vanaspati",
+            "sub_sub": "Ghee"
+        }
+    },
+    {
+        "name": "Govind Pure Ghee Pouch (1 L) : 905 g",
+        "image": "https://cdn.dmart.in/images/products/DEC110001390xx9DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "584.00",
+            "mrp": "760.00",
+            "discount": 23.16
+        },
+        "quantity": "905 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Ghee & Vanaspati",
+            "sub_sub": "Ghee"
+        }
+    },
+    {
+        "name": "Amul Pure Ghee Tin (1 L) : 905 g",
+        "image": "https://cdn.dmart.in/images/products/IGhee1LAMUL3380xx260521_5_B.jpg",
+        "price": {
+            "selling_price": "625.00",
+            "mrp": "660.00",
+            "discount": 5.3
+        },
+        "quantity": "905 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Ghee & Vanaspati",
+            "sub_sub": "Ghee"
+        }
+    },
+    {
+        "name": "Chitale Dairy Ghee Box (1 L) : 904 g",
+        "image": "https://cdn.dmart.in/images/products/KGhee1LCTL828xx310521_5_B.jpg",
+        "price": {
+            "selling_price": "665.00",
+            "mrp": "700.00",
+            "discount": 5.0
+        },
+        "quantity": "904 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Ghee & Vanaspati",
+            "sub_sub": "Ghee"
+        }
+    },
+    {
+        "name": "Nutralite Doodh Shakti Pure Ghee : 905 g",
+        "image": "https://cdn.dmart.in/images/products/APR110003323xx28APR25_5_B.jpg",
+        "price": {
+            "selling_price": "529.00",
+            "mrp": "660.00",
+            "discount": 19.85
+        },
+        "quantity": "905 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Ghee & Vanaspati",
+            "sub_sub": "Ghee"
+        }
+    },
+    {
+        "name": "GRB Ghee Jar (200 ml) : 182 g",
+        "image": "https://cdn.dmart.in/images/products/MAR110001439xx19MAR23_5_B.jpg",
+        "price": {
+            "selling_price": "119.00",
+            "mrp": "186.00",
+            "discount": 36.02
+        },
+        "quantity": "182 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Ghee & Vanaspati",
+            "sub_sub": "Ghee"
+        }
+    },
+    {
+        "name": "Sagar Pure Ghee Tin (5 L) : 4.52 kg",
+        "image": "https://cdn.dmart.in/images/products/JGhee5LSagar487xx260521_5_B.jpg",
+        "price": {
+            "selling_price": "3050.00",
+            "mrp": "3275.00",
+            "discount": 6.87
+        },
+        "quantity": "4.52 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Ghee & Vanaspati",
+            "sub_sub": "Ghee"
+        }
+    },
+    {
+        "name": "GRB Ghee Pouch : 910 g",
+        "image": "https://cdn.dmart.in/images/products/JAN110001444xx20JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "610.00",
+            "mrp": "833.00",
+            "discount": 26.77
+        },
+        "quantity": "910 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Ghee & Vanaspati",
+            "sub_sub": "Ghee"
+        }
+    },
+    {
+        "name": "Amul Pure Ghee Jar : 500 ml",
+        "image": "https://cdn.dmart.in/images/products/LDOUBLEBEDSHEET500mlAmul22xx260521_5_B.jpg",
+        "price": {
+            "selling_price": "311.00",
+            "mrp": "335.00",
+            "discount": 7.16
+        },
+        "quantity": "500 ml",
+        "category": {
+            "main": "Grocery",
+            "sub": "Ghee & Vanaspati",
+            "sub_sub": "Ghee"
+        }
+    },
+    {
+        "name": "GRB Ghee Tin : 1 L",
+        "image": "https://cdn.dmart.in/images/products/AUG110004535xx16AUG24_5_B.jpg",
+        "price": {
+            "selling_price": "705.00",
+            "mrp": "910.00",
+            "discount": 22.53
+        },
+        "quantity": "1 L",
+        "category": {
+            "main": "Grocery",
+            "sub": "Ghee & Vanaspati",
+            "sub_sub": "Ghee"
+        }
+    },
+    {
+        "name": "Parsi Dairy Farm Buffalo Ghee Jar (500 ml) : 452 g",
+        "image": "https://cdn.dmart.in/images/products/FEB110001397xx2FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "724.00",
+            "mrp": "875.00",
+            "discount": 17.26
+        },
+        "quantity": "500 ml",
+        "category": {
+            "main": "Grocery",
+            "sub": "Ghee & Vanaspati",
+            "sub_sub": "Ghee"
+        }
+    },
+    {
+        "name": "Haribol A2 Desi Gir Cow Ghee (250 ml) : 225 g",
+        "image": "https://cdn.dmart.in/images/products/FEB110004804xx13FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "440.00",
+            "mrp": "550.00",
+            "discount": 20.0
+        },
+        "quantity": "225 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Ghee & Vanaspati",
+            "sub_sub": "Ghee"
+        }
+    }
+]

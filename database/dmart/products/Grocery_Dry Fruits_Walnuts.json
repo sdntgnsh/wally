@@ -1,0 +1,197 @@
+[
+    {
+        "name": "Nutraj Daily Walnut Kernels : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/JAN110003227xx31JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "519.00",
+            "mrp": "899.00",
+            "discount": 42.27
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Walnuts"
+        }
+    },
+    {
+        "name": "DMart Swaad Akrod Whole : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/JAN110004310xx30JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "516.00",
+            "mrp": "670.00",
+            "discount": 22.99
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Walnuts"
+        }
+    },
+    {
+        "name": "DMart Premia Akrod Magaj (Walnut Kernels) : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000070xx12NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "221.00",
+            "mrp": "310.00",
+            "discount": 28.71
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Walnuts"
+        }
+    },
+    {
+        "name": "Nutraj California Walnut Kernels (Akrod Magaj) : 250 gms",
+        "image": "https://cdn.dmart.in/images/products/MAY110001223xx13MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "323.00",
+            "mrp": "499.00",
+            "discount": 35.27
+        },
+        "quantity": "250 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Walnuts"
+        }
+    },
+    {
+        "name": "DMart Premia Akrod (Walnut) Whole : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/NOV110003338xx30NOV22_5_B.jpg",
+        "price": {
+            "selling_price": "826.00",
+            "mrp": "1075.00",
+            "discount": 23.16
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Walnuts"
+        }
+    },
+    {
+        "name": "Wonderland California Inshell Walnuts : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/JUN110001425xx26JUN25_5_B.jpg",
+        "price": {
+            "selling_price": "509.00",
+            "mrp": "950.00",
+            "discount": 46.42
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Walnuts"
+        }
+    },
+    {
+        "name": "Nutraj Kashmir Walnut Kernels : 250 gms",
+        "image": "https://cdn.dmart.in/images/products/APR110003804xx12APR23_5_B.jpg",
+        "price": {
+            "selling_price": "309.00",
+            "mrp": "499.00",
+            "discount": 38.08
+        },
+        "quantity": "250 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Walnuts"
+        }
+    },
+    {
+        "name": "Prov Premium Whole Walnut : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/MAY110004038xx2MAY23_4_B.jpg",
+        "price": {
+            "selling_price": "279.00",
+            "mrp": "649.00",
+            "discount": 57.01
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Walnuts"
+        }
+    },
+    {
+        "name": "Prov Premium Walnut Extra Light Halves : 250 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110004034xx1NOV24_5_B.jpg",
+        "price": {
+            "selling_price": "399.00",
+            "mrp": "549.00",
+            "discount": 27.32
+        },
+        "quantity": "250 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Walnuts"
+        }
+    },
+    {
+        "name": "KMK Walnut Kernel (Akrod) : 150 gms",
+        "image": "https://cdn.dmart.in/images/products/OCT110001315xx12OCT22_5_B.jpg",
+        "price": {
+            "selling_price": "260.00",
+            "mrp": "325.00",
+            "discount": 20.0
+        },
+        "quantity": "150 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Walnuts"
+        }
+    },
+    {
+        "name": "KMK Walnut Shell (Whole) : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/MAR110003027xx20MAR24_5_B.jpg",
+        "price": {
+            "selling_price": "435.00",
+            "mrp": "540.00",
+            "discount": 19.44
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Walnuts"
+        }
+    },
+    {
+        "name": "Carnival Premium Walnut : 250 gms",
+        "image": "https://cdn.dmart.in/images/products/DEC110003647xx12DEC22_5_B.jpg",
+        "price": {
+            "selling_price": "466.00",
+            "mrp": "665.00",
+            "discount": 29.92
+        },
+        "quantity": "250 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Walnuts"
+        }
+    },
+    {
+        "name": "Wonderland California Walnut Kernels : 200 g",
+        "image": "https://cdn.dmart.in/images/products/JUN110005070xx6JUN25_5_B.jpg",
+        "price": {
+            "selling_price": "199.00",
+            "mrp": "435.00",
+            "discount": 54.25
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Walnuts"
+        }
+    }
+]

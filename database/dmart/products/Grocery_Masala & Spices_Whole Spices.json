@@ -1,0 +1,1292 @@
+[
+    {
+        "name": "DMart Premia Jeera : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000403xx20NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "69.00",
+            "mrp": "90.00",
+            "discount": 23.33
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Singdana (Groundnut) : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/JWholeSpices500gmSTYM554xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "109.00",
+            "mrp": "117.00",
+            "discount": 6.84
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Green Elaichi : 50 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000412xx27NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "212.00",
+            "mrp": "298.00",
+            "discount": 28.86
+        },
+        "quantity": "50 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Black Pepper : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000286xx11NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "120.00",
+            "mrp": "169.00",
+            "discount": 28.99
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Green Elaichi Economy : 10 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000277xx11NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "35.00",
+            "mrp": "49.00",
+            "discount": 28.57
+        },
+        "quantity": "10 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Dhaniya : 400 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000436xx20NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "96.00",
+            "mrp": "136.00",
+            "discount": 29.41
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Jeera : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/IWholeSpices200gmSTYM3965xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "144.00",
+            "mrp": "155.00",
+            "discount": 7.1
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Dry Coconut : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000408xx27NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "218.00",
+            "mrp": "306.00",
+            "discount": 28.76
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Badishep : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000424xx27NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "76.00",
+            "mrp": "106.00",
+            "discount": 28.3
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Til White : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000430xx20NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "82.00",
+            "mrp": "116.00",
+            "discount": 29.31
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Lukhnowi Badishep : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/JAN110000278xx12JAN22_5_B.jpg",
+        "price": {
+            "selling_price": "42.00",
+            "mrp": "60.00",
+            "discount": 30.0
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Farmley Premium Pumpkin Seeds : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/DEC110004044xx13DEC23_5_B.jpg",
+        "price": {
+            "selling_price": "145.00",
+            "mrp": "259.00",
+            "discount": 44.02
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Cassia Taj : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000296xx11NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "68.00",
+            "mrp": "96.00",
+            "discount": 29.17
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Khas Khas : 50 gms",
+        "image": "https://cdn.dmart.in/images/products/MAY110003287xx24MAY22_5_B.jpg",
+        "price": {
+            "selling_price": "101.00",
+            "mrp": "141.00",
+            "discount": 28.37
+        },
+        "quantity": "50 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Emli : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/MAY110000432xx23MAY22_4_B.jpg",
+        "price": {
+            "selling_price": "133.00",
+            "mrp": "187.00",
+            "discount": 28.88
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Ajma : 100 g",
+        "image": "https://cdn.dmart.in/images/products/NOV110000000xx11NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "30.00",
+            "mrp": "42.00",
+            "discount": 28.57
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Lawang : 20 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000311xx25NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "35.00",
+            "mrp": "49.00",
+            "discount": 28.57
+        },
+        "quantity": "20 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Rai Small : 200 g",
+        "image": "https://cdn.dmart.in/images/products/MAY110000446xx9MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "25.00",
+            "mrp": "35.00",
+            "discount": 28.57
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Khobra (Coconut) : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/JWholeSpices200gmSTYM552xx205021_6_B.jpg",
+        "price": {
+            "selling_price": "130.00",
+            "mrp": "141.00",
+            "discount": 7.8
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Rai : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000434xx20NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "22.00",
+            "mrp": "32.00",
+            "discount": 31.25
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Guntur Chilli : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000283xx11NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "28.00",
+            "mrp": "40.00",
+            "discount": 30.0
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Kasoori Methi : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000284xx11NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "63.00",
+            "mrp": "89.00",
+            "discount": 29.21
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Premchand Gold Dhana Dal : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN110001023xx9JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "70.00",
+            "mrp": "90.00",
+            "discount": 22.22
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Grated Dry Coconut : 200 g",
+        "image": "https://cdn.dmart.in/images/products/MAY110003122xx24MAY22_5_B.jpg",
+        "price": {
+            "selling_price": "92.00",
+            "mrp": "130.00",
+            "discount": 29.23
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Roasted Badishep : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000279xx11NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "22.00",
+            "mrp": "29.00",
+            "discount": 24.14
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Farmley Premium Sunflower Seeds : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/DEC110004043xx13DEC23_5_B.jpg",
+        "price": {
+            "selling_price": "89.00",
+            "mrp": "159.00",
+            "discount": 44.03
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Elaichi : 50 gms",
+        "image": "https://cdn.dmart.in/images/products/IWholeSpices50gmSTYM3961xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "354.00",
+            "mrp": "381.00",
+            "discount": 7.09
+        },
+        "quantity": "50 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Farmley Premium Chia Seeds : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/FEB110004042xx12FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "119.00",
+            "mrp": "199.00",
+            "discount": 40.2
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Masala Elaichi : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000282xx11NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "337.00",
+            "mrp": "473.00",
+            "discount": 28.75
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Sabja (Basil Seeds) : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000313xx27NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "25.00",
+            "mrp": "39.00",
+            "discount": 35.9
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Star Anise (Badiyan) : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000456xx20NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "106.00",
+            "mrp": "143.00",
+            "discount": 25.87
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Methi : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000449xx20NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "46.00",
+            "mrp": "65.00",
+            "discount": 29.23
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Dhaniya Dal : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000292xx11NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "36.00",
+            "mrp": "51.00",
+            "discount": 29.41
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Badishop : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/IWholeSpices100gSTYM3953xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "90.00",
+            "mrp": "97.00",
+            "discount": 7.22
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Chilli Kashmiri : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN110000280xx30JUN22_4_B.jpg",
+        "price": {
+            "selling_price": "61.00",
+            "mrp": "86.00",
+            "discount": 29.07
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Til Black : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000469xx27NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "52.00",
+            "mrp": "73.00",
+            "discount": 28.77
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Ajma : 200 g",
+        "image": "https://cdn.dmart.in/images/products/MAY110003120xx24MAY22_4_B.jpg",
+        "price": {
+            "selling_price": "63.00",
+            "mrp": "90.00",
+            "discount": 30.0
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Alsi : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000316xx27NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "14.00",
+            "mrp": "20.00",
+            "discount": 30.0
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Miri (Black Pepper) : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/IWholeSpices100gSTYM3975xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "193.00",
+            "mrp": "208.00",
+            "discount": 7.21
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Tamarind : 500 g",
+        "image": "https://cdn.dmart.in/images/products/MAY110003249xx24MAY22_5_B.jpg",
+        "price": {
+            "selling_price": "113.00",
+            "mrp": "135.00",
+            "discount": 16.3
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Jaipatri (Mace) : 20 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000458xx20NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "120.00",
+            "mrp": "169.00",
+            "discount": 28.99
+        },
+        "quantity": "20 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Chilli Guntur Stemless : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN110001668xx30JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "34.00",
+            "mrp": "48.00",
+            "discount": 29.17
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Tej Patta : 50 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000303xx14NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "22.00",
+            "mrp": "31.00",
+            "discount": 29.03
+        },
+        "quantity": "50 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Amsul Wet Kokam : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000310xx27NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "133.00",
+            "mrp": "187.00",
+            "discount": 28.88
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Kashmiri Chilly : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/IWholeSpices100gSTYM3967xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "107.00",
+            "discount": 7.48
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Bedgi Chilli : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000291xx11NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "47.00",
+            "mrp": "67.00",
+            "discount": 29.85
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Dhania : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/IWholeSpices200gmSTYM3959xx280521_5_B.jpg",
+        "price": {
+            "selling_price": "106.00",
+            "mrp": "114.00",
+            "discount": 7.02
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Nisarga Dry Coconut : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110002069xx24NOV22_5_B.jpg",
+        "price": {
+            "selling_price": "189.00",
+            "mrp": "300.00",
+            "discount": 37.0
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Elaichi Big : 50 gms",
+        "image": "https://cdn.dmart.in/images/products/IWholeSpices50gmSTYM3963xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "310.00",
+            "mrp": "334.00",
+            "discount": 7.19
+        },
+        "quantity": "50 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Pumpkin Seeds : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/KMASALA100gmSATYAM6xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "96.00",
+            "mrp": "104.00",
+            "discount": 7.69
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Bedgi Chilly : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/IWholeSpices100gSTYM3955xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "79.00",
+            "mrp": "85.00",
+            "discount": 7.06
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Nutraj Cardamom (Elaichi) : 20 g",
+        "image": "https://cdn.dmart.in/images/products/MAR110004369xx28MAR24_5_B.jpg",
+        "price": {
+            "selling_price": "79.00",
+            "mrp": "120.00",
+            "discount": 34.17
+        },
+        "quantity": "20 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Dinkh (Edible Gum) : 100 g",
+        "image": "https://cdn.dmart.in/images/products/NOV110000556xx27NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "42.00",
+            "mrp": "59.00",
+            "discount": 28.81
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Jaifal : 4 Pieces",
+        "image": "https://cdn.dmart.in/images/products/NOV110000441xx27NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "47.00",
+            "mrp": "66.00",
+            "discount": 28.79
+        },
+        "quantity": "4 U",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Amrut Dhana Dal : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/JUL110002078xx24JUL22_5_B.jpg",
+        "price": {
+            "selling_price": "62.00",
+            "mrp": "125.00",
+            "discount": 50.4
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Kalvanji : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000475xx27NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "39.00",
+            "mrp": "55.00",
+            "discount": 29.09
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Kokam Rind Lonavala : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000474xx20NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "81.00",
+            "mrp": "154.00",
+            "discount": 47.4
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Ajma : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/IWholeSpices100gSTYM3949xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "90.00",
+            "mrp": "97.00",
+            "discount": 7.22
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Nutraj Pumpkin Seeds Pouch : 100 g",
+        "image": "https://cdn.dmart.in/images/products/OCT110004651xx18OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "79.00",
+            "mrp": "99.00",
+            "discount": 20.2
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Rai : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/IWholeSpices200gmSTYM3979xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "44.00",
+            "mrp": "48.00",
+            "discount": 8.33
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Watermelon Seed : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/KWHOLEspice200gmSaty4xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "219.00",
+            "mrp": "240.00",
+            "discount": 8.75
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Lavang : 50 gms",
+        "image": "https://cdn.dmart.in/images/products/IWholeSpices50gmSTYM3971xx280521_5_B.jpg",
+        "price": {
+            "selling_price": "122.00",
+            "mrp": "131.00",
+            "discount": 6.87
+        },
+        "quantity": "50 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Chia Seeds : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/KMASALA100gmSATYAM9xx280521_5_B.jpg",
+        "price": {
+            "selling_price": "61.00",
+            "mrp": "66.00",
+            "discount": 7.58
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Dry Ginger (Sunth) : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000455xx27NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "52.00",
+            "mrp": "73.00",
+            "discount": 28.77
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Tamarind : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/LMASALA500gmSaty6xx280521_5_B.jpg",
+        "price": {
+            "selling_price": "210.00",
+            "mrp": "230.00",
+            "discount": 8.7
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Amrut Rajwadi Mukhwas : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/SEP120004968xx10SEP21_5_B.jpg",
+        "price": {
+            "selling_price": "70.00",
+            "mrp": "140.00",
+            "discount": 50.0
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Amrut Roasted Sounf (Variyali) Mukhwas : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/SEP110003212xx10SEP21_5_B.jpg",
+        "price": {
+            "selling_price": "70.00",
+            "mrp": "140.00",
+            "discount": 50.0
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Sabja (Basil Seeds) : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/JWholeSpices100gmSTYM596xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "44.00",
+            "mrp": "58.00",
+            "discount": 24.14
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Methi : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/JWholeSpices100gmSTYM594xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "26.00",
+            "mrp": "28.00",
+            "discount": 7.14
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Taj (Cassia Bark) : 50 gms",
+        "image": "https://cdn.dmart.in/images/products/JWholeSpices50gmSTYM602xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "28.00",
+            "mrp": "31.00",
+            "discount": 9.68
+        },
+        "quantity": "50 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Sunflower Seeds : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/KMASALA100gmSATYAM8xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "57.00",
+            "mrp": "62.00",
+            "discount": 8.06
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Pandi Chilli : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/IWholeSpices100gSTYM3977xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "55.00",
+            "mrp": "60.00",
+            "discount": 8.33
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Garam Masala Whole : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/JWholeSpices100gmSTYM608xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "145.00",
+            "mrp": "156.00",
+            "discount": 7.05
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Halim : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000484xx26NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "21.00",
+            "mrp": "30.00",
+            "discount": 30.0
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Dagad Phool (Black Stone Flower) : 50 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000476xx26NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "54.00",
+            "mrp": "77.00",
+            "discount": 29.87
+        },
+        "quantity": "50 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Pumpkin Seeds Salted : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/KMASALA100gmSATYAM7xx280521_5_B.jpg",
+        "price": {
+            "selling_price": "112.00",
+            "mrp": "121.00",
+            "discount": 7.44
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Bore Chilly : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/IWholeSpices100gSTYM3957xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "125.00",
+            "mrp": "135.00",
+            "discount": 7.41
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Nimbu Phool (Citric Acid) : 50 gms",
+        "image": "https://cdn.dmart.in/images/products/NOV110000482xx20NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "13.00",
+            "mrp": "19.00",
+            "discount": 31.58
+        },
+        "quantity": "50 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Boughtout Bor Chilli : 100 g",
+        "image": "https://cdn.dmart.in/images/products/MAR110004787xx22MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "75.00",
+            "mrp": "99.00",
+            "discount": 24.24
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Nutraj Chia Seeds : 100 g",
+        "image": "https://cdn.dmart.in/images/products/OCT110004652xx18OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "45.00",
+            "mrp": "99.00",
+            "discount": 54.55
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Satyam Shajira : 20 gms",
+        "image": "https://cdn.dmart.in/images/products/JWholeSpices20gmSTYM600XX311216_1_B.jpg",
+        "price": {
+            "selling_price": "37.00",
+            "mrp": "42.00",
+            "discount": 11.9
+        },
+        "quantity": "20 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "DMart Premia Rai Red : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/MAY110001667xx24MAY22_5_B.jpg",
+        "price": {
+            "selling_price": "49.00",
+            "mrp": "69.00",
+            "discount": 28.99
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Amrut Roasted Alsi Mukhwas : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/SEP110003211xx10SEP21_5_B.jpg",
+        "price": {
+            "selling_price": "60.00",
+            "mrp": "120.00",
+            "discount": 50.0
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Goldiee Kasoori Methi : 50 g",
+        "image": "https://cdn.dmart.in/images/products/MAY110004461xx31MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "25.00",
+            "mrp": "50.00",
+            "discount": 50.0
+        },
+        "quantity": "50 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Amrut Dal Mukhwas : 200 g",
+        "image": "https://cdn.dmart.in/images/products/FEB110004795xx10FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "60.00",
+            "mrp": "120.00",
+            "discount": 50.0
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    },
+    {
+        "name": "Amrut Dal Mukhwas : 100 g",
+        "image": "https://cdn.dmart.in/images/products/FEB110004796xx10FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "32.00",
+            "mrp": "65.00",
+            "discount": 50.77
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Whole Spices"
+        }
+    }
+]

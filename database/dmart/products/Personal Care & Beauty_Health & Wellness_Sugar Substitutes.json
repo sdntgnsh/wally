@@ -1,0 +1,92 @@
+[
+    {
+        "name": "Sugar Free Natura Powder : 100 g",
+        "image": "https://cdn.dmart.in/images/products/ISugarfree100gSGRF3686xx070621_5_B.jpg",
+        "price": {
+            "selling_price": "145.00",
+            "mrp": "165.00",
+            "discount": 12.12
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Sugar Substitutes"
+        }
+    },
+    {
+        "name": "Sugar Free Gold Powder : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/ISugarfree100gSGRF3678xx070621_5_B.jpg",
+        "price": {
+            "selling_price": "145.00",
+            "mrp": "165.00",
+            "discount": 12.12
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Sugar Substitutes"
+        }
+    },
+    {
+        "name": "Sugar Free Green Stevia Powder : 200 g",
+        "image": "https://cdn.dmart.in/images/products/OCT110002722xx8OCT21_5_B.jpg",
+        "price": {
+            "selling_price": "235.00",
+            "mrp": "275.00",
+            "discount": 14.55
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Sugar Substitutes"
+        }
+    },
+    {
+        "name": "Nutrivalue Stevia Leaves - Natural Sweetener : 50 g",
+        "image": "https://cdn.dmart.in/images/products/DEC110001197xx14DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "110.00",
+            "mrp": "150.00",
+            "discount": 26.67
+        },
+        "quantity": "50 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Sugar Substitutes"
+        }
+    },
+    {
+        "name": "Sugar Free Natura Pellets : 500 Pellets",
+        "image": "https://cdn.dmart.in/images/products/ISugarfree500SGRF3682xx070621_5_B.jpg",
+        "price": {
+            "selling_price": "280.00",
+            "mrp": "320.00",
+            "discount": 12.5
+        },
+        "quantity": "500 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Sugar Substitutes"
+        }
+    },
+    {
+        "name": "Sugar Free Gold Pellets : 500 Pellets",
+        "image": "https://cdn.dmart.in/images/products/ISugarfree500SGRF3676xx070621_5_B.jpg",
+        "price": {
+            "selling_price": "280.00",
+            "mrp": "320.00",
+            "discount": 12.5
+        },
+        "quantity": "500 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Sugar Substitutes"
+        }
+    }
+]

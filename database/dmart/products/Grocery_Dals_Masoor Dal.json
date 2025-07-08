@@ -1,0 +1,77 @@
+[
+    {
+        "name": "DMart Premia Masoor Dal : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/SEP110004103xx19SEP23_5_B.jpg",
+        "price": {
+            "selling_price": "104.00",
+            "mrp": "132.00",
+            "discount": 21.21
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dals",
+            "sub_sub": "Masoor Dal"
+        }
+    },
+    {
+        "name": "DMart Swaad Masoor Dal : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/FEB110004910xx26FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "100.00",
+            "mrp": "127.00",
+            "discount": 21.26
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dals",
+            "sub_sub": "Masoor Dal"
+        }
+    },
+    {
+        "name": "Tata Sampann Masoor Dal : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/JAN110000923xx29JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "129.00",
+            "mrp": "164.00",
+            "discount": 21.34
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dals",
+            "sub_sub": "Masoor Dal"
+        }
+    },
+    {
+        "name": "Satyam Masur Dal : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/IMasoorDal500gmSTYM3209xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "83.00",
+            "mrp": "90.00",
+            "discount": 7.78
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dals",
+            "sub_sub": "Masoor Dal"
+        }
+    },
+    {
+        "name": "Tata Sampan Organic Unpolished Masoor Dal : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/LMASOORDal500gmTATA32xx190521_5_B.jpg",
+        "price": {
+            "selling_price": "96.00",
+            "mrp": "120.00",
+            "discount": 20.0
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dals",
+            "sub_sub": "Masoor Dal"
+        }
+    }
+]

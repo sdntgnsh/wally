@@ -1,0 +1,197 @@
+[
+    {
+        "name": "Bambino Roasted Vermicelli : 400 gms",
+        "image": "https://cdn.dmart.in/images/products/FEB120000246xx9FEB22_5_B.jpg",
+        "price": {
+            "selling_price": "60.00",
+            "mrp": "70.00",
+            "discount": 14.29
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Vermicelli"
+        }
+    },
+    {
+        "name": "Home Chef Roasted Vermicelli : 850 gms",
+        "image": "https://cdn.dmart.in/images/products/MAY120005124xx31MAY23_5_B.jpg",
+        "price": {
+            "selling_price": "67.00",
+            "mrp": "95.00",
+            "discount": 29.47
+        },
+        "quantity": "850 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Vermicelli"
+        }
+    },
+    {
+        "name": "MTR Vermicelli : 850 gms",
+        "image": "https://cdn.dmart.in/images/products/APR120000250xx22APR25_5_B.jpg",
+        "price": {
+            "selling_price": "70.00",
+            "mrp": "95.00",
+            "discount": 26.32
+        },
+        "quantity": "850 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Vermicelli"
+        }
+    },
+    {
+        "name": "Premium Seviyan Roasted : 450 gms",
+        "image": "https://cdn.dmart.in/images/products/KPastaNNoodles450gmPREM2462XX23421114_5_B.jpg",
+        "price": {
+            "selling_price": "55.00",
+            "mrp": "110.00",
+            "discount": 50.0
+        },
+        "quantity": "450 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Vermicelli"
+        }
+    },
+    {
+        "name": "Bambino Vermicelli : 400 gms",
+        "image": "https://cdn.dmart.in/images/products/IVermicelli425gBBNO149XX160721_5_B.jpg",
+        "price": {
+            "selling_price": "38.00",
+            "mrp": "46.00",
+            "discount": 17.39
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Vermicelli"
+        }
+    },
+    {
+        "name": "Home Chef Vermicelli : 850 gms",
+        "image": "https://cdn.dmart.in/images/products/OCT120002932xx11OCT23_5_B.jpg",
+        "price": {
+            "selling_price": "54.00",
+            "mrp": "80.00",
+            "discount": 32.5
+        },
+        "quantity": "850 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Vermicelli"
+        }
+    },
+    {
+        "name": "Concord Rice Sevai : 475 gms",
+        "image": "https://cdn.dmart.in/images/products/FEB120000248xx22FEB22_5_B.jpg",
+        "price": {
+            "selling_price": "105.00",
+            "mrp": "120.00",
+            "discount": 12.5
+        },
+        "quantity": "475 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Vermicelli"
+        }
+    },
+    {
+        "name": "Home Chef Plain Vermicelli : 400 g",
+        "image": "https://cdn.dmart.in/images/products/JAN120006845xx2JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "32.00",
+            "mrp": "42.00",
+            "discount": 23.81
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Vermicelli"
+        }
+    },
+    {
+        "name": "Hand Brand Roasted Vermicelli : 250 gms",
+        "image": "https://cdn.dmart.in/images/products/MAR120003494xx19MAR24_5_B.jpg",
+        "price": {
+            "selling_price": "30.00",
+            "mrp": "60.00",
+            "discount": 50.0
+        },
+        "quantity": "250 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Vermicelli"
+        }
+    },
+    {
+        "name": "MTR Roasted Vermicelli : 400 gms",
+        "image": "https://cdn.dmart.in/images/products/APR120000249xx22APR25_5_B.jpg",
+        "price": {
+            "selling_price": "52.00",
+            "mrp": "67.00",
+            "discount": 22.39
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Vermicelli"
+        }
+    },
+    {
+        "name": "MTR Vermicelli : 400 gms",
+        "image": "https://cdn.dmart.in/images/products/JAN120002902xx29JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "45.00",
+            "mrp": "55.00",
+            "discount": 18.18
+        },
+        "quantity": "400 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Vermicelli"
+        }
+    },
+    {
+        "name": "Hand Brand Plain Vermicelli : 250 gms",
+        "image": "https://cdn.dmart.in/images/products/MAR120003493xx19MAR24_6_B.jpg",
+        "price": {
+            "selling_price": "30.00",
+            "mrp": "60.00",
+            "discount": 50.0
+        },
+        "quantity": "250 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Vermicelli"
+        }
+    },
+    {
+        "name": "Hand Brand Premium Fried Lachha Seviyan : 200 g",
+        "image": "https://cdn.dmart.in/images/products/FEB120007796xx24FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "64.00",
+            "mrp": "80.00",
+            "discount": 20.0
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Pasta & Noodles",
+            "sub_sub": "Vermicelli"
+        }
+    }
+]

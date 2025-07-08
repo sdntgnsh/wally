@@ -1,0 +1,527 @@
+[
+    {
+        "name": "L'Oreal Casting Creme Gloss 300 Darkest Brown Hair Colour - 60 g + 60 ml : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JAN140000223xx5JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "495.00",
+            "mrp": "729.00",
+            "discount": 32.1
+        },
+        "quantity": "1 Unit",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "L'Oreal Casting Creme Gloss 400 Dark Brown Hair Colour - (60 g + 60 ml) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JAN140000221xx5JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "510.00",
+            "mrp": "729.00",
+            "discount": 30.04
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "L'Oreal Excellence Creme 3 Dark Brown Hair Colour : 72 ml + 100 g",
+        "image": "https://cdn.dmart.in/images/products/IHairColor72mlLORL1510xx050321_5_B.jpg",
+        "price": {
+            "selling_price": "649.00",
+            "mrp": "729.00",
+            "discount": 10.97
+        },
+        "quantity": "72 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Garnier Colour Naturals 1 Black Hair Colour - 60 ml + 50 g : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JAN140000211xx18JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "209.00",
+            "mrp": "229.00",
+            "discount": 8.73
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Garnier Colour Naturals 3 Darkest Brown Hair Colour - 60ml+50g : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/IHairColor100mlGNR814xx020821_5_B.jpg",
+        "price": {
+            "selling_price": "209.00",
+            "mrp": "229.00",
+            "discount": 8.73
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "L'Oreal Casting Creme Gloss 200 Ebony Black Hair Colour - (60 g + 60 ml) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JAN140000222xx5JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "579.00",
+            "mrp": "729.00",
+            "discount": 20.58
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "L'Oreal Excellence Creme 4 Natural Brown : 72 ml + 100 g",
+        "image": "https://cdn.dmart.in/images/products/JAN140000230xx5JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "709.00",
+            "mrp": "769.00",
+            "discount": 7.8
+        },
+        "quantity": "72 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Garnier Brown Black 3.0 Natural Cream Colour : 20 ml",
+        "image": "https://cdn.dmart.in/images/products/KHAIRCOLOUR20mlGNR2819xx050321_5_B.jpg",
+        "price": {
+            "selling_price": "37.00",
+            "mrp": "45.00",
+            "discount": 17.78
+        },
+        "quantity": "20 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Garnier Original Black 2.0 Natural Cream Colour : 20 ml",
+        "image": "https://cdn.dmart.in/images/products/KHAIRCOLOUR20mlGNR2821xx050321_5_B.jpg",
+        "price": {
+            "selling_price": "37.00",
+            "mrp": "45.00",
+            "discount": 17.78
+        },
+        "quantity": "20 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Garnier Black Naturals Natural Brown 4.0 Hair Colour : 20 ml+20 g",
+        "image": "https://cdn.dmart.in/images/products/LHAIRCOLOR20mlGarn36xx050321_5_B.jpg",
+        "price": {
+            "selling_price": "37.00",
+            "mrp": "45.00",
+            "discount": 17.78
+        },
+        "quantity": "20 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Garnier Colour Naturals 4 Brown Hair Colour - 60 ml + 50 g : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/IHairColor100mlGNR806xx020821_5_B.jpg",
+        "price": {
+            "selling_price": "213.00",
+            "mrp": "229.00",
+            "discount": 6.99
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Biotique Herb Colour 3N Darkest Brown : 50 g + 110 ml",
+        "image": "https://cdn.dmart.in/images/products/NOV140001510xx23NOV23_5_B.jpg",
+        "price": {
+            "selling_price": "187.00",
+            "mrp": "375.00",
+            "discount": 50.13
+        },
+        "quantity": "110 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Godrej Expert Rich Creme Natural Black 1 Hair Colour : 20 g",
+        "image": "https://cdn.dmart.in/images/products/JUN140000216xx3JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "34.00",
+            "mrp": "37.00",
+            "discount": 8.11
+        },
+        "quantity": "20 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "L'Oreal Casting Creme Gloss 500 Medium Brown Hair Colour - 60 g + 60 ml : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JAN140000220xx5JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "599.00",
+            "mrp": "729.00",
+            "discount": 17.83
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Indica Easy Natural Black 1 Hair Colour : 25 ml",
+        "image": "https://cdn.dmart.in/images/products/JAN140001206xx24JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "29.00",
+            "mrp": "40.00",
+            "discount": 27.5
+        },
+        "quantity": "25 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Godrej Expert Rich Creme Hair 4.06 Colour Dark Brown : 20 g",
+        "image": "https://cdn.dmart.in/images/products/JUN140000215xx3JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "34.00",
+            "mrp": "37.00",
+            "discount": 8.11
+        },
+        "quantity": "20 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Godrej Nupur Henna : 120 g",
+        "image": "https://cdn.dmart.in/images/products/NOV140000232xx23NOV23_5_B.jpg",
+        "price": {
+            "selling_price": "74.00",
+            "mrp": "80.00",
+            "discount": 7.5
+        },
+        "quantity": "120 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Biotique HerbColour 1N Natural Black : 50 g + 110 ml",
+        "image": "https://cdn.dmart.in/images/products/NOV140001509xx23NOV23_5_B.jpg",
+        "price": {
+            "selling_price": "187.00",
+            "mrp": "375.00",
+            "discount": 50.13
+        },
+        "quantity": "110 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Godrej Expert Rich Creme Hair Colour 3 Black Brown : 20 gms",
+        "image": "https://cdn.dmart.in/images/products/DEC140000214xx9DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "34.00",
+            "mrp": "37.00",
+            "discount": 8.11
+        },
+        "quantity": "20 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Garnier Colour Naturals 3.16 Burgundy Hair Colour - 60 ml + 50 g : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAY140000212xx8MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "209.00",
+            "mrp": "229.00",
+            "discount": 8.73
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Godrej Expert Rich Creme Natural Brown 4 Hair Colour : 20 g",
+        "image": "https://cdn.dmart.in/images/products/JUN140000217xx3JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "34.00",
+            "mrp": "37.00",
+            "discount": 8.11
+        },
+        "quantity": "20 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Garnier Men Shampoo Colour 1.0 Natural Black - 10 ml +10 ml : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140003175xx28JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "32.00",
+            "mrp": "35.00",
+            "discount": 8.57
+        },
+        "quantity": "10 ml + 10 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Garnier Men Shampoo Colour 3.0 Brown Black - 10 ml + 10 ml : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140003176xx28JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "32.00",
+            "mrp": "35.00",
+            "discount": 8.57
+        },
+        "quantity": "10 ml + 10 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Garnier Deep Black 1.0 Natural Hair Colour : 20 ml",
+        "image": "https://cdn.dmart.in/images/products/APR140001708xx27APR22_5_B.jpg",
+        "price": {
+            "selling_price": "37.00",
+            "mrp": "45.00",
+            "discount": 17.78
+        },
+        "quantity": "20 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Garnier Ultra Hair Colour 7.3 Golden Brown - 55 ml + 50 g : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/FEB140004533xx13FEB23_5_B.jpg",
+        "price": {
+            "selling_price": "215.00",
+            "mrp": "249.00",
+            "discount": 13.65
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Streax Insta Shampoo Hair Colour 1 Natural Black : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/FEB140006233xx12FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "24.00",
+            "mrp": "48.00",
+            "discount": 50.0
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Streax Insta Shampoo Hair Colour 3 Dark Brown : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/FEB140006234xx12FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "24.00",
+            "mrp": "48.00",
+            "discount": 50.0
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Streax Gel Hair Colour 3 Dark Brown : 45 ml",
+        "image": "https://cdn.dmart.in/images/products/FEB140006243xx12FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "28.00",
+            "mrp": "40.00",
+            "discount": 30.0
+        },
+        "quantity": "45 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Streax Gel Hair Colour 3 Dark Brown : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/FEB140006241xx12FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "199.00",
+            "mrp": "275.00",
+            "discount": 27.64
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Neeta Mehandi Cone Brown : 4 x 20 gms",
+        "image": "https://cdn.dmart.in/images/products/JUL140005060xx14JUL23_5_B.jpg",
+        "price": {
+            "selling_price": "20.00",
+            "mrp": "40.00",
+            "discount": 50.0
+        },
+        "quantity": "20 g x 4 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Streax Gel Hair Colour 1 Natural Black : 45 ml",
+        "image": "https://cdn.dmart.in/images/products/FEB140006242xx12FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "28.00",
+            "mrp": "40.00",
+            "discount": 30.0
+        },
+        "quantity": "45 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Garnier Ultra Hair Colour 6.26 Plum Red - 55 ml + 50 g : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/FEB140004534xx13FEB23_5_B.jpg",
+        "price": {
+            "selling_price": "225.00",
+            "mrp": "249.00",
+            "discount": 9.64
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Streax Gel Hair Colour 1 Natural Black : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/FEB140006240xx12FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "199.00",
+            "mrp": "275.00",
+            "discount": 27.64
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Super Vasmol 33 Kesh Kala Hair Colour : 75 ml",
+        "image": "https://cdn.dmart.in/images/products/FEB140006236xx12FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "41.00",
+            "mrp": "49.00",
+            "discount": 16.33
+        },
+        "quantity": "75 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    },
+    {
+        "name": "Vlcc Natural & Herbal Henna : 120 g",
+        "image": "https://cdn.dmart.in/images/products/APR140006617xx29APR25_5_B.jpg",
+        "price": {
+            "selling_price": "30.00",
+            "mrp": "70.00",
+            "discount": 57.14
+        },
+        "quantity": "120 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Colour"
+        }
+    }
+]

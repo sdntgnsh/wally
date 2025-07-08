@@ -1,0 +1,227 @@
+[
+    {
+        "name": "DMart Premia Badam : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/FEB110003152xx26FEB23_5_B.jpg",
+        "price": {
+            "selling_price": "864.00",
+            "mrp": "1124.00",
+            "discount": 23.13
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Almonds"
+        }
+    },
+    {
+        "name": "DMart Swaad Badam : 500 g",
+        "image": "https://cdn.dmart.in/images/products/MAR110003643xx22MAR24_5_B.jpg",
+        "price": {
+            "selling_price": "395.00",
+            "mrp": "553.00",
+            "discount": 28.57
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Almonds"
+        }
+    },
+    {
+        "name": "ProV Select California Almonds : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/APR110003530xx9APR25_5_B.jpg",
+        "price": {
+            "selling_price": "799.00",
+            "mrp": "1349.00",
+            "discount": 40.77
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Almonds"
+        }
+    },
+    {
+        "name": "Nutraj California Almonds (Badam) : 500 g",
+        "image": "https://cdn.dmart.in/images/products/JAN110001119xx28JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "452.00",
+            "mrp": "599.00",
+            "discount": 24.54
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Almonds"
+        }
+    },
+    {
+        "name": "Wonderland California Almonds : 500 g",
+        "image": "https://cdn.dmart.in/images/products/JUL110001421xx11JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "439.00",
+            "mrp": "799.00",
+            "discount": 45.06
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Almonds"
+        }
+    },
+    {
+        "name": "DMart Premia Mamra Badam : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/MAY110003040xx24MAY22_4_B.jpg",
+        "price": {
+            "selling_price": "686.00",
+            "mrp": "892.00",
+            "discount": 23.09
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Almonds"
+        }
+    },
+    {
+        "name": "Tata Sampann California Almonds Whole : 200 g",
+        "image": "https://cdn.dmart.in/images/products/DEC110004705xx30DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "238.00",
+            "mrp": "305.00",
+            "discount": 21.97
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Almonds"
+        }
+    },
+    {
+        "name": "KMK Almond Mamra (Badam) : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/OCT110001414xx10OCT22_5_B.jpg",
+        "price": {
+            "selling_price": "575.00",
+            "mrp": "750.00",
+            "discount": 23.33
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Almonds"
+        }
+    },
+    {
+        "name": "KMK Almond American (Badam) : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/OCT110001310xx12OCT22_5_B.jpg",
+        "price": {
+            "selling_price": "215.00",
+            "mrp": "258.00",
+            "discount": 16.67
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Almonds"
+        }
+    },
+    {
+        "name": "DMart Premia Almonds Smoked : 100 g",
+        "image": "https://cdn.dmart.in/images/products/JAN110004253xx2JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "115.00",
+            "mrp": "230.00",
+            "discount": 50.0
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Almonds"
+        }
+    },
+    {
+        "name": "ProV Independence California Almonds : 500 g",
+        "image": "https://cdn.dmart.in/images/products/APR110003811xx9APR25_5_B.jpg",
+        "price": {
+            "selling_price": "399.00",
+            "mrp": "749.00",
+            "discount": 46.73
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Almonds"
+        }
+    },
+    {
+        "name": "Borges Almonds Blanched & Roasted : 500 g",
+        "image": "https://cdn.dmart.in/images/products/APR110004913xx2APR25_5_B.jpg",
+        "price": {
+            "selling_price": "749.00",
+            "mrp": "1500.00",
+            "discount": 50.07
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Almonds"
+        }
+    },
+    {
+        "name": "Borges Almonds Roasted : 500 g",
+        "image": "https://cdn.dmart.in/images/products/APR110004914xx2APR25_5_B.jpg",
+        "price": {
+            "selling_price": "749.00",
+            "mrp": "1400.00",
+            "discount": 46.5
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Almonds"
+        }
+    },
+    {
+        "name": "Mahaa Rajaa Ayush Almond : 225 g",
+        "image": "https://cdn.dmart.in/images/products/MAR110004965xx27MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "239.00",
+            "mrp": "349.00",
+            "discount": 31.52
+        },
+        "quantity": "225 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Almonds"
+        }
+    },
+    {
+        "name": "Mahaa Rajaa Majestic Almonds : 454 g",
+        "image": "https://cdn.dmart.in/images/products/MAR110004966xx27MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "499.00",
+            "mrp": "799.00",
+            "discount": 37.55
+        },
+        "quantity": "454 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Dry Fruits",
+            "sub_sub": "Almonds"
+        }
+    }
+]

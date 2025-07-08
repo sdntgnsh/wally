@@ -1,0 +1,167 @@
+[
+    {
+        "name": "Vicks Vaporub : 105 ml",
+        "image": "https://cdn.dmart.in/images/products/NOV140001792xx30NOV23_5_B.jpg",
+        "price": {
+            "selling_price": "306.00",
+            "mrp": "340.00",
+            "discount": 10.0
+        },
+        "quantity": "105 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Cold Relief"
+        }
+    },
+    {
+        "name": "Vicks Vaporub Xtra Strong : 50 ml",
+        "image": "https://cdn.dmart.in/images/products/SEP140006002xx30SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "185.00",
+            "mrp": "215.00",
+            "discount": 13.95
+        },
+        "quantity": "50 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Cold Relief"
+        }
+    },
+    {
+        "name": "Honitus Cough Syrup : 100 ml",
+        "image": "https://cdn.dmart.in/images/products/JUN140001790xx14JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "85.00",
+            "mrp": "125.00",
+            "discount": 32.0
+        },
+        "quantity": "100 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Cold Relief"
+        }
+    },
+    {
+        "name": "Vicks Inhaler : 2x0.5 ml",
+        "image": "https://cdn.dmart.in/images/products/APR140003272xx13APR23_5_B.jpg",
+        "price": {
+            "selling_price": "116.00",
+            "mrp": "129.00",
+            "discount": 10.08
+        },
+        "quantity": "2 x 0.5 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Cold Relief"
+        }
+    },
+    {
+        "name": "Adusol Tulsi Cough Syrup : 100 ml",
+        "image": "https://cdn.dmart.in/images/products/DEC140002957xx8DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "85.00",
+            "mrp": "110.00",
+            "discount": 22.73
+        },
+        "quantity": "100 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Cold Relief"
+        }
+    },
+    {
+        "name": "Vicks Babyrub : 25 ml",
+        "image": "https://cdn.dmart.in/images/products/LCOLDRELIEF25mlVick20xx160721_5_B.jpg",
+        "price": {
+            "selling_price": "112.00",
+            "mrp": "125.00",
+            "discount": 10.4
+        },
+        "quantity": "25 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Cold Relief"
+        }
+    },
+    {
+        "name": "Vicks Vaporub Xtra Strong : 25 ml",
+        "image": "https://cdn.dmart.in/images/products/SEP140006001xx30SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "109.00",
+            "mrp": "125.00",
+            "discount": 12.8
+        },
+        "quantity": "25 ml",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Cold Relief"
+        }
+    },
+    {
+        "name": "Yogi Kanthika Throat Relief : 70 Pills",
+        "image": "https://cdn.dmart.in/images/products/JUN140004157xx2JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "39.00",
+            "mrp": "50.00",
+            "discount": 22.0
+        },
+        "quantity": "70 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Cold Relief"
+        }
+    },
+    {
+        "name": "Vicks Cough Drops Double Power Warming Ginger : 25 Units",
+        "image": "https://cdn.dmart.in/images/products/AUG140005859xx9AUG24_5_B.jpg",
+        "price": {
+            "selling_price": "45.00",
+            "mrp": "50.00",
+            "discount": 10.0
+        },
+        "quantity": "25 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Cold Relief"
+        }
+    },
+    {
+        "name": "Vicks Cough Drops Double Power Cooling Menthol : 25 Units",
+        "image": "https://cdn.dmart.in/images/products/AUG140005858xx9AUG24_5_B.jpg",
+        "price": {
+            "selling_price": "40.00",
+            "mrp": "50.00",
+            "discount": 20.0
+        },
+        "quantity": "25 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Cold Relief"
+        }
+    },
+    {
+        "name": "Ketolin Alsi Lep Anti-Plast : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/APR140004791xx24APR23_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "105.00",
+            "discount": 5.71
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Health & Wellness",
+            "sub_sub": "Cold Relief"
+        }
+    }
+]

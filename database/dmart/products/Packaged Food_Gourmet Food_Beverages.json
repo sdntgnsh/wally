@@ -1,0 +1,137 @@
+[
+    {
+        "name": "Colombian Brew Instant Coffee Original : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/DEC130001397xx13DEC22_5_B.jpg",
+        "price": {
+            "selling_price": "200.00",
+            "mrp": "399.00",
+            "discount": 49.87
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Gourmet Food",
+            "sub_sub": "Beverages"
+        }
+    },
+    {
+        "name": "Colombian Brew Instant Coffee Nutty Hazelnut : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/DEC130001399xx13DEC22_5_B.jpg",
+        "price": {
+            "selling_price": "199.00",
+            "mrp": "399.00",
+            "discount": 50.13
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Gourmet Food",
+            "sub_sub": "Beverages"
+        }
+    },
+    {
+        "name": "Colombian Brew Instant Coffee Double Chocolate Mocha : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/DEC130001401xx13DEC22_5_B.jpg",
+        "price": {
+            "selling_price": "199.00",
+            "mrp": "399.00",
+            "discount": 50.13
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Gourmet Food",
+            "sub_sub": "Beverages"
+        }
+    },
+    {
+        "name": "Twinings Pure Green Tea : 100 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/JUN130001478xx4JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "859.00",
+            "mrp": "1110.00",
+            "discount": 22.61
+        },
+        "quantity": "100 U",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Gourmet Food",
+            "sub_sub": "Beverages"
+        }
+    },
+    {
+        "name": "Colombian Brew Instant Coffee Wild Vanilla : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/Mar130001398xx30Mar23_5_B.jpg",
+        "price": {
+            "selling_price": "175.00",
+            "mrp": "399.00",
+            "discount": 56.14
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Gourmet Food",
+            "sub_sub": "Beverages"
+        }
+    },
+    {
+        "name": "Colombian Brew Instant Coffee Creamy Caramel : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/Mar130001400xx30Mar23_5_B.jpg",
+        "price": {
+            "selling_price": "199.00",
+            "mrp": "399.00",
+            "discount": 50.13
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Gourmet Food",
+            "sub_sub": "Beverages"
+        }
+    },
+    {
+        "name": "Twinings Green Tea & Lemon : 100 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/JUN130001477xx4JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "915.00",
+            "mrp": "1110.00",
+            "discount": 17.57
+        },
+        "quantity": "100 U",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Gourmet Food",
+            "sub_sub": "Beverages"
+        }
+    },
+    {
+        "name": "Twinings Green Tea Lemon & Honey : 100 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/JUN130001479xx4JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "950.00",
+            "mrp": "1050.00",
+            "discount": 9.52
+        },
+        "quantity": "100 U",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Gourmet Food",
+            "sub_sub": "Beverages"
+        }
+    },
+    {
+        "name": "Twinings Origins Darjeeling Tea : 25 Tea-Bags",
+        "image": "https://cdn.dmart.in/images/products/KTEABAGS25UTWNG75XX211020201553_5_B.jpg",
+        "price": {
+            "selling_price": "279.00",
+            "mrp": "345.00",
+            "discount": 19.13
+        },
+        "quantity": "25 U",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Gourmet Food",
+            "sub_sub": "Beverages"
+        }
+    }
+]

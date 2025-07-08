@@ -1,0 +1,92 @@
+[
+    {
+        "name": "Everest Coriander Powder : 200 g",
+        "image": "https://cdn.dmart.in/images/products/IPowderMasala200gmEVRS3733xx281220_5_B.jpg",
+        "price": {
+            "selling_price": "72.00",
+            "mrp": "80.00",
+            "discount": 10.0
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Coriander Powder"
+        }
+    },
+    {
+        "name": "DMart Premia Dhania Powder Deluxe : 500 g",
+        "image": "https://cdn.dmart.in/images/products/NOV110000237xx11NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "102.00",
+            "mrp": "140.00",
+            "discount": 27.14
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Coriander Powder"
+        }
+    },
+    {
+        "name": "DMart Premia Dhania Powder : 200 g",
+        "image": "https://cdn.dmart.in/images/products/NOV110000236xx11NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "35.00",
+            "mrp": "52.00",
+            "discount": 32.69
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Coriander Powder"
+        }
+    },
+    {
+        "name": "Goldiee Coriander Powder Pouch : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/MAR110003095xx19MAR23_5_B.jpg",
+        "price": {
+            "selling_price": "57.00",
+            "mrp": "107.00",
+            "discount": 46.73
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Coriander Powder"
+        }
+    },
+    {
+        "name": "Ramdev Coriander Powder : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/MAY110000246xx23MAY22_5_B.jpg",
+        "price": {
+            "selling_price": "69.00",
+            "mrp": "78.00",
+            "discount": 11.54
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Coriander Powder"
+        }
+    },
+    {
+        "name": "DMart Premia Dhania Khandela : 200 gms",
+        "image": "https://cdn.dmart.in/images/products/FEB110000231xx26FEB23_5_B.jpg",
+        "price": {
+            "selling_price": "35.00",
+            "mrp": "53.00",
+            "discount": 33.96
+        },
+        "quantity": "200 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Masala & Spices",
+            "sub_sub": "Coriander Powder"
+        }
+    }
+]

@@ -1,0 +1,287 @@
+[
+    {
+        "name": "Wheat Lokwan (Lokvan) : 10 kgs",
+        "image": "https://cdn.dmart.in/images/products/JUN110001150xx30JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "415.00",
+            "mrp": "620.00",
+            "discount": 33.06
+        },
+        "quantity": "10 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Grains"
+        }
+    },
+    {
+        "name": "Wheat Sihore : 10 kgs",
+        "image": "https://cdn.dmart.in/images/products/MAY110001151xx23MAY22_5_B.jpg",
+        "price": {
+            "selling_price": "424.00",
+            "mrp": "570.00",
+            "discount": 25.61
+        },
+        "quantity": "10 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Grains"
+        }
+    },
+    {
+        "name": "Wheat MP Sihore Premium : 10 kgs",
+        "image": "https://cdn.dmart.in/images/products/MAY110003442xx20MAY22_5_B.jpg",
+        "price": {
+            "selling_price": "595.00",
+            "mrp": "900.00",
+            "discount": 33.89
+        },
+        "quantity": "10 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Grains"
+        }
+    },
+    {
+        "name": "DMart Premia Sabudana : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/JAN110000399xx12JAN22_4_B.jpg",
+        "price": {
+            "selling_price": "57.00",
+            "mrp": "75.00",
+            "discount": 24.0
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Grains"
+        }
+    },
+    {
+        "name": "DMart Premia Jawari Solapur : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/OCT110004091xx20OCT23_5_B.jpg",
+        "price": {
+            "selling_price": "64.00",
+            "mrp": "83.00",
+            "discount": 22.89
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Grains"
+        }
+    },
+    {
+        "name": "DMart Premia Idli Rava : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/SEP110004087xx19SEP23_5_B.jpg",
+        "price": {
+            "selling_price": "49.00",
+            "mrp": "64.00",
+            "discount": 23.44
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Grains"
+        }
+    },
+    {
+        "name": "DMart Premia Nachni : 1 Kg",
+        "image": "https://cdn.dmart.in/images/products/SEP110004123xx19SEP23_5_B.jpg",
+        "price": {
+            "selling_price": "63.00",
+            "mrp": "82.00",
+            "discount": 23.17
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Grains"
+        }
+    },
+    {
+        "name": "DMart Premia Bhagar : 500 g",
+        "image": "https://cdn.dmart.in/images/products/SEP110004073xx19SEP23_5_B.jpg",
+        "price": {
+            "selling_price": "63.00",
+            "mrp": "89.00",
+            "discount": 29.21
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Grains"
+        }
+    },
+    {
+        "name": "Satyam Sabudana : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/ISabudana500gmSTYM3986xx205021_5_B.jpg",
+        "price": {
+            "selling_price": "46.00",
+            "mrp": "50.00",
+            "discount": 8.0
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Grains"
+        }
+    },
+    {
+        "name": "DMart Premia Sabudana Small : 500 g",
+        "image": "https://cdn.dmart.in/images/products/NOV110000396xx20NOV21_5_B.jpg",
+        "price": {
+            "selling_price": "31.00",
+            "mrp": "43.00",
+            "discount": 27.91
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Grains"
+        }
+    },
+    {
+        "name": "DMart Premia Lapsi Rava Small : 500 g",
+        "image": "https://cdn.dmart.in/images/products/SEP110000830xx13SEP23_5_B.jpg",
+        "price": {
+            "selling_price": "26.00",
+            "mrp": "36.00",
+            "discount": 27.78
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Grains"
+        }
+    },
+    {
+        "name": "DMart Premia Bajari : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/SEP110004070xx19SEP23_4_B.jpg",
+        "price": {
+            "selling_price": "48.00",
+            "mrp": "63.00",
+            "discount": 23.81
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Grains"
+        }
+    },
+    {
+        "name": "True Elements Whole Grain Quinoa : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/JUN110003698xx21JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "325.00",
+            "mrp": "650.00",
+            "discount": 50.0
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Grains"
+        }
+    },
+    {
+        "name": "DMart Premia Lapsi Rava : 500 g",
+        "image": "https://cdn.dmart.in/images/products/JAN110004094xx4JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "26.00",
+            "mrp": "37.00",
+            "discount": 29.73
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Grains"
+        }
+    },
+    {
+        "name": "Satyam Lapsi Medium : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/IRava500gmSTYM3552xx280521_5_B.jpg",
+        "price": {
+            "selling_price": "37.00",
+            "mrp": "40.00",
+            "discount": 7.5
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Grains"
+        }
+    },
+    {
+        "name": "Organic India Quinoa : 500 gms",
+        "image": "https://cdn.dmart.in/images/products/DEC110001078xx14DEC21_5_B.jpg",
+        "price": {
+            "selling_price": "265.00",
+            "mrp": "295.00",
+            "discount": 10.17
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Grains"
+        }
+    },
+    {
+        "name": "DMart Healthy Choice Samba Rawa (Rava) : 500 g",
+        "image": "https://cdn.dmart.in/images/products/MAY110004444xx17MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "66.00",
+            "mrp": "96.00",
+            "discount": 31.25
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Grains"
+        }
+    },
+    {
+        "name": "Satyam Barley : 100 gms",
+        "image": "https://cdn.dmart.in/images/products/KGRAINS100gmSaty2xx280521_5_B.jpg",
+        "price": {
+            "selling_price": "14.00",
+            "mrp": "15.00",
+            "discount": 6.67
+        },
+        "quantity": "100 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Grains"
+        }
+    },
+    {
+        "name": "DMart Premia Makai For Popcorn : 500 g",
+        "image": "https://cdn.dmart.in/images/products/SEP110004099xx19SEP23_5_B.jpg",
+        "price": {
+            "selling_price": "65.00",
+            "mrp": "92.00",
+            "discount": 29.35
+        },
+        "quantity": "500 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Flours & Grains",
+            "sub_sub": "Grains"
+        }
+    }
+]

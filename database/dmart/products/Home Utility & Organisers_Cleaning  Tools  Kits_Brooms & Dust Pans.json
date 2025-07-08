@@ -1,0 +1,332 @@
+[
+    {
+        "name": "Gala Laxmi Grass Broom : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/ICleaningAccsGALA4616xx200320_3_B.jpg",
+        "price": {
+            "selling_price": "184.00",
+            "mrp": "205.00",
+            "discount": 10.24
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Brooms & Dust Pans"
+        }
+    },
+    {
+        "name": "Gala Kingkong Grass Broom : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUL150000149xx7JUL25_5_B.jpg",
+        "price": {
+            "selling_price": "211.00",
+            "mrp": "235.00",
+            "discount": 10.21
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Brooms & Dust Pans"
+        }
+    },
+    {
+        "name": "Gala No-Dust Plastic Broom : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN150000152xx14JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "155.00",
+            "mrp": "200.00",
+            "discount": 22.5
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Brooms & Dust Pans"
+        }
+    },
+    {
+        "name": "Gala No Dust Broom XL : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN150001153xx14JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "169.00",
+            "mrp": "210.00",
+            "discount": 19.52
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Brooms & Dust Pans"
+        }
+    },
+    {
+        "name": "Reflect Grass Broom : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/OCT150007878xx9OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "180.00",
+            "discount": 45.0
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Brooms & Dust Pans"
+        }
+    },
+    {
+        "name": "Scotch Brite No Dust Broom : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/OCT150001795xx3OCT23_5_B.jpg",
+        "price": {
+            "selling_price": "249.00",
+            "mrp": "375.00",
+            "discount": 33.6
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Brooms & Dust Pans"
+        }
+    },
+    {
+        "name": "Reflect Non Dust Broom XL : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/OCT150007838xx12OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "160.00",
+            "discount": 38.12
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Brooms & Dust Pans"
+        }
+    },
+    {
+        "name": "Gala Extendable No Dust Broom 2 in 1 : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN150003255xx14JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "269.00",
+            "mrp": "310.00",
+            "discount": 13.23
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Brooms & Dust Pans"
+        }
+    },
+    {
+        "name": "Gala Chandra Kharata Broom : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/OCT150000930xx201023_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "125.00",
+            "discount": 20.8
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Brooms & Dust Pans"
+        }
+    },
+    {
+        "name": "Naag Brand 505 Grass Broom : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUL150000148xx24JUL22_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "165.00",
+            "discount": 40.0
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Brooms & Dust Pans"
+        }
+    },
+    {
+        "name": "Joyo Ultimo Eco Plastic Broom (Kharata) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/OCT150005718xx30OCT23_5_B.jpg",
+        "price": {
+            "selling_price": "79.00",
+            "mrp": "119.00",
+            "discount": 33.61
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Brooms & Dust Pans"
+        }
+    },
+    {
+        "name": "Gala No-Dust Acu Clean Plastic Broom : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN150003756xx14JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "169.00",
+            "mrp": "225.00",
+            "discount": 24.89
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Brooms & Dust Pans"
+        }
+    },
+    {
+        "name": "Force 10 Kharata : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/OCT150007839xx12OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "60.00",
+            "mrp": "99.00",
+            "discount": 39.39
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Brooms & Dust Pans"
+        }
+    },
+    {
+        "name": "Gala Dust Pan - Medium : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/ICleaningAccsMDMGALA4420xx160620_5_B.jpg",
+        "price": {
+            "selling_price": "81.00",
+            "mrp": "90.00",
+            "discount": 10.0
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Brooms & Dust Pans"
+        }
+    },
+    {
+        "name": "Chakaachak Eazo Grass Broom- Meghalaya Grass : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/NOV150005875xx20NOV23_5_B.jpg",
+        "price": {
+            "selling_price": "69.00",
+            "mrp": "115.00",
+            "discount": 40.0
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Brooms & Dust Pans"
+        }
+    },
+    {
+        "name": "Chakaachak No Dust Broom XL : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/NOV150005874xx20NOV23_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "220.00",
+            "discount": 55.0
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Brooms & Dust Pans"
+        }
+    },
+    {
+        "name": "Gala Modular No Dust Broom : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN150001792xx14JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "179.00",
+            "mrp": "225.00",
+            "discount": 20.44
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Brooms & Dust Pans"
+        }
+    },
+    {
+        "name": "Beezy Stainless Steel Dust Pan : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/FEB150006026xx2FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "89.00",
+            "mrp": "168.00",
+            "discount": 47.02
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Brooms & Dust Pans"
+        }
+    },
+    {
+        "name": "Sparkmate By Crystal Plastic Dust Pan : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/AUG150005464xx30AUG23_5_B.jpg",
+        "price": {
+            "selling_price": "49.00",
+            "mrp": "60.00",
+            "discount": 18.33
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Brooms & Dust Pans"
+        }
+    },
+    {
+        "name": "Chakaachak Plastic Kharata For Superior Cleaning - Grey & Orange : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR150006343xx2APR24_5_B.jpg",
+        "price": {
+            "selling_price": "59.00",
+            "mrp": "85.00",
+            "discount": 30.59
+        },
+        "quantity": "Grey & Orange",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Brooms & Dust Pans"
+        }
+    },
+    {
+        "name": "Sparkmate By Crystal Plastic Broom (Kharata) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/AUG150005463xx30AUG23_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "120.00",
+            "discount": 17.5
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Brooms & Dust Pans"
+        }
+    },
+    {
+        "name": "Gebi Super Clean Brush & Dustpan (Blue) - Set Of 2 : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAR150008688xx24MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "175.00",
+            "discount": 43.43
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Home Utility & Organisers",
+            "sub": "Cleaning / Tools / Kits",
+            "sub_sub": "Brooms & Dust Pans"
+        }
+    }
+]

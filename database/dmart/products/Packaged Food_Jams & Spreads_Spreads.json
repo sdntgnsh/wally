@@ -1,0 +1,287 @@
+[
+    {
+        "name": "Nutella Ferrero Spread With Cocoa : 350 g",
+        "image": "https://cdn.dmart.in/images/products/LSPREADS350gmNute10xx030521_5_B.jpg",
+        "price": {
+            "selling_price": "349.00",
+            "mrp": "399.00",
+            "discount": 12.53
+        },
+        "quantity": "350 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Spreads"
+        }
+    },
+    {
+        "name": "Hershey's Choco Spreads Cocoa With Almond : 350 g",
+        "image": "https://cdn.dmart.in/images/products/KSPREADS300gmHERSHEY4xx100521_6_B.jpg",
+        "price": {
+            "selling_price": "240.00",
+            "mrp": "340.00",
+            "discount": 29.41
+        },
+        "quantity": "350 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Spreads"
+        }
+    },
+    {
+        "name": "Hershey's Choco Spreads Cocoa : 300 g",
+        "image": "https://cdn.dmart.in/images/products/KSPREADS300gmHERSHEY5xx060821_5_B.jpg",
+        "price": {
+            "selling_price": "240.00",
+            "mrp": "340.00",
+            "discount": 29.41
+        },
+        "quantity": "300 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Spreads"
+        }
+    },
+    {
+        "name": "Veeba Peanut Crunchy Butter : 900 g",
+        "image": "https://cdn.dmart.in/images/products/MAY120001282xx31MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "199.00",
+            "mrp": "299.00",
+            "discount": 33.44
+        },
+        "quantity": "900 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Spreads"
+        }
+    },
+    {
+        "name": "Veeba Peanut Creamy Butter : 925 g",
+        "image": "https://cdn.dmart.in/images/products/FEB120001283xx6FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "249.00",
+            "mrp": "299.00",
+            "discount": 16.72
+        },
+        "quantity": "900 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Spreads"
+        }
+    },
+    {
+        "name": "Dr. Oetker FunFoods Peanut Butter Crunchy : 375 g",
+        "image": "https://cdn.dmart.in/images/products/AUG120001060xx23AUG24_5_B.jpg",
+        "price": {
+            "selling_price": "124.00",
+            "mrp": "139.00",
+            "discount": 10.79
+        },
+        "quantity": "375 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Spreads"
+        }
+    },
+    {
+        "name": "Dr. Oetker FunFoods Peanut Butter Creamy : 375 g",
+        "image": "https://cdn.dmart.in/images/products/AUG120001061xx23AUG24_5_B.jpg",
+        "price": {
+            "selling_price": "129.00",
+            "mrp": "139.00",
+            "discount": 7.19
+        },
+        "quantity": "375 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Spreads"
+        }
+    },
+    {
+        "name": "Kissan Hazelnut Choco Peanut Spread : 350 g",
+        "image": "https://cdn.dmart.in/images/products/FEB120005948xx29FEB24_5_B.jpg",
+        "price": {
+            "selling_price": "139.00",
+            "mrp": "239.00",
+            "discount": 41.84
+        },
+        "quantity": "350 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Spreads"
+        }
+    },
+    {
+        "name": "Hershey's Spreads Cocoa With Cookies : 350 g",
+        "image": "https://cdn.dmart.in/images/products/APR120005504xx11APR22_5_B.jpg",
+        "price": {
+            "selling_price": "303.00",
+            "mrp": "399.00",
+            "discount": 24.06
+        },
+        "quantity": "350 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Spreads"
+        }
+    },
+    {
+        "name": "MyFitness Chocolate Peanut Butter Smooth : 510 g",
+        "image": "https://cdn.dmart.in/images/products/DEC120007546xx18DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "245.00",
+            "mrp": "339.00",
+            "discount": 27.73
+        },
+        "quantity": "510 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Spreads"
+        }
+    },
+    {
+        "name": "MyFitness Dark Chocolate Peanut Butter Crunchy : 510 g",
+        "image": "https://cdn.dmart.in/images/products/DEC120007549xx18DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "288.00",
+            "mrp": "399.00",
+            "discount": 27.82
+        },
+        "quantity": "510 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Spreads"
+        }
+    },
+    {
+        "name": "Pintola Peanut Butter Crunchy Unsweetened : 350 gms",
+        "image": "https://cdn.dmart.in/images/products/JUN120004048xx9JUN22_5_B.jpg",
+        "price": {
+            "selling_price": "157.00",
+            "mrp": "175.00",
+            "discount": 10.29
+        },
+        "quantity": "350 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Spreads"
+        }
+    },
+    {
+        "name": "Pintola Peanut Butter Creamy Unsweetened : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/MAR120004049xx6MAR23_5_B.jpg",
+        "price": {
+            "selling_price": "404.00",
+            "mrp": "449.00",
+            "discount": 10.02
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Spreads"
+        }
+    },
+    {
+        "name": "MyFitness Chocolate Peanut Butter Crunchy : 510 g",
+        "image": "https://cdn.dmart.in/images/products/DEC120007548xx18DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "185.00",
+            "mrp": "339.00",
+            "discount": 45.43
+        },
+        "quantity": "510 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Spreads"
+        }
+    },
+    {
+        "name": "MyFitness Original Peanut Butter Crunchy : 510 g",
+        "image": "https://cdn.dmart.in/images/products/DEC120007547xx18DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "222.00",
+            "mrp": "320.00",
+            "discount": 30.63
+        },
+        "quantity": "510 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Spreads"
+        }
+    },
+    {
+        "name": "MyFitness Original Peanut Butter Crunchy : 227 g",
+        "image": "https://cdn.dmart.in/images/products/DEC120007550xx18DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "120.00",
+            "mrp": "169.00",
+            "discount": 28.99
+        },
+        "quantity": "227 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Spreads"
+        }
+    },
+    {
+        "name": "Pillsbury Milk Choco Spread Jar : 290 gms",
+        "image": "https://cdn.dmart.in/images/products/FEB120000716xx21FEB23_5_B.jpg",
+        "price": {
+            "selling_price": "190.00",
+            "mrp": "380.00",
+            "discount": 50.0
+        },
+        "quantity": "290 g",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Spreads"
+        }
+    },
+    {
+        "name": "Pintola Peanut Butter - Crunchy Organic Jaggery : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/MAR120006025xx6MAR23_5_B.jpg",
+        "price": {
+            "selling_price": "549.00",
+            "mrp": "699.00",
+            "discount": 21.46
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Spreads"
+        }
+    },
+    {
+        "name": "Pintola Peanut Butter - Creamy Organic Jaggery : 1 kg",
+        "image": "https://cdn.dmart.in/images/products/MAR120006024xx6MAR23_5_B.jpg",
+        "price": {
+            "selling_price": "549.00",
+            "mrp": "699.00",
+            "discount": 21.46
+        },
+        "quantity": "1 kg",
+        "category": {
+            "main": "Packaged Food",
+            "sub": "Jams & Spreads",
+            "sub_sub": "Spreads"
+        }
+    }
+]

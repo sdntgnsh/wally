@@ -1,0 +1,47 @@
+[
+    {
+        "name": "Cortina Polyester Dining Chair Cover Abstract - Orange & Black : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JAN190001957xx25JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "199.00",
+            "mrp": "399.00",
+            "discount": 50.13
+        },
+        "quantity": "Orange & Black",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Furniture & Decor",
+            "sub_sub": "Chair Covers"
+        }
+    },
+    {
+        "name": "Cortina Polyester Dining Chair Cover Abstract - Pink : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JAN190001958xx25JAN23_5_B.jpg",
+        "price": {
+            "selling_price": "199.00",
+            "mrp": "399.00",
+            "discount": 50.13
+        },
+        "quantity": "Pink",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Furniture & Decor",
+            "sub_sub": "Chair Covers"
+        }
+    },
+    {
+        "name": "Cortina Dining Chair Cover Jacquard - Coffee : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/FEB190001560xx23FEB22_5_B.jpg",
+        "price": {
+            "selling_price": "199.00",
+            "mrp": "399.00",
+            "discount": 50.13
+        },
+        "quantity": "Coffee",
+        "category": {
+            "main": "Home & Kitchen",
+            "sub": "Furniture & Decor",
+            "sub_sub": "Chair Covers"
+        }
+    }
+]

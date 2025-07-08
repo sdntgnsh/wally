@@ -1,0 +1,17 @@
+[
+    {
+        "name": "Dalda Vanaspati : 893 g",
+        "image": "https://cdn.dmart.in/images/products/APR110000095xx28APR25_5_B.jpg",
+        "price": {
+            "selling_price": "173.00",
+            "mrp": "200.00",
+            "discount": 13.5
+        },
+        "quantity": "893 g",
+        "category": {
+            "main": "Grocery",
+            "sub": "Ghee & Vanaspati",
+            "sub_sub": "Vanaspati"
+        }
+    }
+]

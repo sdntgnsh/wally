@@ -1,0 +1,1112 @@
+[
+    {
+        "name": "Zodiac Comb : 5 Pieces",
+        "image": "https://cdn.dmart.in/images/products/LCOMB008xx80221_4_B.jpg",
+        "price": {
+            "selling_price": "89.00",
+            "mrp": "125.00",
+            "discount": 28.8
+        },
+        "quantity": "5 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Vega Mini Paddle Brush - 8586M : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/LCOMB1UVega2xx30321_5_B.jpg",
+        "price": {
+            "selling_price": "199.00",
+            "mrp": "275.00",
+            "discount": 27.64
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Vega Cushioned Hair Brush (E18-CB) Black : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140005668xx6JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "299.00",
+            "mrp": "425.00",
+            "discount": 29.65
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Vega Round Hair Brush (E8-RB) Black : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140005666xx6JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "249.00",
+            "mrp": "340.00",
+            "discount": 26.76
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Vega Scalp Massager Shampoo Brush (SSB-01) - Black : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/DEC140006084xx18DEC24_5_B.jpg",
+        "price": {
+            "selling_price": "279.00",
+            "mrp": "349.00",
+            "discount": 20.06
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Vega Round Brush - R3-RB : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/LCOMB1UVega10xx30321_5_B.jpg",
+        "price": {
+            "selling_price": "149.00",
+            "mrp": "190.00",
+            "discount": 21.58
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Vega Professional Dye Hair Brush (PMB-01) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140005674xx6JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "79.00",
+            "mrp": "99.00",
+            "discount": 20.2
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Vega Handcrafted Dressing Comb (HMC-32D) Tortoise : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140005664xx6JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "169.00",
+            "mrp": "225.00",
+            "discount": 24.89
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Vega Mini - Flat Hair Brush (R5-FB) Black : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140005661xx6JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "179.00",
+            "mrp": "199.00",
+            "discount": 10.05
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Wooden Hair Comb-WD30 : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140004112xx4JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "153.00",
+            "mrp": "215.00",
+            "discount": 28.84
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Vega Paddle Hair Brush Regular (8586) Black : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140005669xx6JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "349.00",
+            "mrp": "475.00",
+            "discount": 26.53
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Wooden Comb WD20 : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140004109xx4JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "164.00",
+            "mrp": "215.00",
+            "discount": 23.72
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Brown Comb (20) Pocket Comb - Brown : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAY140005338xx14MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "79.00",
+            "mrp": "110.00",
+            "discount": 28.18
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Hair Brush (9886) Paddle - Black & Silver : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/NOV140005323xx30NOV23_5_B.jpg",
+        "price": {
+            "selling_price": "325.00",
+            "mrp": "445.00",
+            "discount": 26.97
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Hair Brush (2012) Round - Black & Silver : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAY140005324xx14MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "279.00",
+            "mrp": "375.00",
+            "discount": 25.6
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Vega Handcrafted Black Dressing Comb (HMBC-101) : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140005663xx6JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "149.00",
+            "mrp": "170.00",
+            "discount": 12.35
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Professional Hair Comb No. 76 : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAY140004105xx14MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "150.00",
+            "mrp": "205.00",
+            "discount": 26.83
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Hair Brush (9543) Small - Black & Silver : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140005322xx4JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "215.00",
+            "mrp": "295.00",
+            "discount": 27.12
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Hair Comb No. 32A : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140004106xx4JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "149.00",
+            "mrp": "205.00",
+            "discount": 27.32
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Vega Paddle Hair Brush (E11-PB) Red : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140005672xx6JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "299.00",
+            "mrp": "399.00",
+            "discount": 25.06
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Professional Black Comb No. 114 : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140004103xx4JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "89.00",
+            "mrp": "135.00",
+            "discount": 34.07
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Hair Brush (GG06: PL) Small Ovale - Purple : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140005333xx4JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "179.00",
+            "mrp": "245.00",
+            "discount": 26.94
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Brown Comb No. 42A : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140004107xx4JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "179.00",
+            "mrp": "265.00",
+            "discount": 32.45
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Hair Comb Wooden WD32 : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/AUG140004108xx11AUG23_5_B.jpg",
+        "price": {
+            "selling_price": "149.00",
+            "mrp": "200.00",
+            "discount": 25.5
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Vega Flat Hair Brush (E8-FB) Black : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140005673xx6JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "249.00",
+            "mrp": "340.00",
+            "discount": 26.76
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Hair Brush (WDR13) Round - Brown : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAY140005328xx14MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "279.00",
+            "mrp": "395.00",
+            "discount": 29.37
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Hair Brush (BWR66) Oval - Brown : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAY140005331xx14MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "279.00",
+            "mrp": "395.00",
+            "discount": 29.37
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Brown Comb (9B) Pocket Comb - Brown : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAY140005337xx14MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "126.00",
+            "mrp": "175.00",
+            "discount": 28.0
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Hair Brush (9511) Small - Black & Silver : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140005325xx4JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "215.00",
+            "mrp": "295.00",
+            "discount": 27.12
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Hair Brush (RZTP:SG) Paddle - Silver Glitter : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAY140005336xx14MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "279.00",
+            "mrp": "395.00",
+            "discount": 29.37
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Hair Comb No. 37 : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140004111xx4JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "129.00",
+            "mrp": "175.00",
+            "discount": 26.29
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Hair Brush 9 (WDR44) Flat - Brown : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140005329xx4JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "299.00",
+            "mrp": "425.00",
+            "discount": 29.65
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Hair Brush (SLV85) Rectangle - Silver : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAY140005326xx14MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "299.00",
+            "mrp": "425.00",
+            "discount": 29.65
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Neon Combs - Pink : Pack of 3",
+        "image": "https://cdn.dmart.in/images/products/SEP140005793xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "149.00",
+            "discount": 33.56
+        },
+        "quantity": "3 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Hair Brush (BWR88) Paddle - Brown : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAY140005332xx14MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "315.00",
+            "mrp": "445.00",
+            "discount": 29.21
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Hair Brush (9543) - Black & Silver : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140005321xx4JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "289.00",
+            "mrp": "395.00",
+            "discount": 26.84
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Viva Detangling Comb - Pastel Purple : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP140005783xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "89.00",
+            "mrp": "149.00",
+            "discount": 40.27
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Neon Combs - Blue : Pack of 3",
+        "image": "https://cdn.dmart.in/images/products/SEP140005792xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "149.00",
+            "discount": 33.56
+        },
+        "quantity": "3 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Brown Long Straight Hair No. 42B : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140004104xx4JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "179.00",
+            "mrp": "250.00",
+            "discount": 28.4
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Flora-5 Combs - Assorted : Pack of 5",
+        "image": "https://cdn.dmart.in/images/products/SEP140005788xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "149.00",
+            "mrp": "199.00",
+            "discount": 25.13
+        },
+        "quantity": "5 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Viva Detangling Comb - Pastel Pink : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP140005784xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "89.00",
+            "mrp": "149.00",
+            "discount": 40.27
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Designer Combs - Blue : Pack of 3",
+        "image": "https://cdn.dmart.in/images/products/SEP140005789xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "129.00",
+            "mrp": "199.00",
+            "discount": 35.18
+        },
+        "quantity": "3 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Hair Brush (RZTR:HL) Rectangle - Multicolour : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/NOV140005335xx30NOV23_5_B.jpg",
+        "price": {
+            "selling_price": "315.00",
+            "mrp": "445.00",
+            "discount": 29.21
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac K777 Combs - Pastel : Pack of 7",
+        "image": "https://cdn.dmart.in/images/products/SEP140005787xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "129.00",
+            "mrp": "149.00",
+            "discount": 13.42
+        },
+        "quantity": "7 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Neon Combs - Green : Pack of 3",
+        "image": "https://cdn.dmart.in/images/products/SEP140005794xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "149.00",
+            "discount": 33.56
+        },
+        "quantity": "3 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Hair Brush (TG11:W) Round - Brown : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/JUN140005330xx4JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "229.00",
+            "mrp": "325.00",
+            "discount": 29.54
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Designer Combs - Pink : Pack of 3",
+        "image": "https://cdn.dmart.in/images/products/SEP140005790xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "129.00",
+            "mrp": "199.00",
+            "discount": 35.18
+        },
+        "quantity": "3 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Mee-005 Combs & Mirror - Assorted : Pack of 5",
+        "image": "https://cdn.dmart.in/images/products/SEP140005795xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "129.00",
+            "mrp": "169.00",
+            "discount": 23.67
+        },
+        "quantity": "5 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Hair Brush (WDR12) Round - Brown : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAY140005327xx14MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "279.00",
+            "mrp": "395.00",
+            "discount": 29.37
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Hair Brush (RZTO:RP) Ovale - Red & White : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/MAY140005334xx14MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "349.00",
+            "mrp": "475.00",
+            "discount": 26.53
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac RC-2 Finger Comb - Assorted : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP140005786xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "69.00",
+            "mrp": "79.00",
+            "discount": 12.66
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Viva Detangling Comb - Green : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP140005785xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "89.00",
+            "mrp": "149.00",
+            "discount": 40.27
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Deluxe Round Brush - Blue : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP140005805xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "149.00",
+            "mrp": "199.00",
+            "discount": 25.13
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Glamour Round Brush - Blue : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP140005796xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "149.00",
+            "mrp": "199.00",
+            "discount": 25.13
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Mini Flat Brush - Blue : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP140005808xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "129.00",
+            "discount": 23.26
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Mini Flat Brush - Pink : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP140005809xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "165.00",
+            "discount": 40.0
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Glamour Round Brush - Pink : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP140005797xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "149.00",
+            "mrp": "199.00",
+            "discount": 25.13
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Basic Round Brush - Green : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP140005804xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "129.00",
+            "mrp": "149.00",
+            "discount": 13.42
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Mini Flat Brush - Green : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP140005810xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "99.00",
+            "mrp": "165.00",
+            "discount": 40.0
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Deluxe Round Brush - Green : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP140005807xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "149.00",
+            "mrp": "199.00",
+            "discount": 25.13
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Glamour Round Brush - Green : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP140005798xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "149.00",
+            "mrp": "199.00",
+            "discount": 25.13
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Basic Round Brush - Blue : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP140005802xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "129.00",
+            "mrp": "149.00",
+            "discount": 13.42
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Deluxe Round Brush - Pink : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP140005806xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "149.00",
+            "mrp": "199.00",
+            "discount": 25.13
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Glamour Flat Brush - Pink : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP140005800xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "149.00",
+            "mrp": "199.00",
+            "discount": 25.13
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Glamour Flat Brush - Blue : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/OCT140005799xx14OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "149.00",
+            "mrp": "199.00",
+            "discount": 25.13
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Glamour Flat Brush - Green : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP140005801xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "149.00",
+            "mrp": "199.00",
+            "discount": 25.13
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Zodiac Basic Round Brush - Pink : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP140005803xx24SEP24_5_B.jpg",
+        "price": {
+            "selling_price": "129.00",
+            "mrp": "149.00",
+            "discount": 13.42
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Wooden Hair Brush (WPO-BW) Oval-Wood : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR140006604xx18APR25_5_B.jpg",
+        "price": {
+            "selling_price": "239.00",
+            "mrp": "325.00",
+            "discount": 26.46
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots TruGlam Hair Brush (SLV12) Round-Silver : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR140006605xx18APR25_5_B.jpg",
+        "price": {
+            "selling_price": "289.00",
+            "mrp": "395.00",
+            "discount": 26.84
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Wooden Comb (WD60) Wood : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR140006606xx18APR25_5_B.jpg",
+        "price": {
+            "selling_price": "159.00",
+            "mrp": "215.00",
+            "discount": 26.05
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Classic Comb (91) Brown : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR140006608xx18APR25_5_B.jpg",
+        "price": {
+            "selling_price": "159.00",
+            "mrp": "215.00",
+            "discount": 26.05
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Classic Comb (4) Brown : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR140006609xx18APR25_5_B.jpg",
+        "price": {
+            "selling_price": "149.00",
+            "mrp": "205.00",
+            "discount": 27.32
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Classic Comb (38) Brown : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR140006610xx18APR25_5_B.jpg",
+        "price": {
+            "selling_price": "189.00",
+            "mrp": "255.00",
+            "discount": 25.88
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    },
+    {
+        "name": "Roots Classic Comb (1) Brown : 1 Unit",
+        "image": "https://cdn.dmart.in/images/products/APR140006611xx18APR25_5_B.jpg",
+        "price": {
+            "selling_price": "169.00",
+            "mrp": "235.00",
+            "discount": 28.09
+        },
+        "quantity": "1 U",
+        "category": {
+            "main": "Personal Care & Beauty",
+            "sub": "Hair Care",
+            "sub_sub": "Hair Combs"
+        }
+    }
+]

@@ -1,0 +1,572 @@
+[
+    {
+        "name": "Cuddles Premium Pants - Small : 20 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP210000581xx14SEP22_5_B.jpg",
+        "price": {
+            "selling_price": "125.00",
+            "mrp": "250.00",
+            "discount": 50.0
+        },
+        "quantity": "20 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Cuddles Premium Pants - Medium : 20 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP210000584xx14SEP22_4_B.jpg",
+        "price": {
+            "selling_price": "140.00",
+            "mrp": "280.00",
+            "discount": 50.0
+        },
+        "quantity": "20 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Cuddles Premium Pants - Large : 20 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP210000583xx14SEP22_5_B.jpg",
+        "price": {
+            "selling_price": "155.00",
+            "mrp": "310.00",
+            "discount": 50.0
+        },
+        "quantity": "20 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Cuddles Premium Pants - Extra Large : 20 Unit",
+        "image": "https://cdn.dmart.in/images/products/SEP210000582xx14SEP22_5_B.jpg",
+        "price": {
+            "selling_price": "170.00",
+            "mrp": "340.00",
+            "discount": 50.0
+        },
+        "quantity": "20 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Himalaya Total Care Baby Pants Extra Large : 54 U",
+        "image": "https://cdn.dmart.in/images/products/MAY210000233xx4MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "624.00",
+            "mrp": "1249.00",
+            "discount": 50.04
+        },
+        "quantity": "54 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Mamy Poko Pants Extra Absorb - Large : 54 U",
+        "image": "https://cdn.dmart.in/images/products/SEP210000257xx20SEP22_5_B.jpg",
+        "price": {
+            "selling_price": "799.00",
+            "mrp": "1099.00",
+            "discount": 27.3
+        },
+        "quantity": "54 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Mamy Poko Pants Extra Absorb - Extra Large : 46 U",
+        "image": "https://cdn.dmart.in/images/products/SEP210000264xx18SEP22_5_B.jpg",
+        "price": {
+            "selling_price": "799.00",
+            "mrp": "1099.00",
+            "discount": 27.3
+        },
+        "quantity": "46 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Himalaya Total Care Baby Pants Large : 54 U",
+        "image": "https://cdn.dmart.in/images/products/JUN210000232xx4JUN24_5_B.jpg",
+        "price": {
+            "selling_price": "549.00",
+            "mrp": "1099.00",
+            "discount": 50.05
+        },
+        "quantity": "54 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Huggies Dry Pants XL (12-17 kg) : 24 Units",
+        "image": "https://cdn.dmart.in/images/products/APR210000625xx15APR24_5_B.jpg",
+        "price": {
+            "selling_price": "239.00",
+            "mrp": "399.00",
+            "discount": 40.1
+        },
+        "quantity": "24 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Pampers All-Round Protection Pants - Extra Large (XL) : 48 U",
+        "image": "https://cdn.dmart.in/images/products/OCT210000372xx4OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "1199.00",
+            "mrp": "1499.00",
+            "discount": 20.01
+        },
+        "quantity": "48 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Mamy Poko Pants Extra Absorb - Medium : 64 U",
+        "image": "https://cdn.dmart.in/images/products/JAN210000256xx23JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "799.00",
+            "mrp": "1099.00",
+            "discount": 27.3
+        },
+        "quantity": "64 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Huggies Dry Pants L (9-14 kg) : 24 Units",
+        "image": "https://cdn.dmart.in/images/products/APR210000624xx15APR24_5_B.jpg",
+        "price": {
+            "selling_price": "185.00",
+            "mrp": "320.00",
+            "discount": 42.19
+        },
+        "quantity": "24 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Himalaya Total Care Baby Pants Medium : 54 U",
+        "image": "https://cdn.dmart.in/images/products/MAY210000231xx16MAY25_5_B.jpg",
+        "price": {
+            "selling_price": "474.00",
+            "mrp": "949.00",
+            "discount": 50.05
+        },
+        "quantity": "54 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Mamy Poko Pants Extra Absorb - Large : 44 U",
+        "image": "https://cdn.dmart.in/images/products/OCT210000368xx9OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "399.00",
+            "mrp": "599.00",
+            "discount": 33.39
+        },
+        "quantity": "44 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Huggies Wonder Pants - Extra Large : 60 U",
+        "image": "https://cdn.dmart.in/images/products/JUL210000260xx24JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "879.00",
+            "mrp": "1499.00",
+            "discount": 41.36
+        },
+        "quantity": "60 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Pampers Baby Dry Pants - Large : 58 U",
+        "image": "https://cdn.dmart.in/images/products/OCT210000300xx4OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "1099.00",
+            "mrp": "1449.00",
+            "discount": 24.15
+        },
+        "quantity": "58 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Pampers All-Round Protection Pants - Double Extra Large (XXL) : 26 U",
+        "image": "https://cdn.dmart.in/images/products/JUN210000303xx18JUN25_5_B.jpg",
+        "price": {
+            "selling_price": "719.00",
+            "mrp": "899.00",
+            "discount": 20.02
+        },
+        "quantity": "26 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Mamy Poko Pants Extra Absorb - Medium : 48 U",
+        "image": "https://cdn.dmart.in/images/products/OCT210000367xx9OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "399.00",
+            "mrp": "599.00",
+            "discount": 33.39
+        },
+        "quantity": "48 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Huggies Wonder Pants - Large : 72 U",
+        "image": "https://cdn.dmart.in/images/products/APR210000261xx15APR24_5_B.jpg",
+        "price": {
+            "selling_price": "879.00",
+            "mrp": "1499.00",
+            "discount": 41.36
+        },
+        "quantity": "72 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Pampers Baby Dry Pants - Medium : 68 U",
+        "image": "https://cdn.dmart.in/images/products/OCT210000299xx4OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "1099.00",
+            "mrp": "1449.00",
+            "discount": 24.15
+        },
+        "quantity": "68 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Mamy Poko Pants Extra Absorb - Small : 60 U",
+        "image": "https://cdn.dmart.in/images/products/OCT210000369xx9OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "399.00",
+            "mrp": "599.00",
+            "discount": 33.39
+        },
+        "quantity": "60 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Pampers Active Baby - New Born (NB) : 72 U",
+        "image": "https://cdn.dmart.in/images/products/OCT210000304xx4OCT24_5_B.jpg",
+        "price": {
+            "selling_price": "1075.00",
+            "mrp": "1199.00",
+            "discount": 10.34
+        },
+        "quantity": "72 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Huggies Dry Pants M (7-12 kg) : 26 Units",
+        "image": "https://cdn.dmart.in/images/products/APR210000626xx15APR24_5_B.jpg",
+        "price": {
+            "selling_price": "185.00",
+            "mrp": "320.00",
+            "discount": 42.19
+        },
+        "quantity": "26 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Mamy Poko Pants Extra Absorb - Small : 74 U",
+        "image": "https://cdn.dmart.in/images/products/JAN210000258xx8JAN24_5_B.jpg",
+        "price": {
+            "selling_price": "799.00",
+            "mrp": "1099.00",
+            "discount": 27.3
+        },
+        "quantity": "74 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Mamy Poko Extra Absorb Pants - XXL : 14 U",
+        "image": "https://cdn.dmart.in/images/products/AUG210000171xx3AUG24_5_B.jpg",
+        "price": {
+            "selling_price": "289.00",
+            "mrp": "399.00",
+            "discount": 27.57
+        },
+        "quantity": "14 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Himalaya Total Care Baby Pants Small : 54 U",
+        "image": "https://cdn.dmart.in/images/products/MAY210000230xx4MAY24_5_B.jpg",
+        "price": {
+            "selling_price": "449.00",
+            "mrp": "899.00",
+            "discount": 50.06
+        },
+        "quantity": "54 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Huggies Wonder Pants - Medium : 84 U",
+        "image": "https://cdn.dmart.in/images/products/JUL210000267xx27JUL24_5_B.jpg",
+        "price": {
+            "selling_price": "874.00",
+            "mrp": "1499.00",
+            "discount": 41.69
+        },
+        "quantity": "84 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Pampers All-Round Protection Pants - Small (S) : 80 U",
+        "image": "https://cdn.dmart.in/images/products/AUG210000298xx21AUG23_5_B.jpg",
+        "price": {
+            "selling_price": "999.00",
+            "mrp": "1449.00",
+            "discount": 31.06
+        },
+        "quantity": "80 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Pampers All-Round Protection Pants - Extra Large (XL) : 30 U",
+        "image": "https://cdn.dmart.in/images/products/JUN210000080xx18JUN25_5_B.jpg",
+        "price": {
+            "selling_price": "719.00",
+            "mrp": "899.00",
+            "discount": 20.02
+        },
+        "quantity": "30 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Huggies Dry Pants S (4-8 kg) : 32 Units",
+        "image": "https://cdn.dmart.in/images/products/APR210000627xx15APR24_5_B.jpg",
+        "price": {
+            "selling_price": "206.00",
+            "mrp": "320.00",
+            "discount": 35.62
+        },
+        "quantity": "32 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Pampers All Round Protection Diapers Pants (XL) 12-17 kg : 112 U",
+        "image": "https://cdn.dmart.in/images/products/JAN210000791xx8JAN25_5_B.jpg",
+        "price": {
+            "selling_price": "1929.00",
+            "mrp": "2898.00",
+            "discount": 33.44
+        },
+        "quantity": "112 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Mamy Poko Pants Extra Absorb New Born-1 : 28 U",
+        "image": "https://cdn.dmart.in/images/products/LDIAPER28UMamy14XX020320_6_B.jpg",
+        "price": {
+            "selling_price": "289.00",
+            "mrp": "399.00",
+            "discount": 27.57
+        },
+        "quantity": "28 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Huggies Wonder Pants Extra Small : 24 U",
+        "image": "https://cdn.dmart.in/images/products/APR210000343xx15APR24_5_B.jpg",
+        "price": {
+            "selling_price": "189.00",
+            "mrp": "249.00",
+            "discount": 24.1
+        },
+        "quantity": "24 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Pampers All Round Protection Diapers Pants (L) 9-14 kg : 128 U",
+        "image": "https://cdn.dmart.in/images/products/JAN210000790xx8JAN25_5_B.jpg",
+        "price": {
+            "selling_price": "1929.00",
+            "mrp": "2898.00",
+            "discount": 33.44
+        },
+        "quantity": "128 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Pampers Premium Care Diapers Pants (M) 7-12 kg : 108 U",
+        "image": "https://cdn.dmart.in/images/products/JAN210000792xx8JAN25_5_B.jpg",
+        "price": {
+            "selling_price": "1960.00",
+            "mrp": "2998.00",
+            "discount": 34.62
+        },
+        "quantity": "108 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Pampers Happy Skin Pants - L : 26 U",
+        "image": "https://cdn.dmart.in/images/products/MAR210000824xx17MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "349.00",
+            "mrp": "399.00",
+            "discount": 12.53
+        },
+        "quantity": "26 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Pampers Happy Skin Pants - M : 32 U",
+        "image": "https://cdn.dmart.in/images/products/MAR210000825xx17MAR25_5_B.jpg",
+        "price": {
+            "selling_price": "349.00",
+            "mrp": "399.00",
+            "discount": 12.53
+        },
+        "quantity": "32 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    },
+    {
+        "name": "Mamy Poko Pants All Night Absorb (XL) : 36 U",
+        "image": "https://cdn.dmart.in/images/products/FEB210000810xx21FEB25_5_B.jpg",
+        "price": {
+            "selling_price": "399.00",
+            "mrp": "599.00",
+            "discount": 33.39
+        },
+        "quantity": "36 U",
+        "category": {
+            "main": "Baby Care",
+            "sub": "Diapers & Wipes",
+            "sub_sub": "Diapers"
+        }
+    }
+]

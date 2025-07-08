@@ -18,8 +18,7 @@ DB_PATH =  "walmart_products.db"
 # Public Walmart sitemap index files that list product-level sitemaps
 SITEMAP_INDEX_URLS = [
     "https://www.walmart.com/sitemap_itp_01.xml",
-    "https://www.walmart.com/sitemap_itp_02.xml",
-    "https://www.walmart.com/sitemap_itp_03.xml",
+    "https://www.walmart.com/sitemap_itp_02.xml"
 ]
 
 

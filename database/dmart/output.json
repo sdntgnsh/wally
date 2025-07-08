@@ -1,0 +1,242 @@
+[
+  {
+    "name": "Epigamia Low Fat Greek Yogurt Blueberry : 85 gms",
+    "image": "https://cdn.dmart.in/images/products/JAN130000483xx5JAN23_5_B.jpg",
+    "price": {
+      "selling_price": "45.00",
+      "mrp": "60.00",
+      "discount": 25.0
+    },
+    "quantity": "85 g",
+    "category": {
+      "main": "Dairy & Beverages",
+      "sub": "Dairy",
+      "sub_sub": "Yogurt"
+    }
+  },
+  {
+    "name": "Epigamia Low Fat Greek Yogurt Natural : 85 gms",
+    "image": "https://cdn.dmart.in/images/products/JAN130000479xx5JAN23_5_B.jpg",
+    "price": {
+      "selling_price": "45.00",
+      "mrp": "60.00",
+      "discount": 25.0
+    },
+    "quantity": "85 g",
+    "category": {
+      "main": "Dairy & Beverages",
+      "sub": "Dairy",
+      "sub_sub": "Yogurt"
+    }
+  },
+  {
+    "name": "Epigamia Low Fat Greek Yogurt Strawberry : 85 gms",
+    "image": "https://cdn.dmart.in/images/products/JAN130000481xx5JAN23_5_B.jpg",
+    "price": {
+      "selling_price": "45.00",
+      "mrp": "60.00",
+      "discount": 25.0
+    },
+    "quantity": "85 g",
+    "category": {
+      "main": "Dairy & Beverages",
+      "sub": "Dairy",
+      "sub_sub": "Yogurt"
+    }
+  },
+  {
+    "name": "Milky Mist Fruit Yogurt Strawberry : 100 g",
+    "image": "https://cdn.dmart.in/images/products/APR130001196xx12APR22_5_B.jpg",
+    "price": {
+      "selling_price": "25.00",
+      "mrp": "30.00",
+      "discount": 16.67
+    },
+    "quantity": "100 g",
+    "category": {
+      "main": "Dairy & Beverages",
+      "sub": "Dairy",
+      "sub_sub": "Yogurt"
+    }
+  },
+  {
+    "name": "Milky Mist Natural Greek Yogurt : 100 g",
+    "image": "https://cdn.dmart.in/images/products/JUL130002129xx26JUL23_5_B.jpg",
+    "price": {
+      "selling_price": "35.00",
+      "mrp": "40.00",
+      "discount": 12.5
+    },
+    "quantity": "100 g",
+    "category": {
+      "main": "Dairy & Beverages",
+      "sub": "Dairy",
+      "sub_sub": "Yogurt"
+    }
+  },
+  {
+    "name": "Milky Mist Fruit Yogurt Blueberry : 100 g",
+    "image": "https://cdn.dmart.in/images/products/APR130001197xx5APR22_5_B.jpg",
+    "price": {
+      "selling_price": "25.00",
+      "mrp": "30.00",
+      "discount": 16.67
+    },
+    "quantity": "100 g",
+    "category": {
+      "main": "Dairy & Beverages",
+      "sub": "Dairy",
+      "sub_sub": "Yogurt"
+    }
+  },
+  {
+    "name": "Milky Mist Mango Fruit Yogurt : 100 g",
+    "image": "https://cdn.dmart.in/images/products/APR130001199xx5APR22_5_B.jpg",
+    "price": {
+      "selling_price": "25.00",
+      "mrp": "30.00",
+      "discount": 16.67
+    },
+    "quantity": "100 g",
+    "category": {
+      "main": "Dairy & Beverages",
+      "sub": "Dairy",
+      "sub_sub": "Yogurt"
+    }
+  },
+  {
+    "name": "Epigamia Low Fat Greek Yogurt Alphonso Mango : 85 g",
+    "image": "https://cdn.dmart.in/images/products/JAN130000552xx28JAN23_5_B.jpg",
+    "price": {
+      "selling_price": "45.00",
+      "mrp": "60.00",
+      "discount": 25.0
+    },
+    "quantity": "85 g",
+    "category": {
+      "main": "Dairy & Beverages",
+      "sub": "Dairy",
+      "sub_sub": "Yogurt"
+    }
+  },
+  {
+    "name": "Epigamia Low Fat Greek Yogurt Wild Raspberry : 85 gms",
+    "image": "https://cdn.dmart.in/images/products/JAN130000478xx5JAN23_5_B.jpg",
+    "price": {
+      "selling_price": "44.00",
+      "mrp": "60.00",
+      "discount": 26.67
+    },
+    "quantity": "85 g",
+    "category": {
+      "main": "Dairy & Beverages",
+      "sub": "Dairy",
+      "sub_sub": "Yogurt"
+    }
+  },
+  {
+    "name": "Epigamia Greek Yogurt Zero Added Sugar Strawberry : 110 gms",
+    "image": "https://cdn.dmart.in/images/products/JAN130001574xx28JAN23_5_B.jpg",
+    "price": {
+      "selling_price": "64.00",
+      "mrp": "80.00",
+      "discount": 20.0
+    },
+    "quantity": "110 g",
+    "category": {
+      "main": "Dairy & Beverages",
+      "sub": "Dairy",
+      "sub_sub": "Yogurt"
+    }
+  },
+  {
+    "name": "Milky Mist Fruit Yogurt Peach : 100 g",
+    "image": "https://cdn.dmart.in/images/products/JAN130001195xx31JAN23_5_B.jpg",
+    "price": {
+      "selling_price": "25.00",
+      "mrp": "30.00",
+      "discount": 16.67
+    },
+    "quantity": "100 g",
+    "category": {
+      "main": "Dairy & Beverages",
+      "sub": "Dairy",
+      "sub_sub": "Yogurt"
+    }
+  },
+  {
+    "name": "Epigamia Greek Yogurt Zero Sugar Mixed Berry : 110 gms",
+    "image": "https://cdn.dmart.in/images/products/JAN130001575xx28JAN23_5_B.jpg",
+    "price": {
+      "selling_price": "64.00",
+      "mrp": "80.00",
+      "discount": 20.0
+    },
+    "quantity": "110 g",
+    "category": {
+      "main": "Dairy & Beverages",
+      "sub": "Dairy",
+      "sub_sub": "Yogurt"
+    }
+  },
+  {
+    "name": "Epigamia Greek Yogurt Smoothie - Strawberry : 180 ml",
+    "image": "https://cdn.dmart.in/images/products/DEC130001202xx27DEC22_5_B.jpg",
+    "price": {
+      "selling_price": "65.00",
+      "mrp": "80.00",
+      "discount": 18.75
+    },
+    "quantity": "180 ml",
+    "category": {
+      "main": "Dairy & Beverages",
+      "sub": "Dairy",
+      "sub_sub": "Yogurt"
+    }
+  },
+  {
+    "name": "Epigamia Greek Yogurt Smoothie - Blueberry : 180 ml",
+    "image": "https://cdn.dmart.in/images/products/DEC130001351xx27DEC22_5_B.jpg",
+    "price": {
+      "selling_price": "65.00",
+      "mrp": "80.00",
+      "discount": 18.75
+    },
+    "quantity": "180 ml",
+    "category": {
+      "main": "Dairy & Beverages",
+      "sub": "Dairy",
+      "sub_sub": "Yogurt"
+    }
+  },
+  {
+    "name": "Mother Dairy Fruit Yoghurt Blueberry : 100 gms",
+    "image": "https://cdn.dmart.in/images/products/KDAHI100gmMoth8xx110219_1_B.jpg",
+    "price": {
+      "selling_price": "29.00",
+      "mrp": "35.00",
+      "discount": 17.14
+    },
+    "quantity": "100 g",
+    "category": {
+      "main": "Dairy & Beverages",
+      "sub": "Dairy",
+      "sub_sub": "Yogurt"
+    }
+  },
+  {
+    "name": "Mother Dairy Fruit Yoghurt Mango : 100 gms",
+    "image": "https://cdn.dmart.in/images/products/KDAHI100gmMoth10xx110219_1_B.jpg",
+    "price": {
+      "selling_price": "28.00",
+      "mrp": "35.00",
+      "discount": 20.0
+    },
+    "quantity": "100 g",
+    "category": {
+      "main": "Dairy & Beverages",
+      "sub": "Dairy",
+      "sub_sub": "Yogurt"
+    }
+  }
+]

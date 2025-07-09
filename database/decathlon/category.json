@@ -1,0 +1,164 @@
+{
+    "sports": {
+      "Outdoor Sports": [
+        "Hiking & Trekking",
+        "Camping",
+        "Wildlife Watching",
+        "Skiing & Snowboarding",
+        "Rock Climbing & Mountaineering",
+        "Fishing",
+        "Horse Riding"
+      ],
+      "Running & Walking": [
+        "Running",
+        "Walking"
+      ],
+      "Fitness Sports & Yoga": [
+        "Fitness & Gym",
+        "Yoga",
+        "Kids Sports & Gymnastics",
+        "Boxing & Martial Arts",
+        "Installation & Service"
+      ],
+      "Cycling": [
+        "Cycling",
+        "Cycle Servicing"
+      ],
+      "Water Sports": [
+        "Swimming",
+        "Surfing & Beach Sports",
+        "Snorkelling & Diving",
+        "Kayaking & Stand Up Paddle",
+        "Sailing"
+      ],
+      "Roller Sports": [
+        "Skating",
+        "Skateboarding",
+        "Scooter"
+      ],
+      "Racket Sports": [
+        "Badminton",
+        "Tennis",
+        "Table Tennis",
+        "Squash",
+        "Padel"
+      ],
+      "Team Sports": [
+        "Football",
+        "Basketball",
+        "Cricket",
+        "Volleyball",
+        "Hockey",
+        "Rugby",
+        "Baseball"
+      ],
+      "Other Sports": [
+        "Boxing & Martial Arts",
+        "Golf",
+        "Darts",
+        "Carrom",
+        "Archery",
+        "Billiards"
+      ]
+    },
+    "clothing": {
+      "Men Topwear": [
+        "Men Athleisure",
+        "Men Cotton T-shirt",
+        "Men Polo T-shirt",
+        "Men Tank Tops",
+        "Men Shirts",
+        "Men Swim & Beach Tops",
+        "Men Sweatshirts & Hoodies",
+        "Men Fleeces & Pullovers",
+        "T-shirts Under 999"
+      ],
+      "Men Bottomwear": [
+        "Men Shorts",
+        "Men Track Pants & Joggers",
+        "Men Trousers & Chinos",
+        "Men Waterproof Rain Pants",
+        "Men Tights & Compression",
+        "Men Swim Costumes",
+        "Shorts Under 999",
+        "Track Pants Under 999"
+      ],
+      "Men Jackets & Sweatshirts": [
+        "Men Raincoat & Ponchos",
+        "Men Sports Jackets",
+        "Men Winter Jackets",
+        "Men Warm & Waterproof Jackets",
+        "Men Padded & Down Jackets",
+        "Men Windcheaters",
+        "Jackets Under 999"
+      ],
+      "Men Innerwear": [
+        "Men Thermals",
+        "Men Brief Underwear"
+      ],
+      "Women Topwear": [
+        "Women T-shirts",
+        "Women Polo T-shirts",
+        "Women Tank Tops",
+        "Women Crop Tops",
+        "Women Sweatshirt & Hoodies",
+        "Women Fleece & Pullovers",
+        "Women Swim Costumes",
+        "Women Activewear",
+        "Women Raincoats"
+      ],
+      "Women Bottomwear": [
+        "Women Shorts",
+        "Women Leggings",
+        "Women Track Pants",
+        "Women Trousers",
+        "Women Skirts",
+        "Shorts Under 999"
+      ],
+      "Women Jackets": [
+        "Women Sports Jackets",
+        "Women Raincoats",
+        "Women Windcheaters",
+        "Women Sweaters",
+        "Women Winter Jackets",
+        "Women Snow Jackets",
+        "Women Padded & Down Jackets"
+      ],
+      "Women Innerwear": [
+        "Sports Bra",
+        "Women Thermal Innerwear"
+      ],
+      "Kids Clothing": [
+        "Kids Topwear",
+        "Kids Bottomwear",
+        "Kids Footwear",
+        "Kids Underwear",
+        "Kids Activewear",
+        "Kids Accessories"
+      ]
+    },
+    "footwear": {
+      "Men Footwear": [
+        "Men Sports Shoes",
+        "Men Sandals",
+        "Men Flip Flops & Aqua Shoes",
+        "Men Running Shoes",
+        "Men Walking Shoes",
+        "Men Outdoor Shoes & Boots",
+        "Men Non Marking Shoes",
+        "Men Football Boots",
+        "Socks"
+      ],
+      "Women Footwear": [
+        "Women Sports Shoes",
+        "Women Sandals",
+        "Women Flip Flops",
+        "Women Running Shoes",
+        "Women Walking Shoes",
+        "Women Outdoor Shoes & Boots",
+        "Women Non Making Shoes",
+        "Socks"
+      ]
+    }    
+  }
+  

@@ -174,3 +174,4 @@ cython_debug/
 .pypirc
 
 walmart_products.db
+database/decathlon/output/

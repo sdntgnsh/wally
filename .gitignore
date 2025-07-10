@@ -178,9 +178,6 @@ database/decathlon/output/
 database/creation/decathlon/output/
 database/creation/dmart/output/
 
-database/data/products/
-database/data/output/
-database/data/products/
 database/creation/decathlon/output.json
 database/creation/dmart/products/
 database/creation/dmart/products/

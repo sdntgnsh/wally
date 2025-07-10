@@ -1,0 +1,49 @@
+{
+    "type": "object",
+    "properties": 
+    {
+        "category": 
+        {
+            "type": "string",
+            "enum": ["sports", "clothing", "footwear"]
+        },
+        "sub_category": 
+        {
+            "type": "string",
+            "enum": ["Outdoor Sports", "Running & Walking", "Fitness Sports & Yoga", "Cycling", "Water Sports", "Roller Sports", "Racket Sports", "Team Sports", "Other Sports",
+            "Men Topwear", "Men Bottomwear", "Men Jackets & Sweatshirts", "Men Innerwear", "Women Topwear", "Women Bottomwear", "Women Jackets", "Women Innerwear", "Kids Clothing",
+            "Men Footwear", "Women Footwear"]
+        },
+        "sub_sub_category": 
+        {
+            "type": "string",
+            "enum": [
+        "Hiking & Trekking", "Camping", "Wildlife Watching", "Skiing & Snowboarding", "Rock Climbing & Mountaineering", "Fishing", "Horse Riding",
+        "Running", "Walking",
+        "Fitness & Gym", "Yoga", "Kids Sports & Gymnastics", "Boxing & Martial Arts", "Installation & Service",
+        "Cycling", "Cycle Servicing",
+        "Swimming", "Surfing & Beach Sports", "Snorkelling & Diving", "Kayaking & Stand Up Paddle", "Sailing",
+        "Skating", "Skateboarding", "Scooter",
+        "Badminton", "Tennis", "Table Tennis", "Squash", "Padel",
+        "Football", "Basketball", "Cricket", "Volleyball", "Hockey", "Rugby", "Baseball",
+        "Golf", "Darts", "Carrom", "Archery", "Billiards",
+        "Men Athleisure", "Men Cotton T-shirt", "Men Polo T-shirt", "Men Tank Tops", "Men Shirts", "Men Swim & Beach Tops", "Men Sweatshirts & Hoodies", "Men Fleeces & Pullovers", "T-shirts Under 999",
+        "Men Shorts", "Men Track Pants & Joggers", "Men Trousers & Chinos", "Men Waterproof Rain Pants", "Men Tights & Compression", "Men Swim Costumes", "Shorts Under 999", "Track Pants Under 999",
+        "Men Raincoat & Ponchos", "Men Sports Jackets", "Men Winter Jackets", "Men Warm & Waterproof Jackets", "Men Padded & Down Jackets", "Men Windcheaters", "Jackets Under 999",
+        "Men Thermals", "Men Brief Underwear",
+        "Women T-shirts", "Women Polo T-shirts", "Women Tank Tops", "Women Crop Tops", "Women Sweatshirt & Hoodies", "Women Fleece & Pullovers", "Women Swim Costumes", "Women Activewear", "Women Raincoats",
+        "Women Shorts", "Women Leggings", "Women Track Pants", "Women Trousers", "Women Skirts",
+        "Women Sports Jackets", "Women Windcheaters", "Women Sweaters", "Women Winter Jackets", "Women Snow Jackets", "Women Padded & Down Jackets",
+        "Sports Bra", "Women Thermal Innerwear",
+        "Kids Topwear", "Kids Bottomwear", "Kids Footwear", "Kids Underwear", "Kids Activewear", "Kids Accessories",
+        "Men Sports Shoes", "Men Sandals", "Men Flip Flops & Aqua Shoes", "Men Running Shoes", "Men Walking Shoes", "Men Outdoor Shoes & Boots", "Men Non Marking Shoes", "Men Football Boots", "Socks",
+        "Women Sports Shoes", "Women Sandals", "Women Flip Flops", "Women Running Shoes", "Women Walking Shoes", "Women Outdoor Shoes & Boots", "Women Non Making Shoes"]
+        }
+    },
+    "required": ["category", "sub_category", "sub_sub_category"],
+    "additionalProperties": false
+}
+
+
+    
+  

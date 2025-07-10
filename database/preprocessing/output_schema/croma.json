@@ -1,6 +1,7 @@
 {
     "type": "object",
-    "properties": {
+    "properties": 
+    {
         "category": {
             "type": "string",
             "enum": ["Televisions & Home Entertainment", "Audio",  "Computers & Tablets","Mobile & Wearables","Cameras & Imaging","Kitchen Appliances","Home Appliances","Health & Fitness","Automotive","Personal Care & Grooming","Smart Home & Office","Gaming & Toys","Accessories & Consumables","ZipCare"]        

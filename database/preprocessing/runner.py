@@ -1,4 +1,4 @@
-from catgorycreator import get_product_category
+from database.preprocessing.perprosesser import get_product_category,get_product_category_for_dmart
 # from embedding import get_embeddings_for_croma, get_embeddings_for_decathlon  # removed – embedding logic no longer handled here
 from tqdm import tqdm
 
@@ -176,9 +176,67 @@ def combine_json():
 
     logger.info("Croma run consolidated into single JSON – %s products", len(combined))
 
+def runner_for_dmart():
+    """Pre-process Dmart products (category enrichment only)."""
+    # Paths
+    products_path = os.path.join("database", "data", "products", "dmart.json")
+
+    # Final combined output
+    preprocessed_path = os.path.join("database", "data", "preprocessed_products", "dmart.json")
+
+    # Per-item directory
+    preprocessed_items_dir = os.path.join("database", "data", "preprocessed_products", "dmart_items")
+    
+    os.makedirs(preprocessed_items_dir, exist_ok=True)
+    os.makedirs(os.path.dirname(preprocessed_path), exist_ok=True)
+    
+    # Load products
+    with open(products_path, "r", encoding="utf-8") as f:
+        products = json.load(f)
+        
+    keys_cycle = [1, 2, 3]
+
+    def _process(idx_prod):
+        idx, prod = idx_prod
+        key = keys_cycle[idx % len(keys_cycle)]
+        
+        product_file = os.path.join(preprocessed_items_dir, f"{idx}.json")
+
+        if os.path.exists(product_file):
+            logger.info("Dmart product skipped (already processed) | idx=%s", idx)
+            return
+        
+        prod_with_cat = get_product_category_for_dmart(prod.copy(), "dmart", key)
+        
+         # Persist immediately for crash-safety
+        with open(product_file, "w", encoding="utf-8") as pf:
+            json.dump(prod_with_cat, pf, ensure_ascii=False)
+
+        logger.info("Dmart product processed & saved | idx=%s key=%s name=%s", idx, key, prod.get("name", ""))
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=min(32, len(products))) as executor:
+        futures = [executor.submit(_process, (idx, prod)) for idx, prod in enumerate(products)]
+        
+        for fut in tqdm(concurrent.futures.as_completed(futures), total=len(futures), desc="Dmart", unit="prod"):
+            fut.result()
+            
+    # Combine individual files
+    processed_products = []
+    for idx in range(len(products)):
+        with open(os.path.join(preprocessed_items_dir, f"{idx}.json"), "r", encoding="utf-8") as pf:
+            processed_products.append(json.load(pf))
+
+    with open(preprocessed_path, "w", encoding="utf-8") as f:
+        json.dump(processed_products, f, indent=4, ensure_ascii=False)
+
+    logger.info("Dmart run consolidated into single JSON – %s products", len(processed_products))
+
+
+
+
 
 
 if __name__ == "__main__":
   
-    runner_for_decathlon()
+    runner_for_dmart()
     

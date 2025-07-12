@@ -1,0 +1,1 @@
+# FastAPI instance, startup events

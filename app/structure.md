@@ -1,4 +1,4 @@
-fastapi-llm-tools/
+wally/
 │
 ├── app/
 │   ├── main.py                    # FastAPI instance, startup events

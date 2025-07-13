@@ -22,7 +22,6 @@ class Category(Enum):
     BABY_CARE = "Baby Care"
     DAIRY_BEVERAGES = "Dairy & Beverages"
     GROCERY = "Grocery"
-    HEALTH_WELLNESS = "Health & Wellness"
     HOME_KITCHEN = "Home & Kitchen"
     HOME_UTILITY_ORGANISERS = "Home Utility & Organisers"
     PACKAGED_FOOD = "Packaged Food"

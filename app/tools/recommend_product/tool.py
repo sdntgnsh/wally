@@ -7,9 +7,15 @@ import json
 import os
 from dotenv import load_dotenv
 from cerebras.cloud.sdk import Cerebras
-from schema import recommendation_schema, system_prompt_recommendation, ShoppingList , product_collection_schema,system_prompt_product_collection
-
+from schema import (
+    recommendation_schema,
+    system_prompt_recommendation,
+    ShoppingList,
+    product_collection_schema,
+    system_prompt_product_collection,
+)
 from search_product_tool.tool import search_product
+from concurrent.futures import ThreadPoolExecutor, as_completed
 
 def get_crebras_client() -> Cerebras:
     
@@ -107,11 +113,161 @@ def get_product_collection(product_list:list[str]) :
     
     return completion_create_response.choices[0].message.content
 
+def _search_single_product(item: dict[str, str], number_of_results: int = 5):
+    """Helper to safely call ``search_product`` for a single collection item.
+
+    Args:
+        item: A mapping with ``query`` and ``category`` keys.
+        number_of_results: Max results to retrieve for each query.
+
+    Returns:
+        tuple[str, dict | None]: The original query and the JSON-serialisable
+        search response (or ``None`` if the search failed).
+    """
+    query = item.get("query")
+    category = item.get("category")
+
+    try:
+        output = search_product(query, category, number_of_results)
+        # Convert the Pydantic model to a serialisable dict.
+        return query, output.model_dump()
+    except Exception as exc:  # pragma: no cover – best-effort logging
+        # You may want to hook up a proper logger here instead of ``print``.
+        print(f"[search_product] Failed for '{query}' ({category}): {exc}")
+        return query, None
+
+
+def search_product_collection_parallel(product_collection_response: str | dict, *, max_workers: int | None = None, number_of_results: int = 100) -> dict[str, dict | None]:
+    """Call :pyfunc:`search_product` concurrently for an entire collection.
+
+    The *product_collection_response* is the raw output from
+    :func:`get_product_collection`. It can be either the JSON string returned by
+    the LLM or the already-parsed Python object. The function submits one
+    thread per collection item (bounded by *max_workers*) and aggregates the
+    results into a mapping from the original query string to the search
+    results.
+
+    Args:
+        product_collection_response: The response from ``get_product_collection``
+            (string or parsed object).
+        max_workers: Optional upper-bound on the number of worker threads. If
+            *None*, ``ThreadPoolExecutor`` will choose a sensible default.
+        number_of_results: How many products to request per query.
+
+    Returns:
+        dict[str, dict | None]: Mapping ``query -> search_result`` where
+        *search_result* is the JSON-serialisable form of
+        :class:`SearchOutput`. ``None`` indicates the search failed for that
+        query.
+    """
+    # Parse the response into a Python dict.
+    if isinstance(product_collection_response, str):
+        try:
+            product_collection_response = json.loads(product_collection_response)
+        except json.JSONDecodeError as exc:
+            raise ValueError("product_collection_response must be valid JSON or a dict") from exc
+
+    # Extract the list under the expected key; fall back to the raw value if it
+    # already looks like a list.
+    if isinstance(product_collection_response, dict):
+        product_collection = product_collection_response.get("product_collection", [])
+    else:
+        product_collection = product_collection_response
+
+    if not isinstance(product_collection, list):
+        raise ValueError("Parsed product collection is not a list")
+
+    results: dict[str, dict | None] = {}
+
+    with ThreadPoolExecutor(max_workers=max_workers) as executor:
+        future_to_query = {
+            executor.submit(_search_single_product, item, number_of_results): item.get("query")
+            for item in product_collection
+        }
+
+        for future in as_completed(future_to_query):
+            query, output = future.result()
+            results[query] = output
+
+    return results
+
+
+def run_recommendation_pipeline(shopping_list: list[str], *, max_workers: int | None = None, number_of_results: int = 5) -> dict[str, list[dict]]:
+    """End-to-end helper: from raw shopping list to consolidated product picks.
+
+    1. Generate complementary *recommendations*.
+    2. Classify each recommendation into a **product collection** (category).
+    3. Run semantic search in parallel to fetch product candidates.
+    4. Select the top (highest-ranked) product **for each recommended item**.
+
+    Args:
+        shopping_list: Original user shopping list (free-text items).
+        max_workers: Passed to the thread pool in *search_product_collection_parallel*.
+        number_of_results: How many products to retrieve for each search (only the
+            first result per recommended item is kept).
+
+    Returns:
+        dict[str, list[dict]]: ``{"products": [...]}`` where each entry has keys
+        ``category`` and ``product`` (the product data as plain dict). One entry is
+        returned for **every** recommended item (even if multiple items share the
+        same category).
+    """
+    # Step 1 – Recommend additional items.
+    rec_json = recommend_product_list(shopping_list)
+    try:
+        rec_data = json.loads(rec_json)
+        recommended_items: list[str] = rec_data.get("recommendations", [])
+    except json.JSONDecodeError as exc:
+        raise ValueError("Failed to parse recommendations JSON") from exc
+
+    # No recommendations ⇒ short-circuit.
+    if not recommended_items:
+        return {"products": []}
+
+    # Step 2 – Map each recommended item to a collection category.
+    collection_json = get_product_collection(recommended_items)
+
+    try:
+        collection_data = json.loads(collection_json)
+        collection_items: list[dict] = collection_data.get("product_collection", [])
+    except json.JSONDecodeError as exc:
+        raise ValueError("Failed to parse product_collection JSON") from exc
+
+    if not collection_items:
+        return {"products": []}
+
+    # Step 3 – Retrieve search results in parallel.
+    search_results = search_product_collection_parallel(
+        collection_data,
+        max_workers=max_workers,
+        number_of_results=number_of_results,
+    )
+
+    # Step 4 – Pick the top product **for each recommended item** (no de-dup).
+    products: list[dict] = []
+    for item in collection_items:
+        category = item["category"]
+        query = item["query"]
+        output = search_results.get(query) or {}
+        results = output.get("results", []) if isinstance(output, dict) else []
+
+        if results:
+            products.append(
+                {
+                    "category": category,
+                    "product": results[0],  # First (highest-ranked) product.
+                }
+            )
+
+    return {"products": products}
+
+
 if __name__ == "__main__":
     import time
     start_time = time.time()
     shopping_list=["Haldi (Turmeric)", "Hari Mirch (Green Chilies)", "Jeera (Cumin Seeds)", "Dhania Patta (Coriander Leaves)", "Dahi (Yogurt)"] 
 
-    print(get_product_collection(shopping_list))
+    final = run_recommendation_pipeline(shopping_list)
     end_time = time.time()
+    print(final)
     print(f"Time taken: {end_time - start_time} seconds")

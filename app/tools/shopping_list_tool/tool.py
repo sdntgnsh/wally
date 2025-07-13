@@ -68,7 +68,7 @@ def update_shopping_list(shopping_list:list[str], query:str) -> list[str]:
         temperature=1,
         top_p=1,
     )
-    print(completion_create_response)
+    
     return completion_create_response.choices[0].message.content
 
 

@@ -195,12 +195,11 @@ def get_product_category_for_dmart(product: any ,type:str,key:int):
     
     
     product["vector"] = get_embeddings_for_dmart(product, key)
-
-    
-
+   
     return product
 
-
+def reamining_croma_products():
+    pass
 
 if __name__ == "__main__":
     with open(os.path.join("database","data","products","croma.json"), "r") as f:

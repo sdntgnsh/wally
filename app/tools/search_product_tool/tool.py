@@ -1,6 +1,6 @@
 import json
 from qdrant_client import QdrantClient, models
-from schema import Category, SearchOutput, Product
+from .schema import Category, SearchOutput, Product
 from openai import OpenAI
 from dotenv import load_dotenv
 import os
@@ -66,7 +66,7 @@ def get_qdrant_client():
     return client
 
 
-def search_qdrant(query_vector: list[float], category: Category):
+def search_qdrant(query_vector: list[float], category: Category, number_of_results:int = 100):
     
     """
     Search for points in a Qdrant collection based on a query vector and category.
@@ -84,7 +84,7 @@ def search_qdrant(query_vector: list[float], category: Category):
     QueryResponse = client.query_points(
         collection_name=category.value,
         query=query_vector,
-        limit=100
+        limit=number_of_results
     )
     return QueryResponse.points
 
@@ -162,7 +162,7 @@ def rerank_results(query: str, results: list[models.PointStruct]):
         return results
 
 
-def search_product(query: str, category: str) -> SearchOutput:
+def search_product(query: str, category: str , number_of_results:int = 100) -> SearchOutput:
     """Search for a product.
 
     Args:
@@ -185,7 +185,7 @@ def search_product(query: str, category: str) -> SearchOutput:
         ) from exc
 
     query_vector = get_embeddings(query)
-    results = search_qdrant(query_vector, category_enum)
+    results = search_qdrant(query_vector, category_enum,number_of_results)
 
     # Rerank results for improved relevance.
     results = rerank_results(query, results)

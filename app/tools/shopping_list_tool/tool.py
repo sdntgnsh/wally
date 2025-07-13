@@ -6,7 +6,7 @@ import json
 import os
 from dotenv import load_dotenv
 from cerebras.cloud.sdk import Cerebras
-from schema import shopping_list_schema, system_prompt, ShoppingListInput, ShoppingListOutput
+from .schema import shopping_list_schema, system_prompt, ShoppingListInput, ShoppingListOutput
 
 def get_crebras_client() -> Cerebras:
     

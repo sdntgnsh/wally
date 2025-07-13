@@ -2,9 +2,6 @@ from enum import Enum
 from pydantic import BaseModel
 
 
-
-
-
 class Category(Enum):
     TELEVISIONS_HOME_ENTERTAINMENT = "Televisions & Home Entertainment"
     AUDIO = "Audio"
@@ -59,6 +56,25 @@ class SearchInput(BaseModel):
                 f"{', '.join([c.value for c in Category])}"
             ) from exc
 
+class SearchInputProductId(BaseModel):
+    """Schema for product search requests by product ID."""
+    product_ids: list[str]
+    category: str
+
+    @property
+    def category_enum(self) -> Category:
+        """Return the validated ``Category`` enum instance.
+
+        Raises:
+            ValueError: If the provided category string is not a supported value.
+        """
+        try:
+            return Category(self.category)
+        except ValueError as exc:
+            raise ValueError(
+                f"Unsupported category '{self.category}'. Must be one of: "
+                f"{', '.join([c.value for c in Category])}"
+            ) from exc
 
 class Product(BaseModel):
     """Schema representing an individual product returned from a search."""

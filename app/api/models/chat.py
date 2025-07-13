@@ -4,5 +4,6 @@ class ChatRequest(BaseModel):
     message: str  # the input message sent by the client
 
 class ChatResponse(BaseModel):
-    text: str
-    tool: str
+    role: str
+    id : str
+    content: str

@@ -1,3 +1,5 @@
+# NOTE ::: Navigate to the root folder where venv is present first
+
 # Activate virtual environment
 & "venv\Scripts\Activate.ps1"
 

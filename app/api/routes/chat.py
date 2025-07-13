@@ -3,11 +3,21 @@ from api.models.chat import ChatRequest, ChatResponse
 
 router = APIRouter()
 
+
+
+# input_messages.append({                               # append result message
+#     "type": "function_call_output", # format from openai website
+#     "call_id": tool_call.call_id,
+#     "output": str(result)
+# })
+
 def process_text(text: str) -> str: # placeholder 
+    
     tool_output = "tool results"
     return {
-        "text": text.upper(),
-        "tool": tool_output
+        "role": text.upper(),
+        "id": "101010",
+        "content": tool_output
     }
 
 @router.post("/", response_model=ChatResponse)

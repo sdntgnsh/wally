@@ -15,10 +15,7 @@ are relevant to the language model are exposed.  Optional keyword arguments
 like ``max_workers`` (used internally for concurrency) are omitted.
 """
 
-# NOTE: We use *relative* imports because this file lives inside the
-# ``app.tools`` package.  This avoids polluting the global module namespace
-# and works regardless of whether the project root has been added to
-# ``PYTHONPATH``.
+
 
 from __future__ import annotations
 

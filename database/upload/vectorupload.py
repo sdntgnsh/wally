@@ -1,9 +1,39 @@
+from openai import OpenAI
 from qdrant_client import QdrantClient, models
 import os
 from dotenv import load_dotenv
 import json
 import uuid
 from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor, as_completed
+
+
+def get_nebius_client():
+    load_dotenv(override=True)
+    client = OpenAI(
+        base_url="https://api.studio.nebius.com/v1/",
+        api_key=os.getenv(f"NEBIUS_API_KEY_1")
+    )
+    return client
+def get_embeddings(input):
+    
+    client = get_nebius_client()
+    response = client.embeddings.create(
+        model="Qwen/Qwen3-Embedding-8B",
+        input=input
+    )
+    
+    return response.data[0].embedding
+
+def get_embeddings_for_croma(product:dict):
+    text=product["short_description"]
+    try:  
+        embedding = get_embeddings(text)
+        return embedding
+    except Exception as e:
+        return None
+
+
 
 def get_qdrant_client():
     
@@ -99,34 +129,7 @@ def upload_multiple_products(collection_name, batch_data):
 
 
 def upload_croma_data():
-    # for each product in the database database\data\preprocessed_products\croma_items
-    # devied them into batch based on collection name
-    # 
-    # product data = {
-    #   "name": "nedis Foot Warmer (Detachable Controller, PEFW110CGY, Grey)_1", 
-    #   "image": "https://media-ik.croma.com/prod/https://media.croma.com/image/upload/v1636733235/Croma%20Assets/Miscellanous/5K%20SKU_Images/Images/242154_w6pqed.png", 
-    # "url": "https://www.croma.com/nedis-foot-warmer-detachable-controller-pefw110cgy-grey-/p/242154", 
-    # "price": {"selling_price": 4154.0, "mrp": 4515.22, "discount": 8}, 
-    # "description": "Why Buy  Nedis Foot Warmer Six heat settings for extra comfort Machine washable Auto shut off after 90 minutes 
-    #                 Buy Nedis Foot Warmer and give yourself a much needed and relaxing session in the convenience of your home. This electric 
-    #                 foot warmer from Nedis has six heat levels, a detachable controller, and a digital display. The 31x25x27 cm warmer's lining is machine washable for your convenience. Thanks to the Nedis Foot Warmer 's price, it can be purchased without hesitation. This electric foot warmer auto shuts off after 90 minutes and offers protection from overheating. So, get clicking and quickly pick the Nedis Foot Warmer online today!", 
-    # "short_description": "category: ['Health & Fitness', 'Health Care Products', 'Other Health Care Products']; key_features: ['Foot Warmer', 'Functions: Helps Pain Relief / Relaxation', 'Detachable Controller', 'Portable', '6 Level Speed Setting', '6 Months Warranty']", 
-    # "category": 
-    #           {
-    #               "main": "Electronics", 
-    #               "sub": "Personal Care & Grooming", 
-    #               "sub_sub": "Massage & Spa Equipment"
-    #           }, 
-    # "vector": [-0.01660156 , 0.01660156 ...] 
-    # }
-    # 
-    # collection name  = data["category"]["sub"]
-    # product id = create id from uuid
-    # modify data to as id : product_id , payload : {name : data["name"] , image : data["image"] , url : data["url"] , selling_price : data["price"]["selling_price"] , mrp : data["price"]["mrp"] , discount : data["price"]["discount"] , description : data["description"] , short_description : data["short_description"] , main_category : data["category"]["main"] , sub_category : data["category"]["sub"] , sub_sub_category : data["category"]["sub_sub"]} , vector : data["vector"]
-    # create a folder for each collection name in database\data\preprocessed_products\collection_name
-    # SAVE PRODUCT AS JSON FILE IN database\data\preprocessed_products\croma\collection_name\product_id.json
-    # upload the product to the collection using upload_multiple_products function
-    
+      
     base_dir = Path(__file__).resolve().parent.parent / "data" / "preprocessed_products"
     source_dir = base_dir / "croma_items"
     dest_root = base_dir / "croma"
@@ -189,38 +192,6 @@ def upload_croma_data():
 
 
 def upload_decathlon_data():
-    # for each product in the database database\data\preprocessed_products\decathlon_items
-    # devied them into batch based on collection name
-    # collection name = data["category"]["main"]
-    # product data = {
-    #   "name": "nedis Foot Warmer (Detachable Controller, PEFW110CGY, Grey)_1", 
-    #   "image": "https://media-ik.croma.com/prod/https://media.croma.com/image/upload/v1636733235/Croma%20Assets/Miscellanous/5K%20SKU_Images/Images/242154_w6pqed.png", 
-    #   "url": "https://www.croma.com/nedis-foot-warmer-detachable-controller-pefw110cgy-grey-/p/242154", 
-    # "price": 
-    # {
-    #   "selling_price": 4154.0, 
-    #   "mrp": 4515.22, 
-    #   "discount": 8
-    # }, 
-    # "description": "Why Buy  Nedis Foot Warmer Six heat settings for extra comfort Machine washable Auto shut off after 90 minutes 
-    #                 Buy Nedis Foot Warmer and give yourself a much needed and relaxing session in the convenience of your home. This electric 
-    #                 foot warmer from Nedis has six heat levels, a detachable controller, and a digital display. The 31x25x27 cm warmer's lining is machine washable for your convenience. Thanks to the Nedis Foot Warmer 's price, it can be purchased without hesitation. This electric foot warmer auto shuts off after 90 minutes and offers protection from overheating. So, get clicking and quickly pick the Nedis Foot Warmer online today!", 
-    # "quantity": "21.9-22.9",
-    # "category": 
-    #           {
-    #               "main": "Electronics", 
-    #               "sub": "Personal Care & Grooming", 
-    #               "sub_sub": "Massage & Spa Equipment"
-    #           }, 
-    # "vector": [-0.01660156 , 0.01660156 ...] 
-    # }
-    # 
-    # 
-    # product id = create id from uuid
-    # modify data to as id : product_id , payload : {name : data["name"] , image : data["image"] , url : data["url"] , selling_price : data["price"]["selling_price"] , mrp : data["price"]["mrp"] , discount : data["price"]["discount"] , description : data["description"] , main_category : data["category"]["main"] , sub_category : data["category"]["sub"] , sub_sub_category : data["category"]["sub_sub"]} , vector : data["vector"]
-    # create a folder for each collection name in database\data\preprocessed_products\decathlon\collection_name
-    # SAVE PRODUCT AS JSON FILE IN database\data\preprocessed_products\decathlon\collection_name\product_id.json
-    # upload the product to the collection using upload_multiple_products function
     
     base_dir = Path(__file__).resolve().parent.parent / "data" / "preprocessed_products"
     source_dir = base_dir / "decathlon_items"
@@ -280,24 +251,6 @@ def upload_decathlon_data():
 
 
 def upload_dmart_data():
-    # for each product in the database database\data\preprocessed_products\dmart_items
-    # devied them into batch based on collection name
-    # collection name = data["category"]["main"]
-    # product data = {
-    #   "name": "Toyshine Projection Flashlight Torch For Kids 3 Slides - Multicolour : 1 Unit", 
-    #   "image": "https://cdn.dmart.in/images/products/JUL210000713xx8JUL24_5_B.jpg", 
-    #   "price": {"selling_price": "129.00", "mrp": "599.00", "discount": 78.46}, 
-    #   "quantity": "1 U", 
-    #   "category": {"main": "Baby Care", "sub": "Activities & Games", "sub_sub": "Baby & Toddler Toys"}, 
-    #   "vector": [0.0185546875, 0.006866455078125, 0.00958251953125, ....]
-    # }
-    # 
-    # 
-    # product id = create id from uuid
-    # modify data to as id : product_id , payload : {name : data["name"] , image : data["image"] , url : data["url"] , selling_price : float(data["price"]["selling_price"]) , mrp : float(data["price"]["mrp"]) , discount : float(data["price"]["discount"]) , description : data["name"] , main_category : data["category"]["main"] , sub_category : data["category"]["sub"] , sub_sub_category : data["category"]["sub_sub"]} , vector : data["vector"]
-    # create a folder for each collection name in database\data\preprocessed_products\dmart\collection_name
-    # SAVE PRODUCT AS JSON FILE IN database\data\preprocessed_products\dmart\collection_name\product_id.json
-    # upload the product to the collection using upload_multiple_products function
     
     base_dir = Path(__file__).resolve().parent.parent / "data" / "preprocessed_products"
     source_dir = base_dir / "dmart_items"
@@ -369,15 +322,109 @@ def upload_dmart_data():
         if batch:
             upload_multiple_products(col, batch)
 
+def upload_remaining_croma_products():
+    """Upload the *remaining* Croma products.
+
+    1. Read ``database/creation/croma/croma_scraped_remaining.json`` – this file is expected to contain a
+       list of product dictionaries.
+    2. Generate an embedding for every product **in parallel** using ``get_embeddings_for_croma``.
+    3. Build the payload in the same shape as ``upload_croma_data``.
+    4. Persist the transformed JSON under ``data/preprocessed_products/croma/{collection}/{id}.json``.
+    5. Upsert the points to Qdrant, batching per collection (sub-category).
+    """
+
+    # Paths
+    base_dir = Path(__file__).resolve().parent.parent  # database/
+    json_path = base_dir / "creation" / "croma" / "croma_scraped_remaining.json"
+    dest_root = base_dir / "data" / "preprocessed_products" / "croma_remaining"
+
+    try:
+        with json_path.open("r", encoding="utf-8") as f:
+            products = json.load(f)
+    except Exception as exc:
+        print(f"[CROMA-REMAINING] Failed to read {json_path}: {exc}")
+        return
+
+    if not isinstance(products, list):
+        products = [products]
+
+    # All products will be stored in this single collection.
+    fixed_collection = "Computers & Tablets"
+
+    # Helper to safely convert prices to float
+    def to_float(val):
+        try:
+            return float(val)
+        except (ValueError, TypeError):
+            return None
+
+    def transform_product(product: dict):
+        """Return (collection_name, record) or None on failure."""
+        category = product.get("category", {})
+        collection_name = category.get("sub")
+        if not collection_name:
+            print("[CROMA-REMAINING] Skipping product without sub-category:", product.get("name"))
+            return None
+
+        # Generate embedding – key 1 by default
+        vector = get_embeddings_for_croma(product)
+        if vector is None:
+            print("[CROMA-REMAINING] Embedding failed for:", product.get("name"))
+            return None
+
+        product_id = str(uuid.uuid4())
+        price_info = product.get("price", {})
+
+        payload = {
+            "name": product.get("name"),
+            "image": product.get("image"),
+            "url": product.get("url"),
+            "selling_price": to_float(price_info.get("selling_price")),
+            "mrp": to_float(price_info.get("mrp")),
+            "discount": to_float(price_info.get("discount")),
+            "description": product.get("description"),
+            "short_description": product.get("short_description"),
+            "main_category": category.get("main"),
+            "sub_category": category.get("sub"),
+            "sub_sub_category": category.get("sub_sub"),
+        }
+
+        record = {
+            "id": product_id,
+            "payload": payload,
+            "vector": vector,
+        }
+
+        # Persist transformed JSON for traceability (optional but kept)
+        dest_dir = dest_root / fixed_collection
+        dest_dir.mkdir(parents=True, exist_ok=True)
+        try:
+            with (dest_dir / f"{product_id}.json").open("w", encoding="utf-8") as f_out:
+                json.dump(record, f_out, ensure_ascii=False)
+        except Exception as exc:
+            print(f"[CROMA-REMAINING] Failed to save transformed product {product_id}: {exc}")
+
+        # Upload immediately as a single point
+        try:
+            client = get_qdrant_client()
+            client.upsert(
+                collection_name=fixed_collection,
+                points=[models.PointStruct(id=record["id"], payload=record["payload"], vector=record["vector"])],
+            )
+            print(f"[CROMA-REMAINING] Uploaded {product_id} to {fixed_collection}")
+        except Exception as exc:
+            print(f"[CROMA-REMAINING] Failed to upload {product_id}: {exc}")
+
+        return None
+
+    # Run the embedding, transformation and upload in parallel
+    with ThreadPoolExecutor(max_workers=os.cpu_count() or 4) as executor:
+        list(as_completed([executor.submit(transform_product, p) for p in products]))
+
 
 def main():
-
-    upload_croma_data()
-    print("Uploaded croma data")
-    upload_decathlon_data()
-    print("Uploaded decathlon data")
-    upload_dmart_data()
-    print("Uploaded dmart data")
+    upload_remaining_croma_products()
+    
 
 if __name__ == "__main__":
     main()

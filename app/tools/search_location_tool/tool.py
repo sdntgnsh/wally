@@ -3,7 +3,7 @@ import json
 import os
 from dotenv import load_dotenv
 from cerebras.cloud.sdk import Cerebras
-from schema import get_context, Category
+from .schema import get_context, Category
 
 def get_crebras_client() -> Cerebras:
     

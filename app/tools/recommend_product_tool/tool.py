@@ -7,14 +7,14 @@ import json
 import os
 from dotenv import load_dotenv
 from cerebras.cloud.sdk import Cerebras
-from schema import (
+from .schema import (
     recommendation_schema,
     system_prompt_recommendation,
     ShoppingList,
     product_collection_schema,
     system_prompt_product_collection,
 )
-from search_product_tool.tool import search_product
+from ..search_product_tool.tool import search_product
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 def get_crebras_client() -> Cerebras:
@@ -137,7 +137,16 @@ def _search_single_product(item: dict[str, str], number_of_results: int = 5):
         return query, None
 
 
-def search_product_collection_parallel(product_collection_response: str | dict, *, max_workers: int | None = None, number_of_results: int = 100) -> dict[str, dict | None]:
+# -----------------------------------------------------------------------------
+# Helper that concurrently searches every item in the product collection
+# -----------------------------------------------------------------------------
+
+def search_product_collection_parallel(
+    product_collection_response: str | dict,
+    *,
+    max_workers: int | None = None,
+    number_of_results: int = 100,
+) -> dict[str, dict | None]:
     """Call :pyfunc:`search_product` concurrently for an entire collection.
 
     The *product_collection_response* is the raw output from
@@ -146,19 +155,6 @@ def search_product_collection_parallel(product_collection_response: str | dict, 
     thread per collection item (bounded by *max_workers*) and aggregates the
     results into a mapping from the original query string to the search
     results.
-
-    Args:
-        product_collection_response: The response from ``get_product_collection``
-            (string or parsed object).
-        max_workers: Optional upper-bound on the number of worker threads. If
-            *None*, ``ThreadPoolExecutor`` will choose a sensible default.
-        number_of_results: How many products to request per query.
-
-    Returns:
-        dict[str, dict | None]: Mapping ``query -> search_result`` where
-        *search_result* is the JSON-serialisable form of
-        :class:`SearchOutput`. ``None`` indicates the search failed for that
-        query.
     """
     # Parse the response into a Python dict.
     if isinstance(product_collection_response, str):
@@ -192,26 +188,22 @@ def search_product_collection_parallel(product_collection_response: str | dict, 
     return results
 
 
-def run_recommendation_pipeline(shopping_list: list[str], *, max_workers: int | None = None, number_of_results: int = 5) -> dict[str, list[dict]]:
+# -----------------------------------------------------------------------------
+# Public API
+# -----------------------------------------------------------------------------
+
+def run_recommendation_pipeline(
+    shopping_list: list[str],
+    *,
+    max_workers: int | None = None,
+    number_of_results: int = 5,
+) -> dict[str, list[dict]]:
     """End-to-end helper: from raw shopping list to consolidated product picks.
 
     1. Generate complementary *recommendations*.
     2. Classify each recommendation into a **product collection** (category).
     3. Run semantic search in parallel to fetch product candidates.
     4. Select the top (highest-ranked) product **for each recommended item**.
-
-    Args:
-        shopping_list: Original user shopping list (free-text items).
-        max_workers: Passed to the thread pool in *search_product_collection_parallel*.
-        number_of_results: How many products to retrieve for each search (only the
-            first result per recommended item is kept).
-
-    Returns:
-        dict[str, list[dict]]: ``{"products": [...]}`` where each entry has keys
-        ``category`` and ``product`` (the product data as plain dict). **All**
-        retrieved products for every recommended item are returned—i.e. if the
-        semantic search yields *n* results for an item, the output list will grow
-        by *n* elements. No de-duplication across items is performed.
     """
     # Step 1 – Recommend additional items.
     rec_json = recommend_product_list(shopping_list)
@@ -266,10 +258,15 @@ def run_recommendation_pipeline(shopping_list: list[str], *, max_workers: int | 
 
 if __name__ == "__main__":
     import time
-    start_time = time.time()
-    shopping_list=["Haldi (Turmeric)", "Hari Mirch (Green Chilies)", "Jeera (Cumin Seeds)", "Dhania Patta (Coriander Leaves)", "Dahi (Yogurt)"] 
 
-    final = run_recommendation_pipeline(shopping_list)
-    end_time = time.time()
-    print(final)
-    print(f"Time taken: {end_time - start_time} seconds")
+    start_time = time.time()
+    _sample_list = [
+        "Haldi (Turmeric)",
+        "Hari Mirch (Green Chilies)",
+        "Jeera (Cumin Seeds)",
+        "Dhania Patta (Coriander Leaves)",
+        "Dahi (Yogurt)",
+    ]
+
+    print(run_recommendation_pipeline(_sample_list))
+    print(f"Time taken: {time.time() - start_time:.2f} seconds")

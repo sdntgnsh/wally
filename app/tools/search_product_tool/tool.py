@@ -1,6 +1,6 @@
 import json
 from qdrant_client import QdrantClient, models
-from schema import Category, SearchOutput, Product
+from .schema import Category, SearchOutput, Product
 from openai import OpenAI
 from dotenv import load_dotenv
 import os

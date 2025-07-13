@@ -1,0 +1,607 @@
+[
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/printers/portable-photo-printer/c/609",
+    "category": "printers/portable-photo-printer"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/laptops/c/20",
+    "category": "laptops"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/laptops/windows-laptops/c/855",
+    "category": "laptops/windows-laptops"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/laptops/macbooks/c/906",
+    "category": "laptops/macbooks"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/laptops/gaming-laptops/c/806",
+    "category": "laptops/gaming-laptops"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/laptops/2-in-1-laptops/c/953",
+    "category": "laptops/2-in-1-laptops"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/laptops/ultra-thin-laptops/c/245",
+    "category": "laptops/ultra-thin-laptops"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/laptops/content-creation-laptops/c/89",
+    "category": "laptops/content-creation-laptops"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/laptops/thin-light-laptops/c/90",
+    "category": "laptops/thin-light-laptops"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/laptops/ai-ready-laptops/c/201",
+    "category": "laptops/ai-ready-laptops"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/tablets-e-readers/c/22",
+    "category": "tablets-e-readers"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/tablets-e-readers/android-tablets/c/162",
+    "category": "tablets-e-readers/android-tablets"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/tablets-e-readers/windows-tablets/c/175",
+    "category": "tablets-e-readers/windows-tablets"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/tablets-e-readers/ipads/c/193",
+    "category": "tablets-e-readers/ipads"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/tablets-e-readers/kindles/c/160",
+    "category": "tablets-e-readers/kindles"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/tablets-e-readers/digital-pads/c/91",
+    "category": "tablets-e-readers/digital-pads"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/desktops-all-in-ones/c/25",
+    "category": "desktops-all-in-ones"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/desktops-all-in-ones/all-in-ones-desktops/c/209",
+    "category": "desktops-all-in-ones/all-in-ones-desktops"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/desktops-all-in-ones/imacs/c/211",
+    "category": "desktops-all-in-ones/imacs"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/desktops-all-in-ones/desktops/c/210",
+    "category": "desktops-all-in-ones/desktops"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/desktops-all-in-ones/cpus/c/202",
+    "category": "desktops-all-in-ones/cpus"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/desktops-all-in-ones/mac-mini-mac-studio/c/203",
+    "category": "desktops-all-in-ones/mac-mini-mac-studio"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/desktops-all-in-ones/monitors/c/32",
+    "category": "desktops-all-in-ones/monitors"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/desktops-all-in-ones/monitors/full-monitors/c/92",
+    "category": "desktops-all-in-ones/monitors/full-monitors"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/desktops-all-in-ones/monitors/gaming-monitors/c/94",
+    "category": "desktops-all-in-ones/monitors/gaming-monitors"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/desktops-all-in-ones/monitors/4k-monitors/c/93",
+    "category": "desktops-all-in-ones/monitors/4k-monitors"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/computer-audio/c/27",
+    "category": "computer-audio"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/network-components/c/28",
+    "category": "network-components"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/network-components/wifi-routers/c/227",
+    "category": "network-components/wifi-routers"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/network-components/network-adapters/c/810",
+    "category": "network-components/network-adapters"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/network-components/range-extenders/c/100",
+    "category": "network-components/range-extenders"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/network-components/mesh-routers/c/99",
+    "category": "network-components/mesh-routers"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/network-components/network-switches/c/98",
+    "category": "network-components/network-switches"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/printers/c/31",
+    "category": "printers"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/printers/laser-printers/c/179",
+    "category": "printers/laser-printers"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/printers/inkjet-printers/c/238",
+    "category": "printers/inkjet-printers"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/printers/all-in-one-printers/c/240",
+    "category": "printers/all-in-one-printers"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/printers/portable-photo-printers/c/102",
+    "category": "printers/portable-photo-printers"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/printers/ink-toner-cartridges/c/655",
+    "category": "printers/ink-toner-cartridges"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/printers/printer-papers/c/656",
+    "category": "printers/printer-papers"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/printers/ink-tank-printers/c/101",
+    "category": "printers/ink-tank-printers"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/storage-devices/c/29",
+    "category": "storage-devices"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/storage-devices/external-hard-disk-drive-hdd-/c/229",
+    "category": "storage-devices/external-hard-disk-drive-hdd-"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/storage-devices/pen-drives/c/231",
+    "category": "storage-devices/pen-drives"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/storage-devices/memory-cards/c/935",
+    "category": "storage-devices/memory-cards"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/storage-devices/otg-pen-drives/c/1503",
+    "category": "storage-devices/otg-pen-drives"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/storage-devices/external-solid-state-drive-ssd-/c/103",
+    "category": "storage-devices/external-solid-state-drive-ssd-"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/computer-software/c/30",
+    "category": "computer-software"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/computer-software/antivirus-internet-security/c/233",
+    "category": "computer-software/antivirus-internet-security"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/computer-software/operating-systems/c/234",
+    "category": "computer-software/operating-systems"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/office-solutions/c/735",
+    "category": "office-solutions"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/office-solutions/pointers-presenters/c/241",
+    "category": "office-solutions/pointers-presenters"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/office-solutions/paper-shredders/c/182",
+    "category": "office-solutions/paper-shredders"
+  },
+  {
+    "text": "All Computer and Laptop Accessories",
+    "href": "https://www.croma.com/computers-tablets/computer-laptop-accessories/c/74",
+    "category": "computer-laptop-accessories"
+  },
+  {
+    "text": "Keyboards",
+    "href": "https://www.croma.com/computers-tablets/computer-laptop-accessories/keyboards/c/579",
+    "category": "computer-laptop-accessories/keyboards"
+  },
+  {
+    "text": "Mice",
+    "href": "https://www.croma.com/computers-tablets/computer-laptop-accessories/mice/c/580",
+    "category": "computer-laptop-accessories/mice"
+  },
+  {
+    "text": "Batteries, Chargers & Adapters",
+    "href": "https://www.croma.com/computers-tablets/computer-laptop-accessories/batteries-chargers-adapters/c/567",
+    "category": "computer-laptop-accessories/batteries-chargers-adapters"
+  },
+  {
+    "text": "Computer Cables & Connectors",
+    "href": "https://www.croma.com/computers-tablets/computer-laptop-accessories/computer-cables-connectors/c/573",
+    "category": "computer-laptop-accessories/computer-cables-connectors"
+  },
+  {
+    "text": "Laptop Bags",
+    "href": "https://www.croma.com/computers-tablets/computer-laptop-accessories/laptop-bags/c/2001",
+    "category": "computer-laptop-accessories/laptop-bags"
+  },
+  {
+    "text": "Laptop Sleeves",
+    "href": "https://www.croma.com/computers-tablets/computer-laptop-accessories/laptop-sleeves/c/557",
+    "category": "computer-laptop-accessories/laptop-sleeves"
+  },
+  {
+    "text": "Other Computer Accessories",
+    "href": "https://www.croma.com/computers-tablets/computer-laptop-accessories/other-computer-accessories/c/568",
+    "category": "computer-laptop-accessories/other-computer-accessories"
+  },
+  {
+    "text": "Laptop Webcams & Mics",
+    "href": "https://www.croma.com/computers-tablets/computer-laptop-accessories/laptop-webcams-mics/c/105",
+    "category": "computer-laptop-accessories/laptop-webcams-mics"
+  },
+  {
+    "text": "Computer Peripherals",
+    "href": "https://www.croma.com/computers-tablets/computer-laptop-accessories/computer-peripherals/c/167",
+    "category": "computer-laptop-accessories/computer-peripherals"
+  },
+  {
+    "text": "Croma Computer Accessories",
+    "href": "https://www.croma.com/computers-tablets/computer-laptop-accessories/c/74?q=%3Arelevance%3Abrand%3ACroma%3AZAStatusFlag%3Atrue",
+    "category": "computer-laptop-accessories"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/tablet-ipad-accessories/c/72",
+    "category": "tablet-ipad-accessories"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/tablet-ipad-accessories/tablet-keyboards/c/766",
+    "category": "tablet-ipad-accessories/tablet-keyboards"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/tablet-ipad-accessories/tablet-cables-adapters/c/767",
+    "category": "tablet-ipad-accessories/tablet-cables-adapters"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/tablet-ipad-accessories/tablets-covers-cases-sleeves/c/570",
+    "category": "tablet-ipad-accessories/tablets-covers-cases-sleeves"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/tablet-ipad-accessories/other-tablet-ipad-accessories/c/768",
+    "category": "tablet-ipad-accessories/other-tablet-ipad-accessories"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/tablet-ipad-accessories/tablet-screen-protectors/c/106",
+    "category": "tablet-ipad-accessories/tablet-screen-protectors"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/gaming-accessories/gaming-headsets/c/40",
+    "category": "gaming-accessories/gaming-headsets"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/printers/portable-photo-printer/c/609",
+    "category": "printers/portable-photo-printer"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/storage-devices/memory-cards/c/935",
+    "category": "storage-devices/memory-cards"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/gaming-consoles/c/63",
+    "category": "gaming-consoles"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/laptops/gaming-laptops/c/806",
+    "category": "laptops/gaming-laptops"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/gaming-softwares/c/699",
+    "category": "gaming-softwares"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/gaming-softwares/pc-games/c/64",
+    "category": "gaming-softwares/pc-games"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/gaming-softwares/playstation-games/c/1033",
+    "category": "gaming-softwares/playstation-games"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/gaming-softwares/xbox-games/c/1034",
+    "category": "gaming-softwares/xbox-games"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/gaming-accessories/c/67",
+    "category": "gaming-accessories"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/gaming-accessories/gaming-mice/c/37",
+    "category": "gaming-accessories/gaming-mice"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/gaming-accessories/gaming-controllers/c/43",
+    "category": "gaming-accessories/gaming-controllers"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/gaming-accessories/gaming-mouse-pads/c/38",
+    "category": "gaming-accessories/gaming-mouse-pads"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/gaming-accessories/gaming-headsets/c/40",
+    "category": "gaming-accessories/gaming-headsets"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/gaming-accessories/other-gaming-accessories/c/59",
+    "category": "gaming-accessories/other-gaming-accessories"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/gaming-accessories/gaming-console-controller-skins/c/45",
+    "category": "gaming-accessories/gaming-console-controller-skins"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/gaming-accessories/gaming-keyboards/c/36",
+    "category": "gaming-accessories/gaming-keyboards"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/electronic-toys/c/65",
+    "category": "electronic-toys"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/electronic-toys/educational-toys/c/73",
+    "category": "electronic-toys/educational-toys"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/electronic-toys/remote-control-toys/c/239",
+    "category": "electronic-toys/remote-control-toys"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/electronic-toys/robot-toys-accessories/c/541",
+    "category": "electronic-toys/robot-toys-accessories"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/electric-bike-cycle-accessories/c/566",
+    "category": "electric-bike-cycle-accessories"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/printers/portable-photo-printers/c/102",
+    "category": "printers/portable-photo-printers"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/gaming-accessories/gaming-headsets/c/40",
+    "category": "gaming-accessories/gaming-headsets"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/storage-devices/memory-cards/c/935",
+    "category": "storage-devices/memory-cards"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/storage-devices/memory-cards/c/935",
+    "category": "storage-devices/memory-cards"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/computer-laptop-accessories/c/74",
+    "category": "computer-laptop-accessories"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/computer-laptop-accessories/keyboards/c/579",
+    "category": "computer-laptop-accessories/keyboards"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/computer-laptop-accessories/mice/c/580",
+    "category": "computer-laptop-accessories/mice"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/computer-laptop-accessories/batteries-chargers-adapters/c/567",
+    "category": "computer-laptop-accessories/batteries-chargers-adapters"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/computer-laptop-accessories/computer-cables-connectors/c/573",
+    "category": "computer-laptop-accessories/computer-cables-connectors"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/computer-laptop-accessories/laptop-bags/c/2001",
+    "category": "computer-laptop-accessories/laptop-bags"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/computer-laptop-accessories/laptop-sleeves/c/557",
+    "category": "computer-laptop-accessories/laptop-sleeves"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/computer-laptop-accessories/other-computer-accessories/c/568",
+    "category": "computer-laptop-accessories/other-computer-accessories"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/computer-laptop-accessories/c/74?q=%3Arelevance%3Abrand%3ACroma%3AZAStatusFlag%3Atrue",
+    "category": "computer-laptop-accessories"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/computer-laptop-accessories/laptop-webcams-mics/c/105",
+    "category": "computer-laptop-accessories/laptop-webcams-mics"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/tablet-ipad-accessories/c/72",
+    "category": "tablet-ipad-accessories"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/tablet-ipad-accessories/tablet-keyboards/c/766",
+    "category": "tablet-ipad-accessories/tablet-keyboards"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/tablet-ipad-accessories/tablet-cables-adapters/c/767",
+    "category": "tablet-ipad-accessories/tablet-cables-adapters"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/tablet-ipad-accessories/tablets-covers-cases-sleeves/c/570",
+    "category": "tablet-ipad-accessories/tablets-covers-cases-sleeves"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/tablet-ipad-accessories/other-tablet-ipad-accessories/c/768",
+    "category": "tablet-ipad-accessories/other-tablet-ipad-accessories"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/computer-laptop-accessories/c/74?q=%3Arelevance%3AskuStockFlag%3Atrue%3Abrand%3ACroma&text=",
+    "category": "computer-laptop-accessories"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/computers-tablets/computer-audio/tablet-screen-protectors/c/106",
+    "category": "computer-audio/tablet-screen-protectors"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/gaming-accessories/c/67",
+    "category": "gaming-accessories"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/gaming-accessories/gaming-headsets/c/40",
+    "category": "gaming-accessories/gaming-headsets"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/gaming-accessories/gaming-keyboards/c/36",
+    "category": "gaming-accessories/gaming-keyboards"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/gaming-accessories/gaming-mouse-pads/c/38",
+    "category": "gaming-accessories/gaming-mouse-pads"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/gaming-accessories/gaming-console-controller-skins/c/45",
+    "category": "gaming-accessories/gaming-console-controller-skins"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/gaming-accessories/gaming-controllers/c/43",
+    "category": "gaming-accessories/gaming-controllers"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/gaming-accessories/other-gaming-accessories/c/59",
+    "category": "gaming-accessories/other-gaming-accessories"
+  },
+  {
+    "text": "",
+    "href": "https://www.croma.com/gaming/gaming-accessories/gaming-mice/c/37",
+    "category": "gaming-accessories/gaming-mice"
+  }
+]

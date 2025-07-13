@@ -34,7 +34,15 @@ class Category(Enum):
 TELEVISIONS_HOME_ENTERTAINMENT = {
     "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",
+            "enum": ["Electronics"]
+        },
         "sub_category": {
+            "type": "string",
+            "enum": ["Televisions & Home Entertainment"]
+        },
+        "sub_sub_category": {
             "type": "string",
             "enum": [
                 "LED & LCD TVs",
@@ -45,14 +53,22 @@ TELEVISIONS_HOME_ENTERTAINMENT = {
             ]
         }
     },
-    "required": ["sub_category"],
+    "required": ["top_category", "sub_category", "sub_sub_category"],
     "additionalProperties": False
 }
 
 AUDIO={
     "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",
+            "enum": ["Electronics"]
+        },
         "sub_category": {
+            "type": "string",
+            "enum": ["Audio"]
+        },
+        "sub_sub_category": {
             "type": "string",
             "enum": [
                 "Headphones & Earbuds",
@@ -63,14 +79,20 @@ AUDIO={
             ]
         }
     },
-    "required": ["sub_category"],
+    "required": ["top_category", "sub_category", "sub_sub_category"],
     "additionalProperties": False
 }
 
 COMPUTERS_TABLETS={
     "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",   
+        },
         "sub_category": {
+            "type": "string",         
+        },
+        "sub_sub_category": {
             "type": "string",
             "enum": [
                 "Laptops",
@@ -92,7 +114,13 @@ COMPUTERS_TABLETS={
 MOBILE_WEARABLES={
     "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",   
+        },
         "sub_category": {
+            "type": "string",         
+        },
+        "sub_sub_category" :{
             "type": "string",
             "enum": [
                 "Smartphones",
@@ -104,14 +132,20 @@ MOBILE_WEARABLES={
             ]
         }
     },
-    "required": ["sub_category"],
+    "required": ["top_category", "sub_category", "sub_sub_category"],
     "additionalProperties": False
 }
 
 CAMERAS_IMAGING={
     "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",   
+        },
         "sub_category": {
+            "type": "string",         
+        },
+        "sub_sub_category": {
             "type": "string",
             "enum": [
                 "Point‑and‑Shoot Cameras",
@@ -123,14 +157,20 @@ CAMERAS_IMAGING={
             ]
         }
     },
-    "required": ["sub_category"],
+    "required": ["top_category", "sub_category", "sub_sub_category"],
     "additionalProperties": False
 }
 
 KITCHEN_APPLIANCES={
 "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",   
+        },
         "sub_category": {
+            "type": "string",         
+        },
+        "sub_sub_category": {
             "type": "string",
             "enum": [
                 "Refrigerators & Freezers",
@@ -144,14 +184,20 @@ KITCHEN_APPLIANCES={
             ]
         }
     },
-    "required": ["sub_category"],
+    "required": ["top_category", "sub_category", "sub_sub_category"],
     "additionalProperties": False
 }
 
 HOME_APPLIANCES={
 "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",   
+        },
         "sub_category": {
+            "type": "string",         
+        },
+        "sub_sub_category": {
             "type": "string",
             "enum": [
                 "Washing Machines & Dryers",
@@ -164,14 +210,20 @@ HOME_APPLIANCES={
             ]
         }
     },
-    "required": ["sub_category"],
+    "required": ["top_category", "sub_category", "sub_sub_category"],
     "additionalProperties": False
 }
 
 HEALTH_FITNESS={
     "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",   
+        },
         "sub_category": {
+            "type": "string",         
+        },
+        "sub_sub_category": {
             "type": "string",
             "enum": [
                 "Home Gym Equipment",
@@ -182,14 +234,20 @@ HEALTH_FITNESS={
             ]
         }
     },
-    "required": ["sub_category"],
+    "required": ["top_category", "sub_category", "sub_sub_category"],
     "additionalProperties": False
 }
 
 PERSONAL_CARE_GROOMING={
 "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",   
+        },
         "sub_category": {
+            "type": "string",         
+        },
+        "sub_sub_category": {
             "type": "string",
             "enum": [
                 "Hair Dryers & Straighteners",
@@ -200,14 +258,20 @@ PERSONAL_CARE_GROOMING={
             ]
         }
     },
-    "required": ["sub_category"],
+    "required": ["top_category", "sub_category", "sub_sub_category"],
     "additionalProperties": False
 }
 
 SMART_HOME_OFFICE={
     "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",   
+        },
         "sub_category": {
+            "type": "string",         
+        },
+        "sub_sub_category": {
             "type": "string",
             "enum": [
                 "Smart Home Automation",
@@ -218,14 +282,20 @@ SMART_HOME_OFFICE={
             ]
         }
     },
-    "required": ["sub_category"],
+    "required": ["top_category", "sub_category", "sub_sub_category"],
     "additionalProperties": False
 }
 
 GAMING_TOYS={
     "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",   
+        },
         "sub_category": {
+            "type": "string",         
+        },
+        "sub_sub_category": {
             "type": "string",
             "enum": [
                 "Gaming Laptops",
@@ -236,14 +306,20 @@ GAMING_TOYS={
             ]
         }
     },
-    "required": ["sub_category"],
+    "required": ["top_category", "sub_category", "sub_sub_category"],
     "additionalProperties": False
 }
 
 ACCESSORIES_CONSUMABLES={
     "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",   
+        },
         "sub_category": {
+            "type": "string",         
+        },
+        "sub_sub_category": {
             "type": "string",
             "enum": [
                 "Smart Home Automation",
@@ -254,14 +330,20 @@ ACCESSORIES_CONSUMABLES={
             ]
         }
     },
-    "required": ["sub_category"],
+    "required": ["top_category", "sub_category", "sub_sub_category"],
     "additionalProperties": False
 }
 
 ZIPCARE={
     "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",   
+        },
         "sub_category": {
+            "type": "string",         
+        },
+        "sub_sub_category": {
             "type": "string",
             "enum": [
                 "Protection Plans",
@@ -269,7 +351,7 @@ ZIPCARE={
             ]
         }
     },
-    "required": ["sub_category"],
+    "required": ["top_category", "sub_category", "sub_sub_category"],
     "additionalProperties": False
 }
 
@@ -279,6 +361,9 @@ ZIPCARE={
 CLOTHING={
     "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",
+        },
         "sub_category": {
             "type": "string",
             "enum": [
@@ -353,13 +438,16 @@ CLOTHING={
             ]
         }
     },
-    "required": ["sub_category", "sub_sub_category"],
+    "required": ["top_category", "sub_category", "sub_sub_category"],
     "additionalProperties": False
 }
 
 SPORTS={
     "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",
+        },
         "sub_category": {
             "type": "string",
             "enum": [
@@ -422,7 +510,7 @@ SPORTS={
             ]
         }
     },
-    "required": ["sub_category", "sub_sub_category"],
+    "required": ["top_category", "sub_category", "sub_sub_category"],
     "additionalProperties": False
 
 }
@@ -430,6 +518,9 @@ SPORTS={
 FOOTWEAR={
     "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",
+        },
         "sub_category": {
             "type": "string",
             "enum": [
@@ -460,7 +551,7 @@ FOOTWEAR={
             ]
         }
     },
-    "required": ["sub_category", "sub_sub_category"],
+    "required": ["top_category", "sub_category", "sub_sub_category"],
     "additionalProperties": False
 
 }
@@ -473,6 +564,9 @@ FOOTWEAR={
 BABY_CARE={
     "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",
+        },
         "sub_category": {
             "type": "string",
             "enum": [
@@ -494,7 +588,7 @@ BABY_CARE={
             ]
         }
     },
-    "required": ["sub_category", "sub_sub_category"],
+    "required": ["top_category", "sub_category", "sub_sub_category"],
     "additionalProperties": False
 
 }
@@ -502,6 +596,9 @@ BABY_CARE={
 DAIRY_BEVERAGES={
     "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",
+        },
         "sub_category": {
             "type": "string",
             "enum": [
@@ -536,6 +633,9 @@ DAIRY_BEVERAGES={
 GROCERY={
     "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",
+        },
         "sub_category": {
             "type": "string",
             "enum": [
@@ -618,6 +718,9 @@ GROCERY={
 HOME_KITCHEN={
     "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",
+        },
         "sub_category": {
             "type": "string",
             "enum": [
@@ -661,7 +764,7 @@ HOME_KITCHEN={
             ]
         }
     },
-    "required": ["sub_category", "sub_sub_category"],
+    "required": ["top_category","sub_category", "sub_sub_category"],
     "additionalProperties": False
 
 }
@@ -669,6 +772,9 @@ HOME_KITCHEN={
 HOME_UTILITY_ORGANISERS={
     "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",
+        },
         "sub_category": {
             "type": "string",
             "enum": [
@@ -689,7 +795,7 @@ HOME_UTILITY_ORGANISERS={
             ]
         }
     },
-    "required": ["sub_category", "sub_sub_category"],
+    "required": ["top_category", "sub_category", "sub_sub_category"],
     "additionalProperties": False
 
 }
@@ -697,6 +803,9 @@ HOME_UTILITY_ORGANISERS={
 PACKAGED_FOOD={
     "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",
+        },
         "sub_category": {
             "type": "string",
             "enum": [
@@ -757,7 +866,7 @@ PACKAGED_FOOD={
             ]
         }
     },
-    "required": ["sub_category", "sub_sub_category"],
+    "required": ["top_category", "sub_category", "sub_sub_category"],
     "additionalProperties": False
 
 }
@@ -765,6 +874,9 @@ PACKAGED_FOOD={
 PERSONAL_CARE_BEAUTY={
     "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",
+        },
         "sub_category": {
             "type": "string",
             "enum": [
@@ -816,7 +928,7 @@ PERSONAL_CARE_BEAUTY={
             ]
         }
     },
-    "required": ["sub_category", "sub_sub_category"],
+    "required": ["top_category", "sub_category", "sub_sub_category"],
     "additionalProperties": False
 
 }
@@ -824,6 +936,9 @@ PERSONAL_CARE_BEAUTY={
 SEASONAL_MORE={
     "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",
+        },
         "sub_category": {
             "type": "string",
             "enum": [
@@ -840,7 +955,7 @@ SEASONAL_MORE={
             ]
         }
     },
-    "required": ["sub_category", "sub_sub_category"],
+    "required": ["top_category", "sub_category", "sub_sub_category"],
     "additionalProperties": False
 
 }
@@ -848,6 +963,9 @@ SEASONAL_MORE={
 SHOP_BY_ROOM={
     "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",
+        },
         "sub_category": {
             "type": "string",
             "enum": [
@@ -869,7 +987,7 @@ SHOP_BY_ROOM={
             ]
         }
     },
-    "required": ["sub_category", "sub_sub_category"],
+    "required": ["top_category", "sub_category", "sub_sub_category"],
     "additionalProperties": False
 
 }
@@ -877,6 +995,9 @@ SHOP_BY_ROOM={
 STATIONERY={
     "type": "object",
     "properties": {
+        "top_category": {
+            "type": "string",
+        },
         "sub_category": {
             "type": "string",
             "enum": [
@@ -893,7 +1014,7 @@ STATIONERY={
             ]
         }
     },
-    "required": ["sub_category", "sub_sub_category"],
+    "required": ["top_category", "sub_category", "sub_sub_category"],
     "additionalProperties": False
 
 }
@@ -1562,107 +1683,107 @@ def get_context(category: Category):
 
     """
     if category == Category.TELEVISIONS_HOME_ENTERTAINMENT:
-        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.TELEVISIONS_HOME_ENTERTAINMENT} now find out the most specific sub sub category for the product" + TELEVISIONS_HOME_ENTERTAINMENT_schema
+        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.TELEVISIONS_HOME_ENTERTAINMENT.value} now find out the most specific sub sub category for the product" + TELEVISIONS_HOME_ENTERTAINMENT_schema
         schema = TELEVISIONS_HOME_ENTERTAINMENT
          
     elif category == Category.AUDIO:
-        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.AUDIO} now find out the most specific sub sub category for the product" + AUDIO_schema
+        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.AUDIO.value} now find out the most specific sub sub category for the product" + AUDIO_schema
         schema = AUDIO
         
     elif category == Category.COMPUTERS_TABLETS:
-        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.COMPUTERS_TABLETS} now find out the most specific sub sub category for the product" + COMPUTERS_TABLETS_schema
+        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.COMPUTERS_TABLETS.value} now find out the most specific sub sub category for the product" + COMPUTERS_TABLETS_schema
         schema = COMPUTERS_TABLETS
         
     elif category == Category.MOBILE_WEARABLES:
-        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.MOBILE_WEARABLES} now find out the most specific sub sub category for the product" + MOBILE_WEARABLES_schema
+        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.MOBILE_WEARABLES.value} now find out the most specific sub sub category for the product" + MOBILE_WEARABLES_schema
         schema = MOBILE_WEARABLES
         
     elif category == Category.CAMERAS_IMAGING:
-        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.CAMERAS_IMAGING} now find out the most specific sub sub category for the product" + CAMERAS_IMAGING_schema
+        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.CAMERAS_IMAGING.value} now find out the most specific sub sub category for the product" + CAMERAS_IMAGING_schema
         schema = CAMERAS_IMAGING
         
     elif category == Category.KITCHEN_APPLIANCES:
-        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.KITCHEN_APPLIANCES} now find out the most specific sub sub category for the product" + KITCHEN_APPLIANCES_schema
+        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.KITCHEN_APPLIANCES.value} now find out the most specific sub sub category for the product" + KITCHEN_APPLIANCES_schema
         schema = KITCHEN_APPLIANCES
         
     elif category == Category.HOME_APPLIANCES:
-        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.HOME_APPLIANCES} now find out the most specific sub sub category for the product" + HOME_APPLIANCES_schema
+        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.HOME_APPLIANCES.value} now find out the most specific sub sub category for the product" + HOME_APPLIANCES_schema
         schema = HOME_APPLIANCES
         
     elif category == Category.HEALTH_FITNESS:
-        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.HEALTH_FITNESS} now find out the most specific sub sub category for the product" + HEALTH_FITNESS_schema
+        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.HEALTH_FITNESS.value} now find out the most specific sub sub category for the product" + HEALTH_FITNESS_schema
         schema = HEALTH_FITNESS
         
     elif category == Category.PERSONAL_CARE_GROOMING:
-        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.PERSONAL_CARE_GROOMING} now find out the most specific sub sub category for the product" + PERSONAL_CARE_GROOMING_schema
+        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.PERSONAL_CARE_GROOMING.value} now find out the most specific sub sub category for the product" + PERSONAL_CARE_GROOMING_schema
         schema = PERSONAL_CARE_GROOMING
         
     elif category == Category.SMART_HOME_OFFICE:
-        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.SMART_HOME_OFFICE} now find out the most specific sub sub category for the product" + SMART_HOME_OFFICE_schema
+        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.SMART_HOME_OFFICE.value} now find out the most specific sub sub category for the product" + SMART_HOME_OFFICE_schema
         schema = SMART_HOME_OFFICE
 
     elif category == Category.GAMING_TOYS:
-        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.GAMING_TOYS} now find out the most specific sub sub category for the product" + GAMING_TOYS_schema
+        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.GAMING_TOYS.value} now find out the most specific sub sub category for the product" + GAMING_TOYS_schema
         schema = GAMING_TOYS
 
     elif category == Category.ACCESSORIES_CONSUMABLES:
-        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.ACCESSORIES_CONSUMABLES} now find out the most specific sub sub category for the product" + ACCESSORIES_CONSUMABLES_schema
+        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.ACCESSORIES_CONSUMABLES.value} now find out the most specific sub sub category for the product" + ACCESSORIES_CONSUMABLES_schema
         schema = ACCESSORIES_CONSUMABLES
 
     elif category == Category.ZIPCARE:
-        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.ZIPCARE} now find out the most specific sub sub category for the product" + ZIPCARE_schema
+        system_prompt = base_system_prompt + f"top category is 'electronics' and sub category is {Category.ZIPCARE.value} now find out the most specific sub sub category for the product" + ZIPCARE_schema
         schema = ZIPCARE
 
     elif category == Category.CLOTHING:
-        system_prompt = base_system_prompt + f"top category is  {Category.CLOTHING} now find out sub category and then the most specific sub sub category for the product" + CLOTHING_schema
+        system_prompt = base_system_prompt + f"top category is  {Category.CLOTHING.value} now find out sub category and then the most specific sub sub category for the product" + CLOTHING_schema
         schema = CLOTHING
         
     elif category == Category.SPORTS:
-        system_prompt = base_system_prompt + f"top category is  {Category.SPORTS} now find out sub category and then the most specific sub sub category for the product" + SPORTS_schema
+        system_prompt = base_system_prompt + f"top category is  {Category.SPORTS.value} now find out sub category and then the most specific sub sub category for the product" + SPORTS_schema
         schema = SPORTS
         
     elif category == Category.FOOTWEAR:
-        system_prompt = base_system_prompt + f"top category is  {Category.FOOTWEAR} now find out sub category and then the most specific sub sub category for the product" + FOOTWEAR_schema
+        system_prompt = base_system_prompt + f"top category is  {Category.FOOTWEAR.value} now find out sub category and then the most specific sub sub category for the product" + FOOTWEAR_schema
         schema = FOOTWEAR
         
     elif category == Category.BABY_CARE:
-        system_prompt = base_system_prompt + f"top category is  {Category.BABY_CARE} now find out sub category and then the most specific sub sub category for the product" + BABY_CARE_schema
+        system_prompt = base_system_prompt + f"top category is  {Category.BABY_CARE.value} now find out sub category and then the most specific sub sub category for the product" + BABY_CARE_schema
         schema = BABY_CARE
 
     elif category == Category.DAIRY_BEVERAGES:
-        system_prompt = base_system_prompt + f"top category is  {Category.DAIRY_BEVERAGES} now find out sub category and then the most specific sub sub category for the product" + DAIRY_BEVERAGES_schema
+        system_prompt = base_system_prompt + f"top category is  {Category.DAIRY_BEVERAGES.value} now find out sub category and then the most specific sub sub category for the product" + DAIRY_BEVERAGES_schema
         schema = DAIRY_BEVERAGES
         
     elif category == Category.GROCERY:
-        system_prompt = base_system_prompt + f"top category is  {Category.GROCERY} now find out sub category and then the most specific sub sub category for the product" + GROCERY_schema
+        system_prompt = base_system_prompt + f"top category is  {Category.GROCERY.value} now find out sub category and then the most specific sub sub category for the product" + GROCERY_schema
         schema = GROCERY
 
     elif category == Category.HOME_KITCHEN:
-        system_prompt = base_system_prompt + f"top category is  {Category.HOME_KITCHEN} now find out sub category and then the most specific sub sub category for the product" + HOME_KITCHEN_schema
+        system_prompt = base_system_prompt + f"top category is  {Category.HOME_KITCHEN.value} now find out sub category and then the most specific sub sub category for the product" + HOME_KITCHEN_schema
         schema = HOME_KITCHEN
         
     elif category == Category.HOME_UTILITY_ORGANISERS:
-        system_prompt = base_system_prompt + f"top category is  {Category.HOME_UTILITY_ORGANISERS} now find out sub category and then the most specific sub sub category for the product" + HOME_UTILITY_ORGANISERS_schema
+        system_prompt = base_system_prompt + f"top category is  {Category.HOME_UTILITY_ORGANISERS.value} now find out sub category and then the most specific sub sub category for the product" + HOME_UTILITY_ORGANISERS_schema
         schema = HOME_UTILITY_ORGANISERS
         
     elif category == Category.PACKAGED_FOOD:
-        system_prompt = base_system_prompt + f"top category is  {Category.PACKAGED_FOOD} now find out sub category and then the most specific sub sub category for the product" + PACKAGED_FOOD_schema
+        system_prompt = base_system_prompt + f"top category is  {Category.PACKAGED_FOOD.value} now find out sub category and then the most specific sub sub category for the product" + PACKAGED_FOOD_schema
         schema = PACKAGED_FOOD
 
     elif category == Category.PERSONAL_CARE_BEAUTY:
-        system_prompt = base_system_prompt + f"top category is  {Category.PERSONAL_CARE_BEAUTY} now find out sub category and then the most specific sub sub category for the product" + PERSONAL_CARE_BEAUTY_schema
+        system_prompt = base_system_prompt + f"top category is  {Category.PERSONAL_CARE_BEAUTY.value} now find out sub category and then the most specific sub sub category for the product" + PERSONAL_CARE_BEAUTY_schema
         schema = PERSONAL_CARE_BEAUTY
         
     elif category == Category.SEASONAL_MORE:
-        system_prompt = base_system_prompt + f"top category is  {Category.SEASONAL_MORE} now find out sub category and then the most specific sub sub category for the product" + SEASONAL_MORE_schema
+        system_prompt = base_system_prompt + f"top category is  {Category.SEASONAL_MORE.value} now find out sub category and then the most specific sub sub category for the product" + SEASONAL_MORE_schema
         schema = SEASONAL_MORE
         
     elif category == Category.SHOP_BY_ROOM:
-        system_prompt = base_system_prompt + f"top category is  {Category.SHOP_BY_ROOM} now find out sub category and then the most specific sub sub category for the product" + SHOP_BY_ROOM_schema
+        system_prompt = base_system_prompt + f"top category is  {Category.SHOP_BY_ROOM.value} now find out sub category and then the most specific sub sub category for the product" + SHOP_BY_ROOM_schema
         schema = SHOP_BY_ROOM
         
     elif category == Category.STATIONERY:
-        system_prompt = base_system_prompt + f"top category is  {Category.STATIONERY} now find out sub category and then the most specific sub sub category for the product" + STATIONERY_schema
+        system_prompt = base_system_prompt + f"top category is  {Category.STATIONERY.value} now find out sub category and then the most specific sub sub category for the product" + STATIONERY_schema
         schema = STATIONERY
 
     else:

@@ -87,14 +87,23 @@ def scrape_product_details(url):
                 if text:
                     categories.append(text)
 
+        discount_arr = [15,20,30,50, 10,56, 65 , 44 , 10]
+
+        discount = random.choice(discount_arr)
+        mrp = price*(1 + discount/100) 
+        
         return {
-                    'url': url,
                     'name': title,
                     'image': first_image_url,
-                    'price': price,
-                    'category': categories,
-                    'key_features': key_features,
+                    'url': url,
+                    'price': {
+                        "selling_price" : price,
+                        "mrp" : mrp,
+                        "discount": discount
+                    },
                     'description': description,  
+                    'short_description': key_features,
+                    'category': categories,
         }
 
     except Exception as e:

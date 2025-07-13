@@ -208,9 +208,10 @@ def run_recommendation_pipeline(shopping_list: list[str], *, max_workers: int | 
 
     Returns:
         dict[str, list[dict]]: ``{"products": [...]}`` where each entry has keys
-        ``category`` and ``product`` (the product data as plain dict). One entry is
-        returned for **every** recommended item (even if multiple items share the
-        same category).
+        ``category`` and ``product`` (the product data as plain dict). **All**
+        retrieved products for every recommended item are returned—i.e. if the
+        semantic search yields *n* results for an item, the output list will grow
+        by *n* elements. No de-duplication across items is performed.
     """
     # Step 1 – Recommend additional items.
     rec_json = recommend_product_list(shopping_list)
@@ -251,11 +252,12 @@ def run_recommendation_pipeline(shopping_list: list[str], *, max_workers: int | 
         output = search_results.get(query) or {}
         results = output.get("results", []) if isinstance(output, dict) else []
 
-        if results:
+        # Append every fetched product (no de-duplication across items).
+        for product in results:
             products.append(
                 {
                     "category": category,
-                    "product": results[0],  # First (highest-ranked) product.
+                    "product": product,
                 }
             )
 

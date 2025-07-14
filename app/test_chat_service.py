@@ -9,6 +9,8 @@ sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 
 from chat_service import simple_chat, run_openai_chat
 
+
+
 def test_message_formatting():
     """Test that message formatting works correctly"""
     

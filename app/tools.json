@@ -1,0 +1,215 @@
+[
+  {
+    "type": "function",
+    "function": {
+      "name": "run_recommendation_pipeline",
+      "description": "Generate complementary product recommendations based on the user's shopping list and retrieve detailed information for each recommendation.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "shopping_list": {
+            "type": "array",
+            "description": "Current list of products/items the user intends to buy.",
+            "items": {
+              "type": "string"
+            }
+          },
+          "number_of_results": {
+            "type": "integer",
+            "description": "How many products to fetch for each recommended item (default 5).",
+            "minimum": 1,
+            "maximum": 100,
+            "default": 5
+          }
+        },
+        "required": ["shopping_list"],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "search_product",
+      "description": "Semantic vector search over the product catalogue.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Free-form text describing the desired product."
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "Televisions & Home Entertainment",
+              "Audio",
+              "Computers & Tablets",
+              "Mobile & Wearables",
+              "Cameras & Imaging",
+              "Kitchen Appliances",
+              "Home Appliances",
+              "Health & Fitness",
+              "Personal Care & Grooming",
+              "Smart Home & Office",
+              "Gaming & Toys",
+              "Accessories & Consumables",
+              "ZipCare",
+              "clothing",
+              "sports",
+              "footwear",
+              "Baby Care",
+              "Dairy & Beverages",
+              "Grocery",
+              "Home & Kitchen",
+              "Home Utility & Organisers",
+              "Packaged Food",
+              "Personal Care & Beauty",
+              "Seasonal & More",
+              "Shop By Room",
+              "Stationery"
+            ],
+            "description": "The collection/category to constrain the search to."
+          },
+          "number_of_results": {
+            "type": "integer",
+            "description": "Maximum number of products to return (default 100).",
+            "minimum": 1,
+            "maximum": 100,
+            "default": 100
+          }
+        },
+        "required": ["query", "category"],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "get_product_details_by_id",
+      "description": "Fetch full product metadata given one or more unique IDs.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "product_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "List of unique product IDs to retrieve."
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "Televisions & Home Entertainment",
+              "Audio",
+              "Computers & Tablets",
+              "Mobile & Wearables",
+              "Cameras & Imaging",
+              "Kitchen Appliances",
+              "Home Appliances",
+              "Health & Fitness",
+              "Personal Care & Grooming",
+              "Smart Home & Office",
+              "Gaming & Toys",
+              "Accessories & Consumables",
+              "ZipCare",
+              "clothing",
+              "sports",
+              "footwear",
+              "Baby Care",
+              "Dairy & Beverages",
+              "Grocery",
+              "Home & Kitchen",
+              "Home Utility & Organisers",
+              "Packaged Food",
+              "Personal Care & Beauty",
+              "Seasonal & More",
+              "Shop By Room",
+              "Stationery"
+            ],
+            "description": "Category/collection of the products."
+          }
+        },
+        "required": ["product_ids", "category"],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "search_location",
+      "description": "Return the in-store location/aisle for a requested product or ingredient.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Name of the dish/ingredient for which to fetch the store aisle or placement information."
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "Televisions & Home Entertainment",
+              "Audio",
+              "Computers & Tablets",
+              "Mobile & Wearables",
+              "Cameras & Imaging",
+              "Kitchen Appliances",
+              "Home Appliances",
+              "Health & Fitness",
+              "Personal Care & Grooming",
+              "Smart Home & Office",
+              "Gaming & Toys",
+              "Accessories & Consumables",
+              "ZipCare",
+              "clothing",
+              "sports",
+              "footwear",
+              "Baby Care",
+              "Dairy & Beverages",
+              "Grocery",
+              "Home & Kitchen",
+              "Home Utility & Organisers",
+              "Packaged Food",
+              "Personal Care & Beauty",
+              "Seasonal & More",
+              "Shop By Room",
+              "Stationery"
+            ],
+            "description": "High-level collection so that the model can adjust the context used during retrieval."
+          }
+        },
+        "required": ["query", "category"],
+        "additionalProperties": false
+      }
+    }
+  },
+  {
+    "type": "function",
+    "function": {
+      "name": "update_shopping_list",
+      "description": "Apply the user's request (add/remove items) to the current shopping list.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "shopping_list": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Current shopping list prior to the user request."
+          },
+          "query": {
+            "type": "string",
+            "description": "Natural-language request describing what changes to apply to the list."
+          }
+        },
+        "required": ["shopping_list", "query"],
+        "additionalProperties": false
+      }
+    }
+  }
+]

@@ -1,9 +1,38 @@
 import json
-from tools.registry import FUNCTION_DEFINITIONS
+# from app.tools.registry import FUNCTION_DEFINITIONS
 from openai import OpenAI 
 from dotenv import load_dotenv
 import os
-from runner import call_function
+# from app.tools.registry import FUNCTION_DEFINITIONS
+from app.runner import call_function
+
+from pathlib import Path
+tools_path = Path(__file__).parent / "tools.json"
+
+
+with tools_path.open("r", encoding="utf-8") as f:
+    FUNCTION_DEFINITIONS = json.load(f)
+
+
+FUNCTION_DEFINITIONS_MAP = {
+    tool["function"]["name"]: tool["function"]
+    for tool in FUNCTION_DEFINITIONS
+}
+# Deduplicate tools by their "name"
+unique_serialized = set()
+deduped_tools = []
+
+for tool in FUNCTION_DEFINITIONS:
+    serialized = json.dumps(tool, sort_keys=True)
+    if serialized not in unique_serialized:
+        unique_serialized.add(serialized)
+        deduped_tools.append(tool)
+
+FUNCTION_DEFINITIONS = deduped_tools
+
+print(f"Loaded {len(FUNCTION_DEFINITIONS)} tools (deduplicated)")
+
+
 
 def get_openai_client() -> OpenAI:
     load_dotenv()
@@ -11,127 +40,129 @@ def get_openai_client() -> OpenAI:
     return openai_client
 
 
+def process_message(message: str) -> str:
+    
+    return [{"role": "user", "content": message}]
 def run_openai_chat(input_messages: list[dict]) -> dict:
     """
-    Recursively call OpenAI API until no more tool calls are needed.
-    
+    Recursively call OpenAI API until no more tool calls are needed,
+    with a safeguard against infinite loops.
+
     Args:
         input_messages: List of conversation messages
-        
+
     Returns:
         Final response from the model
     """
+    print("Starting new chat process...")
     client = get_openai_client()
-    
-    # Convert input messages to proper format if needed
-    conversation = []
-    for msg in input_messages:
-        if isinstance(msg, dict):
-            if "role" in msg and "content" in msg:
-                # Standard chat message format - convert to responses API format
-                conversation.append({
-                    "role": msg["role"],
-                    "type": "message", 
-                    "content": msg["content"]
-                })
-            else:
-                # Already in responses API format
-                conversation.append(msg)
-        else:
-            conversation.append(msg)
+    conversation = list(input_messages)
     
     response = None
-    max_iterations = 10  # Prevent infinite loops
+    max_iterations = 3
     iteration = 0
-    
+
     while iteration < max_iterations:
+        print(f"\n--- Iteration {iteration + 1} of {max_iterations} ---")
+
+        tool_choice = "auto"
+        if iteration > 5:
+            print("INFO: Nearing max iterations. Forcing a text response.")
+            tool_choice = "none"
+
         try:
-            # Make API call
-            if response is None:
-                # First call
-                response = client.responses.create(
-                    model="gpt-4.1",
-                    input=conversation,
-                    tools=FUNCTION_DEFINITIONS,
-                    tool_choice="auto",
-                )
-            else:
-                # Subsequent calls using previous response ID
-                response = client.responses.create(
-                    model="gpt-4.1", 
-                    input=conversation,
-                    tools=FUNCTION_DEFINITIONS,
-                    tool_choice="auto",
-                    previous_response_id=response.id,
-                )
+            print("INFO: Sending request to OpenAI API...")
+            response = client.chat.completions.create(
+                model="gpt-4-turbo",
+                messages=conversation,
+                tools=FUNCTION_DEFINITIONS,
+                tool_choice=tool_choice,
+            )
             
-            # Check for function calls in the response
-            function_calls = [item for item in response.output if item.type == "function_call"]
-            
-            if not function_calls:
-                # No function calls - we're done
+            response_message = response.choices[0].message
+            tool_calls = response_message.tool_calls
+
+            conversation.append(response_message)
+
+            if not tool_calls:
+                print("INFO: No more tool calls. Final response received.")
                 break
-                
-            # Process each function call
-            for function_call in function_calls:
+
+            print(f"INFO: Model requested {len(tool_calls)} tool call(s).")
+            for tool_call in tool_calls:
+                function_name = tool_call.function.name
+                print(f"INFO: Calling function: {function_name}")
+
                 try:
-                    # Extract function details
-                    function_name = function_call.name
-                    function_args = json.loads(function_call.arguments)
-                    
-                    # Call the function
-                    result = call_function(function_name, function_args)
-                    
-                    # Add function result to conversation
-                    conversation.append({
-                        "type": "function_call_output",
-                        "call_id": function_call.call_id,
-                        "output": str(result)
-                    })
-                    
-                except json.JSONDecodeError as e:
-                    # Handle malformed JSON in function arguments
-                    conversation.append({
-                        "type": "function_call_output", 
-                        "call_id": function_call.call_id,
-                        "output": f"Error: Invalid JSON arguments - {str(e)}"
-                    })
+                    function_args = json.loads(tool_call.function.arguments)
+
+                    # Get required parameters from the tool schema
+                    required_args = FUNCTION_DEFINITIONS_MAP.get(function_name, {}).get("parameters", {}).get("properties", {}).keys()
+                    missing_args = [arg for arg in required_args if arg not in function_args]
+
+                    if missing_args:
+                        print(f"WARNING: Missing required arguments: {missing_args}")
+                        missing_prompt = (
+                            f"To call `{function_name}`, I need the following missing info: {', '.join(missing_args)}. "
+                            f"Can you please provide it?"
+                        )
+
+                        # Respond with an empty tool message to satisfy API requirements
+                        conversation.append(
+                            {
+                                "tool_call_id": tool_call.id,
+                                "role": "tool",
+                                "name": function_name,
+                                "content": f"Error: Missing required argument(s): {', '.join(missing_args)}",
+                            }
+                        )
+
+                        # Now ask user for missing information
+                        conversation.append({"role": "assistant", "content": missing_prompt})
+                        break  # Let the loop restart after asking the user
+
+                    # Call the actual function
+                    function_response = call_function(function_name, function_args)
+                    print(f"INFO: Function '{function_name}' executed. Appending result.")
+
+                    conversation.append(
+                        {
+                            "tool_call_id": tool_call.id,
+                            "role": "tool",
+                            "name": function_name,
+                            "content": json.dumps(function_response),
+                        }
+                    )
+
                 except Exception as e:
-                    # Handle function execution errors
-                    conversation.append({
-                        "type": "function_call_output",
-                        "call_id": function_call.call_id, 
-                        "output": f"Error executing function: {str(e)}"
-                    })
-            
-            # Add any reasoning or other response items to conversation
-            for item in response.output:
-                if item.type in ["reasoning", "message"]:
-                    conversation.append(item.model_dump())
-                elif item.type == "function_call":
-                    conversation.append(item.model_dump())
-                    
+                    print(f"ERROR: Executing function '{function_name}' failed: {e}")
+                    conversation.append(
+                        {
+                            "tool_call_id": tool_call.id,
+                            "role": "tool",
+                            "name": function_name,
+                            "content": f"Error executing function: {str(e)}",
+                        }
+                    )
+
         except Exception as e:
-            # Handle API errors
-            return {
-                "error": f"API call failed: {str(e)}",
-                "conversation": conversation
-            }
-            
+            return {"error": f"API call failed: {str(e)}", "conversation": conversation}
+        
         iteration += 1
-    
+
     if iteration >= max_iterations:
+        print("ERROR: Maximum iterations reached. Exiting to prevent infinite loop.")
         return {
             "error": "Maximum iterations reached - possible infinite loop in function calls",
-            "response": response,
             "conversation": conversation
         }
-    
-    # Return the final response
+
+    final_message = response.choices[0].message.content if response else None
+    print("\n--- Process Complete ---")
     return {
         "response": response,
         "conversation": conversation,
-        "final_message": response.output_text if hasattr(response, 'output_text') else None
+        "final_message": final_message,
     }
 
 

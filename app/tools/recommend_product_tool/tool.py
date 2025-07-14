@@ -253,7 +253,7 @@ def run_recommendation_pipeline(
                 }
             )
 
-    return {"products": products}
+    return {"type": "recommendation", "data": products}
 
 
 if __name__ == "__main__":

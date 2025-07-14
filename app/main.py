@@ -1,7 +1,9 @@
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
-from app.models import ChatRequest, ChatResponse, ErrorResponse, Message
+from app.models import ChatRequest, ChatResponse, ErrorResponse, Message, RecommendationResponse, ShoppingListInput, ProductResult
 from typing import List
+
+from app.tools.recommend_product_tool.tool import run_recommendation_pipeline
 
 # Import your existing OpenAI functions
 from app.chat_service import run_openai_chat, simple_chat
@@ -49,18 +51,45 @@ async def root():
 
 @app.post("/chat", response_model=ChatResponse)
 async def chat(request: ChatRequest):
-    """Chat endpoint that uses your existing OpenAI implementation"""
     try:
-        # Process messages with your existing OpenAI + tools code
         ai_response = process_messages_with_tools(request.messages)
-        
-        return ChatResponse(response=ai_response)
-        
+
+        # Ensure the returned value is a single Message object
+        if isinstance(ai_response, list):
+            last_msg = ai_response[-1]  # or the relevant one
+        else:
+            last_msg = ai_response
+
+        # Convert to `Message` Pydantic model
+        if isinstance(last_msg, dict):
+            last_msg = Message(**last_msg)
+        elif not isinstance(last_msg, Message):
+            last_msg = Message(
+                role=last_msg.role,
+                content=last_msg.content,
+                id=getattr(last_msg, "id", None),
+                tool_calls=getattr(last_msg, "tool_calls", None),
+                tool_call_id=getattr(last_msg, "tool_call_id", None),
+                name=getattr(last_msg, "name", None),
+            )
+
+        return ChatResponse(response=last_msg)
+
     except Exception as e:
         raise HTTPException(
             status_code=500,
             detail=f"Error processing chat: {str(e)}"
         )
+
+
+@app.get("/recommendation", response_model=RecommendationResponse)
+async def recommendation_endpoint(payload: ShoppingListInput):
+    try:
+        result = run_recommendation_pipeline(payload.items)
+        return result  # result is already in the shape: {"products": [...]}
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Recommendation failed: {str(e)}")
+    
 
 @app.post("/simple-chat", response_model=ChatResponse)
 async def simple_chat_endpoint(request: ChatRequest):
@@ -86,6 +115,9 @@ async def simple_chat_endpoint(request: ChatRequest):
             status_code=500,
             detail=f"Error in simple chat: {str(e)}"
         )
+
+
+
 
 if __name__ == "__main__":
     import uvicorn

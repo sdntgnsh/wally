@@ -73,7 +73,7 @@ def run_openai_chat(input_messages: list[dict]) -> dict:
         try:
             print("INFO: Sending request to OpenAI API...")
             response = client.chat.completions.create(
-                model="gpt-4-turbo",
+                model="gpt-4.1",
                 messages=conversation,
                 tools=FUNCTION_DEFINITIONS,
                 tool_choice=tool_choice,

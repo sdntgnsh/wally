@@ -9,6 +9,10 @@ class ToolCall(BaseModel):
     id: str
     function: ToolCallFunction
 
+
+class TTSRequest(BaseModel):
+    text: str
+    
 class Message(BaseModel):
     role: Literal["user", "assistant", "system", "tool"]
     content: Optional[str] = None

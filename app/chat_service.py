@@ -35,7 +35,7 @@ print(f"Loaded {len(FUNCTION_DEFINITIONS)} tools (deduplicated)")
 
 
 def get_openai_client() -> OpenAI:
-    load_dotenv()
+    load_dotenv(override=True)
     openai_client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
     return openai_client
 
@@ -82,7 +82,25 @@ def run_openai_chat(input_messages: list[dict]) -> dict:
             response_message = response.choices[0].message
             tool_calls = response_message.tool_calls
 
-            conversation.append(response_message)
+            # Convert response message to dictionary format
+            message_dict = {
+                "role": response_message.role,
+                "content": response_message.content
+            }
+            if tool_calls:
+                message_dict["tool_calls"] = [
+                    {
+                        "id": tc.id,
+                        "type": tc.type,
+                        "function": {
+                            "name": tc.function.name,
+                            "arguments": tc.function.arguments
+                        }
+                    }
+                    for tc in tool_calls
+                ]
+            
+            conversation.append(message_dict)
 
             if not tool_calls:
                 print("INFO: No more tool calls. Final response received.")
@@ -220,6 +238,56 @@ def example_usage():
     else:
         print(f"Final response: {result.get('final_message', 'No response')}")
         print(f"Total conversation items: {len(result['conversation'])}")
+
+def run_openai_chat2(messages: list[dict]) -> dict:
+    """
+    Run OpenAI chat with system prompt.
+    """
+    client = get_openai_client()
+    print(messages)
+    completion= client.chat.completions.create(
+        model="gpt-4.1",
+        messages=messages,
+        tools=FUNCTION_DEFINITIONS,
+        tool_choice="auto",
+    )
+    
+    if not completion.choices[0].message.tool_calls:
+        assistant_message = {
+            "role": "assistant",
+            "content": completion.choices[0].message.content
+        }
+        messages.append(assistant_message)
+    else:
+        for tool_call in completion.choices[0].message.tool_calls:
+            assistant_message = {
+            "role": "assistant",
+            "content": completion.choices[0].message.content,
+            "tool_calls": [{
+                "id": tool_call.id,
+                "type": tool_call.type,
+                "function": {
+                    "name": tool_call.function.name,
+                    "arguments": tool_call.function.arguments
+                }
+            }]
+            }
+            messages.append(assistant_message)
+            function_name = tool_call.function.name
+            function_args = json.loads(tool_call.function.arguments)
+            function_response = call_function(function_name, function_args)
+            messages.append({
+                "role": "tool",
+                "tool_call_id": tool_call.id,
+                "content": str(function_response)
+            })
+            break
+    
+    return messages
+
+      
+
+
 
 
 

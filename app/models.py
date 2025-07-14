@@ -1,16 +1,27 @@
 from pydantic import BaseModel
-from typing import List, Optional
+from typing import Optional, List, Literal, Dict, Any
+
+class ToolCallFunction(BaseModel):
+    name: str
+    arguments: str  # OpenAI returns this as a raw JSON string
+
+class ToolCall(BaseModel):
+    id: str
+    function: ToolCallFunction
 
 class Message(BaseModel):
-    role: str
-    content: str
-    id: Optional[str] = None  # for tool calls
+    role: Literal["user", "assistant", "system", "tool"]
+    content: Optional[str] = None
+    id: Optional[str] = None  # For matching tool calls
+    tool_calls: Optional[List[ToolCall]] = None  # For assistant tool call messages
+    tool_call_id: Optional[str] = None  # For tool response messages
+    name: Optional[str] = None  # Tool name (for role='tool')
 
 class ChatRequest(BaseModel):
     messages: List[Message]
 
 class ChatResponse(BaseModel):
-    response: str
+    response: Message
 
 class ErrorResponse(BaseModel):
     error: str

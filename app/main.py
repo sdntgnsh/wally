@@ -17,53 +17,29 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-def process_messages_with_tools(messages: List[Message]) -> str:
-    """
-    Process messages using your existing OpenAI + tool calling implementation
-    """
+def process_messages_with_tools(messages: List[Message]) -> List[Message]:
     try:
-        print("Processing messages with tools...")
-        print("Messages:", messages)
-        # Convert Message objects to dict format your code expects
-        message_history = []
-        for msg in messages:
-            message_dict = {
-                "role": msg.role,
-                "content": msg.content
-            }
-            # Add id if present (for tool calls)
-            if msg.id:
-                message_dict["id"] = msg.id
-            message_history.append(message_dict)
-        
-        # Call your existing OpenAI function
-        result = run_openai_chat(message_history)
-        
-        # Handle the response from your function
-        if "error" in result:
-            return f"Error: {result['error']}"
-        
-        # Extract the final message from your response format
-        final_message = result.get("final_message")
-        if final_message:
-            return final_message
-        
-        # Fallback: try to get response from the response object
-        if "response" in result and result["response"]:
-            response_obj = result["response"]
-            if hasattr(response_obj, 'output_text'):
-                return response_obj.output_text
-            elif hasattr(response_obj, 'output'):
-                # Extract message content from output
-                for item in response_obj.output:
-                    if item.type == "message":
-                        return item.content
-        
-        return "No response received"
-        
-    except Exception as e:
-        raise HTTPException(status_code=500, detail=f"Error in OpenAI processing: {str(e)}")
+        print("processng ")
+        print(messages)
+        message_history = [
+            {"role": msg.role, "content": msg.content, **({"id": msg.id} if msg.id else {})}
+            for msg in messages
+        ]
 
+        result = run_openai_chat(message_history)
+
+        if "error" in result:
+            raise HTTPException(status_code=500, detail=result["error"])
+
+        conversation = result.get("conversation", [])
+
+        full_conversation = conversation[-1]
+
+        return full_conversation
+
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"OpenAI error: {str(e)}")
+    
 @app.get("/")
 async def root():
     return {"message": "Chat API Backend", "status": "running"}

@@ -1,1 +1,1 @@
-# FastAPI instance, startup events
+# fastapi app lication with all the routs

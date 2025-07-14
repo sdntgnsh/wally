@@ -26,3 +26,14 @@ class ChatResponse(BaseModel):
 class ErrorResponse(BaseModel):
     error: str
     message: str
+
+class ShoppingListInput(BaseModel):
+    items: List[str]
+
+
+class ProductResult(BaseModel):
+    category: str
+    product: Dict[str, Any]
+
+class RecommendationResponse(BaseModel):
+    products: List[ProductResult]

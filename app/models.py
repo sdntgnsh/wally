@@ -1,4 +1,4 @@
-from pydantic import BaseModel
+from pydantic import BaseModel, HttpUrl
 from typing import Optional, List, Literal, Dict, Any
 
 class ToolCallFunction(BaseModel):
@@ -12,7 +12,7 @@ class ToolCall(BaseModel):
 
 class TTSRequest(BaseModel):
     text: str
-    
+
 class Message(BaseModel):
     role: Literal["user", "assistant", "system", "tool"]
     content: Optional[str] = None
@@ -25,7 +25,7 @@ class ChatRequest(BaseModel):
     messages: List[Message]
 
 class ChatResponse(BaseModel):
-    response: Message
+    response: List[Message]
 
 class ErrorResponse(BaseModel):
     error: str
@@ -39,5 +39,7 @@ class ProductResult(BaseModel):
     category: str
     product: Dict[str, Any]
 
+
 class RecommendationResponse(BaseModel):
-    products: List[ProductResult]
+    type: str
+    data: List[Any]  

@@ -90,7 +90,7 @@ async def tts(req: TTSRequest):
         filename="output.mp3"
     )
 
-@app.get("/recommendation", response_model=RecommendationResponse)
+@app.post("/recommendation", response_model=RecommendationResponse)
 async def recommendation_endpoint(payload: ShoppingListInput):
     try:
         result = run_recommendation_pipeline(payload.items)

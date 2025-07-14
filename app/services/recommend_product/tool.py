@@ -261,7 +261,7 @@ def run_recommendation_pipeline(shopping_list: list[str], *, max_workers: int | 
                 }
             )
 
-    return {"products": products}
+    return {"type": "recommendation", "data": products}
 
 
 if __name__ == "__main__":

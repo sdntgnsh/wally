@@ -192,7 +192,7 @@ def search_product(query: str, category: str , number_of_results:int = 100) -> S
 
     # Format for consumer usage and wrap inside the response schema.
     formatted_results: list[Product] = format_results(results)
-    return {"type": "product", "data": formatted_results}
+    return SearchOutput(results=formatted_results)
 
 def format_results(results: list[models.PointStruct]) -> list[Product]:
     """Convert raw Qdrant results to :class:`schema.Product` instances."""
@@ -261,7 +261,7 @@ def get_product_details_by_id(product_ids: list[str], category: str) -> Product:
     
     formatted_results = format_results(results)
 
-    return {"type": "product", "data": formatted_results}
+    return SearchOutput(results=formatted_results)
 
 if __name__ == "__main__":
     import time

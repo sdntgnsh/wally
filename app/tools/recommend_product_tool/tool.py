@@ -133,7 +133,7 @@ def _search_single_product(item: dict[str, str], number_of_results: int = 5):
         return query, output.model_dump()
     except Exception as exc:  # pragma: no cover – best-effort logging
         # You may want to hook up a proper logger here instead of ``print``.
-        print(f"[search_product] Failed for '{query}' ({category}): {exc}")
+        print(f"[search_product] Failedd for '{query}' ({category}): {exc}")
         return query, None
 
 

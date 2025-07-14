@@ -4,6 +4,7 @@ attrs==25.3.0
 beautifulsoup4==4.13.4
 bs4==0.0.2
 cachetools==5.5.2
+cerebras_cloud_sdk==1.35.0
 certifi==2025.6.15
 cffi==1.17.1
 charset-normalizer==3.4.2
@@ -13,6 +14,7 @@ distro==1.9.0
 fastapi==0.116.1
 google-auth==2.40.3
 google-genai==1.25.0
+groq==0.30.0
 grpcio==1.73.1
 h11==0.16.0
 h2==4.2.0

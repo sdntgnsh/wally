@@ -69,7 +69,7 @@ def update_shopping_list(shopping_list:list[str], query:str) -> list[str]:
         top_p=1,
     )
     
-    return completion_create_response.choices[0].message.content
+    return {"type": "shopping_list", "data": completion_create_response.choices[0].message.content}
 
 
 def add_product_to_shopping_list(input: ShoppingListInput) -> ShoppingListOutput:

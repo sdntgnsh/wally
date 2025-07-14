@@ -63,7 +63,7 @@ def search_location(query:str,category:Category) -> list[str]:
         top_p=1,
     )
     
-    return completion_create_response.choices[0].message.content
+    return {"type": "location", "data": completion_create_response.choices[0].message.content}
 
 if __name__ == "__main__":
     print(search_location("kali dal", Category.GROCERY))

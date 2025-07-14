@@ -7,7 +7,7 @@ from app.tools.recommend_product_tool.tool import run_recommendation_pipeline
 
 # Import your existing OpenAI functions
 from app.chat_service import run_openai_chat, simple_chat
-
+import os
 app = FastAPI(title="Chat API Backend", version="1.0.0")
 
 # CORS middleware for frontend connection
@@ -23,6 +23,9 @@ def process_messages_with_tools(messages: List[Message]) -> List[Message]:
     try:
         print("processng ")
         print(messages)
+        with open(os.path.join(os.path.dirname(__file__), "system_prompt.md"), "r") as f:
+            system_prompt = f.read()
+        messages.append({"role": "system", "content": system_prompt})
         message_history = [
             {"role": msg.role, "content": msg.content, **({"id": msg.id} if msg.id else {})}
             for msg in messages

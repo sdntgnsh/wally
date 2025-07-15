@@ -11,101 +11,16 @@
           "query": {
             "type": "string",
             "description": "Free-form text describing the desired product."
-          },
-          "category": {
-            "type": "string",
-            "enum": [
-              "Televisions & Home Entertainment",
-              "Audio",
-              "Computers & Tablets",
-              "Mobile & Wearables",
-              "Cameras & Imaging",
-              "Kitchen Appliances",
-              "Home Appliances",
-              "Health & Fitness",
-              "Personal Care & Grooming",
-              "Smart Home & Office",
-              "Gaming & Toys",
-              "Accessories & Consumables",
-              "ZipCare",
-              "clothing",
-              "sports",
-              "footwear",
-              "Baby Care",
-              "Dairy & Beverages",
-              "Grocery",
-              "Home & Kitchen",
-              "Home Utility & Organisers",
-              "Packaged Food",
-              "Personal Care & Beauty",
-              "Seasonal & More",
-              "Shop By Room",
-              "Stationery"
-            ],
-            "description": "The collection/category to constrain the search to."
           }
-          
+
         },
-        "required": ["query", "category"],
+        "required": ["query"],
         "additionalProperties": false,
         "strict": true
       }
     }
   },
-  {
-    "type": "function",
-    "function": {
-      "name": "get_product_details_by_id",
-      "description": "Fetch full product metadata given one or more unique IDs.",
-      "parameters": {
-        "type": "object",
-        "properties": {
-          "product_ids": {
-            "type": "array",
-            "items": {
-              "type": "string"
-            },
-            "description": "List of unique product IDs to retrieve."
-          },
-          "category": {
-            "type": "string",
-            "enum": [
-              "Televisions & Home Entertainment",
-              "Audio",
-              "Computers & Tablets",
-              "Mobile & Wearables",
-              "Cameras & Imaging",
-              "Kitchen Appliances",
-              "Home Appliances",
-              "Health & Fitness",
-              "Personal Care & Grooming",
-              "Smart Home & Office",
-              "Gaming & Toys",
-              "Accessories & Consumables",
-              "ZipCare",
-              "clothing",
-              "sports",
-              "footwear",
-              "Baby Care",
-              "Dairy & Beverages",
-              "Grocery",
-              "Home & Kitchen",
-              "Home Utility & Organisers",
-              "Packaged Food",
-              "Personal Care & Beauty",
-              "Seasonal & More",
-              "Shop By Room",
-              "Stationery"
-            ],
-            "description": "Category/collection of the products."
-          }
-        },
-        "required": ["product_ids", "category"],
-        "additionalProperties": false,
-        "strict": true
-      }
-    }
-  },
+  
   {
     "type": "function",
     "function": {

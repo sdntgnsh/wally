@@ -1,11 +1,12 @@
 import json
 from qdrant_client import QdrantClient, models
-from .schema import Category, SearchOutput, Product
+from .schema import Category, SearchOutput, Product, product_collection_schema, system_prompt_product_collection
 from openai import OpenAI
 from dotenv import load_dotenv
 import os
 import logging
 import requests
+from cerebras.cloud.sdk import Cerebras
 
 logger = logging.getLogger(__name__)
 
@@ -65,8 +66,26 @@ def get_qdrant_client():
     )
     return client
 
+def get_crebras_client() -> Cerebras:
+    
+    """
+    Establishes a connection to the Cerebras API.
 
-def search_qdrant(query_vector: list[float], category: Category, number_of_results:int = 100):
+    Utilizes the dotenv library to load environment variables from a .env file.
+    The Cerebras client is initialized using the CEREBRAS_API_KEY environment variable.
+
+    Returns:
+        Cerebras: An instance of the Cerebras client.
+    """
+
+    load_dotenv(override=True)
+    cerebras_client = Cerebras(
+        api_key=os.getenv("CEREBRAS_API_KEY")
+    )
+    return cerebras_client
+
+
+def search_qdrant(query_vector: list[float], category: Category, number_of_results:int = 15):
     
     """
     Search for points in a Qdrant collection based on a query vector and category.
@@ -162,7 +181,7 @@ def rerank_results(query: str, results: list[models.PointStruct]):
         return results
 
 
-def search_product(query: str, category: str , number_of_results:int = 100) -> SearchOutput:
+def search_product(query: str , number_of_results:int = 15) -> dict[str, list[dict]]:
     """Search for a product.
 
     Args:
@@ -177,11 +196,11 @@ def search_product(query: str, category: str , number_of_results:int = 100) -> S
 
     # Validate and coerce the category string to the ``Category`` enum.
     try:
-        category_enum = Category(category)
+        category_enum = Category(get_product_collection([query]))
     except ValueError as exc:
         valid = ", ".join(c.value for c in Category)
         raise ValueError(
-            f"Unsupported category '{category}'. Valid options: {valid}."
+            f"Unsupported category . Valid options: {valid}."
         ) from exc
 
     query_vector = get_embeddings(query)
@@ -191,18 +210,20 @@ def search_product(query: str, category: str , number_of_results:int = 100) -> S
     results = rerank_results(query, results)
 
     # Format for consumer usage and wrap inside the response schema.
-    formatted_results: list[Product] = format_results(results)
-    return SearchOutput(results=formatted_results)
+    formatted_results= format_results(results)
+    
+    return {"type": "product", "data": formatted_results}
 
-def format_results(results: list[models.PointStruct]) -> list[Product]:
+def format_results(results: list[models.PointStruct]) -> list[dict]:
     """Convert raw Qdrant results to :class:`schema.Product` instances."""
 
-    formatted: list[Product] = []
+    formatted: list[dict] = []
     for result in results:
         try:
             payload = result.payload
 
             product_dict: dict[str, object] = {
+                "id": str(result.id),
                 "name": payload.get("name"),
                 "image": payload.get("image"),
                 "description": payload.get("description"),
@@ -220,7 +241,7 @@ def format_results(results: list[models.PointStruct]) -> list[Product]:
                 "sub_sub_category": payload.get("sub_sub_category"),
             }
 
-            formatted.append(Product(**product_dict))
+            formatted.append(product_dict)
         except Exception as exc:  # pragma: no cover
             logger.exception(
                 "Failed to format result %s: %s",
@@ -258,23 +279,62 @@ def get_product_details_by_id(product_ids: list[str], category: str) -> Product:
             query=product_id
         )
         results.append(result)
-    
+    print(results)
     formatted_results = format_results(results)
 
-    return SearchOutput(results=formatted_results)
+    return formatted_results
+def get_product_collection(product_list:list[str]) :
+    """
+    This function gets the product collection from the product list.
+    {"product_collection": [{"query": "Haldi (Turmeric)", "category": "Grocery"}, {"query": "Hari Mirch (Green Chilies)", "category": "Grocery"}, {"query": "Jeera (Cumin Seeds)", "category": "Grocery"}, {"query": "Dhania Patta (Coriander Leaves)", "category": "Grocery"}, {"query": "Dahi (Yogurt)", "category": "Dairy & Beverages"}]}
+    """
+    client = get_crebras_client()
+    product_list_str = "\n".join(product_list)
+    completion_create_response = client.chat.completions.create(
+        messages=[
+            {
+                "role": "system",
+                "content": system_prompt_product_collection
+            },
+            {
+                "role": "user",
+                "content": f"<product_list>\n{product_list_str}\n</product_list>"
+            }           
+        ],
+        model="qwen-3-235b-a22b",
+        response_format={
+            "type": "json_schema", 
+            "json_schema": {
+                "name": "product_collection_schema",
+                "strict": True,
+                "schema": product_collection_schema
+            }
+        },
+        stream=False,
+        max_completion_tokens=40000,
+        temperature=1,
+        top_p=1,
+    )
+    output = completion_create_response.choices[0].message.content
+    product_collection = json.loads(output)
+    category = product_collection["product_collection"][0]["category"]
+    return category
 
 if __name__ == "__main__":
     import time
 
-    start_time = time.time()
-    output = search_product(
-        "43 inch samsung full hd tv", "Televisions & Home Entertainment"
-    )
-    end_time = time.time()
+    # start_time = time.time()
+    # output = search_product(
+    #     "43 inch samsung full hd tv"
+    # )
+    # end_time = time.time()
 
-    print(f"Time taken: {end_time - start_time:.2f} seconds")
+    # print(f"Time taken: {end_time - start_time:.2f} seconds")
 
+    # Convert Product objects to dictionaries for JSON serialization
+    output = get_product_details_by_id(["718953b2-e696-4095-b468-a475382b16ea", "12f79977-8e41-47f8-a8dc-a09084ae6db2"], "Grocery")
+    print(output)
     # Persist the results for quick inspection.
     with open("results.json", "w", encoding="utf-8") as f:
-        json.dump(output.model_dump(), f, indent=4)
+        json.dump(output, f, indent=4)
 

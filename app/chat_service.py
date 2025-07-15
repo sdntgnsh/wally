@@ -30,7 +30,7 @@ for tool in FUNCTION_DEFINITIONS:
 
 FUNCTION_DEFINITIONS = deduped_tools
 
-print(f"Loaded {len(FUNCTION_DEFINITIONS)} tools (deduplicated)")
+print(f"Loaded {len(FUNCTION_DEFINITIONS)} ")
 
 
 

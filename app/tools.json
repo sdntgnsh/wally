@@ -117,41 +117,9 @@
           "query": {
             "type": "string",
             "description": "Name of the dish/ingredient for which to fetch the store aisle or placement information."
-          },
-          "category": {
-            "type": "string",
-            "enum": [
-              "Televisions & Home Entertainment",
-              "Audio",
-              "Computers & Tablets",
-              "Mobile & Wearables",
-              "Cameras & Imaging",
-              "Kitchen Appliances",
-              "Home Appliances",
-              "Health & Fitness",
-              "Personal Care & Grooming",
-              "Smart Home & Office",
-              "Gaming & Toys",
-              "Accessories & Consumables",
-              "ZipCare",
-              "clothing",
-              "sports",
-              "footwear",
-              "Baby Care",
-              "Dairy & Beverages",
-              "Grocery",
-              "Home & Kitchen",
-              "Home Utility & Organisers",
-              "Packaged Food",
-              "Personal Care & Beauty",
-              "Seasonal & More",
-              "Shop By Room",
-              "Stationery"
-            ],
-            "description": "High-level collection so that the model can adjust the context used during retrieval."
           }
         },
-        "required": ["query", "category"],
+        "required": ["query"],
         "additionalProperties": false,
         "strict": true
       }

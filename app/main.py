@@ -50,28 +50,23 @@ async def root():
 @app.post("/chat", response_model=ChatResponse)
 async def chat(request: ChatRequest):
     try:
-        ai_response = process_messages_with_tools(request.messages)
+        # This returns a list of messages (conversation)
+        conversation = process_messages_with_tools(request.messages)
 
-        # Ensure the returned value is a single Message object
-        if isinstance(ai_response, list):
-            last_msg = ai_response[-1]  # or the relevant one
-        else:
-            last_msg = ai_response
+        # Ensure all are Message models
+        message_objs = [
+            msg if isinstance(msg, Message) else Message(**msg)
+            for msg in conversation
+        ]
 
-        # Convert to `Message` Pydantic model
-        if isinstance(last_msg, dict):
-            last_msg = Message(**last_msg)
-        elif not isinstance(last_msg, Message):
-            last_msg = Message(
-                role=last_msg.role,
-                content=last_msg.content,
-                id=getattr(last_msg, "id", None),
-                tool_calls=getattr(last_msg, "tool_calls", None),
-                tool_call_id=getattr(last_msg, "tool_call_id", None),
-                name=getattr(last_msg, "name", None),
-            )
+        return ChatResponse(response=message_objs)
 
-        return ChatResponse(response=[last_msg])
+    except Exception as e:
+        raise HTTPException(
+            status_code=500,
+            detail=f"Error processing chat: {str(e)}"
+        )
+
 
     except Exception as e:
         raise HTTPException(

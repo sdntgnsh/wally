@@ -59,7 +59,7 @@ def run_openai_chat(input_messages: list[dict]) -> dict:
     conversation = list(input_messages)
     
     response = None
-    max_iterations = 3
+    max_iterations = 5
     iteration = 0
 
     while iteration < max_iterations:

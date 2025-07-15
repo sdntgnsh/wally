@@ -3,9 +3,19 @@ from fastapi.responses import FileResponse
 from fastapi.middleware.cors import CORSMiddleware
 from app.models import ChatRequest, ChatResponse, ErrorResponse, Message, RecommendationResponse, ShoppingListInput, TTSRequest
 from typing import List
+import aiofiles
+import uuid
+import openai
+import os
+from dotenv import load_dotenv
 
 from app.tools.recommend_product_tool.tool import run_recommendation_pipeline
 
+
+load_dotenv()  # Loads from .env into environment
+
+# Set OpenAI API key for SDK
+openai.api_key = os.getenv("OPENAI_API_KEY")
 # Import your existing OpenAI functions
 from app.chat_service import run_openai_chat, simple_chat
 
@@ -75,16 +85,34 @@ async def chat(request: ChatRequest):
         )
 
 
+
 @app.post("/tts", response_class=FileResponse)
 async def tts(req: TTSRequest):
-    # Placeholder: return pre-generated sample audio
-    file_path = "app/sample_audio.mp3"
-    return FileResponse(
-        path=file_path,
-        media_type="audio/mpeg",
-        filename="output.mp3"
-    )
+    try:
+        # Generate TTS response (no await here)
+        response = openai.audio.speech.create(
+            model="tts-1",           # or "tts-1-hd"
+            voice="nova",            # voices: alloy, echo, fable, onyx, shimmer, nova
+            input=req.text
+        )
 
+        # Unique filename
+        filename = f"speech_{uuid.uuid4().hex}.mp3"
+        filepath = f"app/temp/{filename}"
+        os.makedirs("app/temp", exist_ok=True)
+
+        # Save the response content (NO await here for response.content)
+        async with aiofiles.open(filepath, "wb") as f:
+            await f.write(response.content)  # write is async, but content is sync
+
+        return FileResponse(
+            path=filepath,
+            media_type="audio/mpeg",
+            filename="output.mp3"
+        )
+
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"TTS generation failed: {str(e)}")
 @app.post("/recommendation", response_model=RecommendationResponse)
 async def recommendation_endpoint(payload: ShoppingListInput):
     try:

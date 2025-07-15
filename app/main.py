@@ -36,7 +36,7 @@ def process_messages_with_tools(messages: List[Message]) -> List[Message]:
 
         conversation = result.get("conversation", [])
 
-        full_conversation = conversation[-1]
+        full_conversation = conversation
 
         return full_conversation
 
@@ -71,7 +71,7 @@ async def chat(request: ChatRequest):
                 name=getattr(last_msg, "name", None),
             )
 
-        return ChatResponse(response=last_msg)
+        return ChatResponse(response=[last_msg])
 
     except Exception as e:
         raise HTTPException(

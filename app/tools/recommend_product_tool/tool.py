@@ -14,7 +14,7 @@ from .schema import (
     product_collection_schema,
     system_prompt_product_collection,
 )
-from ..search_product_tool.tool import search_product
+from search_product_tool.tool import search_product
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 def get_crebras_client() -> Cerebras:

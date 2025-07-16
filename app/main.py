@@ -8,6 +8,7 @@ import uuid
 import openai
 import os
 from dotenv import load_dotenv
+import glob
 
 from app.tools.recommend_product_tool.tool import run_recommendation_pipeline
 
@@ -85,25 +86,37 @@ async def chat(request: ChatRequest):
         )
 
 
+TEMP_DIR = "app/temp"
+MAX_FILES = 50
 
 @app.post("/tts", response_class=FileResponse)
 async def tts(req: TTSRequest):
     try:
-        # Generate TTS response (no await here)
+        # Generate TTS response
         response = openai.audio.speech.create(
-            model="tts-1",           # or "tts-1-hd"
-            voice="nova",            # voices: alloy, echo, fable, onyx, shimmer, nova
+            model="tts-1",  # or "tts-1-hd"
+            voice="nova",
             input=req.text
         )
 
-        # Unique filename
-        filename = f"speech_{uuid.uuid4().hex}.mp3"
-        filepath = f"app/temp/{filename}"
-        os.makedirs("app/temp", exist_ok=True)
+        # Create the temp directory if it doesn't exist
+        os.makedirs(TEMP_DIR, exist_ok=True)
 
-        # Save the response content (NO await here for response.content)
+        # Clean up if more than MAX_FILES exist
+        files = sorted(
+            glob.glob(f"{TEMP_DIR}/*.mp3"),
+            key=os.path.getctime  # sort by creation time
+        )
+        if len(files) >= MAX_FILES:
+            for file_path in files[:len(files) - MAX_FILES + 1]:
+                os.remove(file_path)
+
+        # Generate and save new TTS file
+        filename = f"speech_{uuid.uuid4().hex}.mp3"
+        filepath = os.path.join(TEMP_DIR, filename)
+
         async with aiofiles.open(filepath, "wb") as f:
-            await f.write(response.content)  # write is async, but content is sync
+            await f.write(response.content)  # content is bytes
 
         return FileResponse(
             path=filepath,
@@ -113,6 +126,8 @@ async def tts(req: TTSRequest):
 
     except Exception as e:
         raise HTTPException(status_code=500, detail=f"TTS generation failed: {str(e)}")
+    
+
 @app.post("/recommendation", response_model=RecommendationResponse)
 async def recommendation_endpoint(payload: ShoppingListInput):
     try:

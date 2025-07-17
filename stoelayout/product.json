@@ -1,0 +1,589 @@
+{
+    "sports": {
+      "Outdoor Sports": [
+        "Hiking & Trekking",
+        "Camping",
+        "Wildlife Watching",
+        "Skiing & Snowboarding",
+        "Rock Climbing & Mountaineering",
+        "Fishing",
+        "Horse Riding"
+      ],
+      "Running & Walking": [
+        "Running",
+        "Walking"
+      ],
+      "Fitness Sports & Yoga": [
+        "Fitness & Gym",
+        "Yoga",
+        "Kids Sports & Gymnastics",
+        "Boxing & Martial Arts",
+        "Installation & Service"
+      ],
+      "Cycling": [
+        "Cycling",
+        "Cycle Servicing"
+      ],
+      "Water Sports": [
+        "Swimming",
+        "Surfing & Beach Sports",
+        "Snorkelling & Diving",
+        "Kayaking & Stand Up Paddle",
+        "Sailing"
+      ],
+      "Roller Sports": [
+        "Skating",
+        "Skateboarding",
+        "Scooter"
+      ],
+      "Racket Sports": [
+        "Badminton",
+        "Tennis",
+        "Table Tennis",
+        "Squash",
+        "Padel"
+      ],
+      "Team Sports": [
+        "Football",
+        "Basketball",
+        "Cricket",
+        "Volleyball",
+        "Hockey",
+        "Rugby",
+        "Baseball"
+      ],
+      "Other Sports": [
+        "Boxing & Martial Arts",
+        "Golf",
+        "Darts",
+        "Carrom",
+        "Archery",
+        "Billiards"
+      ]
+    },
+    "clothing": {
+      "Men Topwear": [
+        "Men Athleisure",
+        "Men Cotton T-shirt",
+        "Men Polo T-shirt",
+        "Men Tank Tops",
+        "Men Shirts",
+        "Men Swim & Beach Tops",
+        "Men Sweatshirts & Hoodies",
+        "Men Fleeces & Pullovers",
+        "T-shirts Under 999"
+      ],
+      "Men Bottomwear": [
+        "Men Shorts",
+        "Men Track Pants & Joggers",
+        "Men Trousers & Chinos",
+        "Men Waterproof Rain Pants",
+        "Men Tights & Compression",
+        "Men Swim Costumes",
+        "Shorts Under 999",
+        "Track Pants Under 999"
+      ],
+      "Men Jackets & Sweatshirts": [
+        "Men Raincoat & Ponchos",
+        "Men Sports Jackets",
+        "Men Winter Jackets",
+        "Men Warm & Waterproof Jackets",
+        "Men Padded & Down Jackets",
+        "Men Windcheaters",
+        "Jackets Under 999"
+      ],
+      "Men Innerwear": [
+        "Men Thermals",
+        "Men Brief Underwear"
+      ],
+      "Women Topwear": [
+        "Women T-shirts",
+        "Women Polo T-shirts",
+        "Women Tank Tops",
+        "Women Crop Tops",
+        "Women Sweatshirt & Hoodies",
+        "Women Fleece & Pullovers",
+        "Women Swim Costumes",
+        "Women Activewear",
+        "Women Raincoats"
+      ],
+      "Women Bottomwear": [
+        "Women Shorts",
+        "Women Leggings",
+        "Women Track Pants",
+        "Women Trousers",
+        "Women Skirts",
+        "Shorts Under 999"
+      ],
+      "Women Jackets": [
+        "Women Sports Jackets",
+        "Women Raincoats",
+        "Women Windcheaters",
+        "Women Sweaters",
+        "Women Winter Jackets",
+        "Women Snow Jackets",
+        "Women Padded & Down Jackets"
+      ],
+      "Women Innerwear": [
+        "Sports Bra",
+        "Women Thermal Innerwear"
+      ],
+      "Kids Clothing": [
+        "Kids Topwear",
+        "Kids Bottomwear",
+        "Kids Footwear",
+        "Kids Underwear",
+        "Kids Activewear",
+        "Kids Accessories"
+      ]
+    },
+    "footwear": {
+      "Men Footwear": [
+        "Men Sports Shoes",
+        "Men Sandals",
+        "Men Flip Flops & Aqua Shoes",
+        "Men Running Shoes",
+        "Men Walking Shoes",
+        "Men Outdoor Shoes & Boots",
+        "Men Non Marking Shoes",
+        "Men Football Boots",
+        "Socks"
+      ],
+      "Women Footwear": [
+        "Women Sports Shoes",
+        "Women Sandals",
+        "Women Flip Flops",
+        "Women Running Shoes",
+        "Women Walking Shoes",
+        "Women Outdoor Shoes & Boots",
+        "Women Non Making Shoes",
+        "Socks"
+      ]
+    },      
+    "electronics":{
+            "Televisions & Home Entertainment": [
+                "LED & LCD TVs",
+                "Projectors",
+                "Streaming Devices",
+                "TV Mounts & Stands",
+                "Remote Controls"
+            ],
+            "Audio": [
+                "Headphones & Earbuds",
+                "Speakers & Soundbars",
+                "Home Theater Systems",
+                "Portable Media Players",
+                "Audio Cables & Adapters"
+            ],
+            "Computers & Tablets": [
+                "Laptops",
+                "Desktops & All‑in‑Ones",
+                "Tablets & eReaders",
+                "Monitors",
+                "Keyboards & Mice",
+                "Printers & Scanners",
+                "Storage Drives",
+                "Networking Gear",
+                "Computer Software"
+            ],
+            "Mobile & Wearables": [
+                "Smartphones",
+                "Feature Phones",
+                "Smartwatches & Bands",
+                "Fitness Trackers",
+                "Mobile Chargers & Cables",
+                "Screen Protectors & Cases"
+            ],
+            "Cameras & Imaging": [
+                "Point‑and‑Shoot Cameras",
+                "Mirrorless & DSLR Cameras",
+                "Action & Drone Cameras",
+                "Instant & Portable Printers",
+                "Lenses & Filters",
+                "Camera Bags & Tripods"
+            ],
+            "Kitchen Appliances": [
+                "Refrigerators & Freezers",
+                "Dishwashers",
+                "Microwaves & Ovens",
+                "Cooktops & Ranges",
+                "Small Appliances (Toasters, Mixers)",
+                "Coffee & Beverage Makers",
+                "Cookware & Utensils",
+                "Water Purifiers"
+            ],
+            "Home Appliances": [
+                "Washing Machines & Dryers",
+                "Air Conditioners & Coolers",
+                "Heaters & Geysers",
+                "Vacuum Cleaners",
+                "Sewing Machines",
+                "Air Purifiers & Humidifiers",
+                "Lighting & Electrical"
+            ],
+            "Health & Fitness": [
+                "Home Gym Equipment",
+                "Health Monitors",
+                "Baby & Elder Care Devices"
+            ],
+            "Personal Care & Grooming": [
+                "Hair Dryers & Stylers",
+                "Electric Shavers & Trimmers",
+                "Oral Care (Electric Toothbrushes)",
+                "Massage & Spa Equipment"
+            ],
+            "Smart Home & Office": [
+                "Home Automation Hubs",
+                "Smart Lighting",
+                "Security Cameras & Alarms",
+                "Smart Plugs & Switches",
+                "Smart Office gadgets"
+            ],
+            "Gaming & Toys": [
+                "Consoles & Controllers",
+                "Gaming PCs & Laptops",
+                "VR Headsets",
+                "Gaming Chairs & Desks",
+                "Electronic Toys"
+            ],
+            "Accessories & Consumables": [
+                "Batteries & Power Banks",
+                "Memory Cards & USB Drives",
+                "Cables & Connectors",
+                "Car Chargers & Mounts",
+                "Cleaning & Maintenance Kits"
+            ],
+            "ZipCare": [
+                "Protection Plans",
+                "Maintenance Plans"
+            ]
+    },
+    "Baby Care": {
+        "Activities & Games": [
+            "Baby & Toddler Toys"
+        ],
+        "Baby Skin & Hair Care": [
+            "Baby Lotion",
+            "Baby Massage Oil",
+            "Baby Powder",
+            "Baby Shampoos",
+            "Baby Soaps"
+        ],
+        "Diapers & Wipes": [
+            "Diapers"
+        ]
+    },
+    "Clothing & Accessories": {
+        "Men's": [
+            "Briefs & Trunks",
+            "Socks & Handkerchiefs",
+            "Vests"
+        ],
+        "Women's": [
+            "Leggings & Chudidar",
+            "Pyjama Sets",
+            "Socks & Handkerchiefs"
+        ]
+    },
+    "Dairy & Beverages": {
+        "Beverages": [
+            "Coffee",
+            "Concentrates",
+            "Energy Drinks",
+            "Green Tea",
+            "Soda & Water",
+            "Soft Drinks",
+            "Squash & Syrups",
+            "Tea Bags",
+            "Tea"
+        ],
+        "Dairy": [
+            "Butter",
+            "Cheese",
+            "Curd",
+            "Yogurt"
+        ]
+    },
+    "Grocery": {
+        "Cooking Oil": [
+            "Blended Oil",
+            "Groundnut Oil",
+            "Mustard Oil",
+            "Olive Oil",
+            "Other Oils",
+            "Rice Bran Oil",
+            "Sunflower Oil"
+        ],
+        "Dals": [
+            "Chana Dal",
+            "Daliya",
+            "Masoor Dal",
+            "Mix Dal",
+            "Moong Dal",
+            "Urad Dal"
+        ],
+        "Dry Fruits": [
+            "Almonds",
+            "Anjeer",
+            "Apricot",
+            "Cashews",
+            "Dates",
+            "Makhana",
+            "Mixed Dryfruits",
+            "Pista",
+            "Raisins",
+            "Walnuts"
+        ],
+        "Flours & Grains": [
+            "Atta",
+            "Grains",
+            "Other Flours"
+        ],
+        "Ghee & Vanaspati": [
+            "Ghee",
+            "Vanaspati"
+        ],
+        "Masala & Spices": [
+            "Chilli Powder",
+            "Cooking Pastes",
+            "Coriander Powder",
+            "Food Essence",
+            "Herbs & Seasonings",
+            "Powdered Spices",
+            "Turmeric Powder",
+            "Whole Spices"
+        ],
+        "Pulses": [
+            "Chana",
+            "Chowli",
+            "Groundnut",
+            "Masoor",
+            "Moong",
+            "Other Whole Pulses",
+            "Rajma",
+            "Soya Products",
+            "Urad"
+        ],
+        "Rice & Rice Products": [
+            "Basmati Rice",
+            "Brown Rice",
+            "Kolam Rice",
+            "Kurmura",
+            "Other Rice",
+            "Poha"
+        ],
+        "Salt / Sugar / Jaggery": [
+            "Jaggery",
+            "Salt",
+            "Sugar"
+        ]
+    },
+    "Home & Kitchen": {
+        "Cleaners": [
+            "Floor Cleaners",
+            "Other Cleaners",
+            "Toilet Cleaners"
+        ],
+        "Detergent & Fabric Care": [
+            "Detergent Bar",
+            "Detergent Powder",
+            "Liquid Detergent"
+        ],
+        "Disinfectants": [
+            "Disinfectant Liquid & Spray"
+        ],
+        "Freshener & Repellents": [
+            "Air Fresheners",
+            "Mosquito Bat",
+            "Repellents"
+        ],
+        "Furniture & Decor": [
+            "Cabinets",
+            "Chair Covers",
+            "Table Runner",
+            "Wall Clocks"
+        ],
+        "Pooja Needs": [
+            "Agarbatti & Dhoop",
+            "Camphor & Kapur",
+            "Decorative Accessories",
+            "Festive Candles",
+            "Pooja Items"
+        ],
+        "Serveware": [
+            "Bottles",
+            "Flasks",
+            "Lunch Box"
+        ],
+        "Tissue Paper & Napkins": [
+            "Aluminium Foils",
+            "Tissue Paper & Napkins",
+            "Toilet Paper"
+        ]
+    },
+    "Home Utility & Organisers": {
+        "Cleaning / Tools / Kits": [
+            "Brooms & Dust Pans",
+            "Gloves",
+            "Hardware",
+            "Kitchen Aprons",
+            "Mops & Refills"
+        ],
+        "Pet Supplies": [
+            "Cat Food"
+        ]
+    },
+    "Packaged Food": {
+        "Bakery": [
+            "Bread & Buns",
+            "Cakes"
+        ],
+        "Biscuits & Cookies": [
+            "Cookies",
+            "Digestive Biscuits",
+            "Glucose Biscuits",
+            "Khari & Toasts"
+        ],
+        "Breakfast Cereals": [
+            "Flakes",
+            "Muesli"
+        ],
+        "Chocolates & Candies": [
+            "Chocolates",
+            "Dark Chocolates",
+            "Gums / Mints / Candies"
+        ],
+        "Frozen Foods": [
+            "Parathas & Rotis",
+            "Snacks",
+            "Veggies"
+        ],
+        "Gourmet Food": [
+            "Beverages",
+            "Biscuits & Chocolates",
+            "Dark Chocolates",
+            "Ketchup & Sauces",
+            "Noodles & Pasta"
+        ],
+        "Jams & Spreads": [
+            "Honey",
+            "Jams",
+            "Mayonnaise",
+            "Spreads"
+        ],
+        "Ketchup & Sauce": [
+            "Chutney",
+            "Ketchup",
+            "Vinegar"
+        ],
+        "Pasta & Noodles": [
+            "Hakka Noodles",
+            "Pasta",
+            "Vermicelli"
+        ],
+        "Pickles": [
+            "Chilli Pickles",
+            "Chutney & Chutney Powder",
+            "Mango Pickles",
+            "Mixed Pickles",
+            "Other Pickles"
+        ],
+        "Ready To Cook": [
+            "Popcorn",
+            "Soups"
+        ],
+        "Snacks & Farsans": [
+            "Chips & Wafers",
+            "Namkeens",
+            "Other Snacks"
+        ]
+    },
+    "Personal Care & Beauty": {
+        "Bath & Body": [
+            "Bath Soaps & Bars",
+            "Talcum Powders"
+        ],
+        "Hair Care": [
+            "Hair Colour",
+            "Hair Combs",
+            "Hair Conditioners",
+            "Hair Gels & Creams",
+            "Hair Oils",
+            "Hair Serums",
+            "Hair Shampoos"
+        ],
+        "Health & Wellness": [
+            "Antiseptics",
+            "Chyawanprash",
+            "Cold Relief",
+            "Contraceptives",
+            "Digestive Care",
+            "Ear Care",
+            "First Aid",
+            "Other Healthy Alternatives",
+            "Pain Relief",
+            "Sugar Substitutes",
+            "Vitamins & Supplements"
+        ],
+        "Men's Grooming": [
+            "After Shave",
+            "Face Wash",
+            "Shaving Cream & Brushes",
+            "Shaving Foam",
+            "Shaving Razors"
+        ],
+        "Oral Care": [
+            "Mouthwash",
+            "Toothbrushes",
+            "Toothpaste"
+        ],
+        "Personal Hygiene": [
+            "Adult Diapers",
+            "Hand Wash & Sanitizers",
+            "Intimate Wash"
+        ],
+        "Skin Care": [
+            "Lip Balms",
+            "Sunscreen"
+        ]
+    },
+    "Seasonal & More": {
+        "Festive Specials": [
+            "Decoration"
+        ],
+        "Monsoon Special": [
+            "Raincoat",
+            "Umbrella"
+        ]
+    },
+    "Shop By Room": {
+        "Bedroom": [
+            "Blankets",
+            "Pillow Covers",
+            "Pillows"
+        ],
+        "Kitchen": [
+            "Gas Stoves",
+            "Mixers",
+            "Toasters & Induction Cooktops"
+        ],
+        "Living Room": [
+            "Curtains"
+        ]
+    },
+    "Stationery": {
+        "Art & Craft": [
+            "Glues / Tapes & More"
+        ],
+        "Notebooks / Diaries & More": [
+            "Files & Folders",
+            "Notebooks"
+        ]
+    }      
+}
+      
+
+
+
+
+  

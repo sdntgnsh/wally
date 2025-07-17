@@ -90,7 +90,8 @@
       }
     },
     "number_of_sub_category": 9,
-    "number_of_sub_category_items": 42
+    "number_of_sub_category_items": 42,
+    "row_count": 11
   },
   "clothing": {
     "sub_category": {
@@ -197,7 +198,8 @@
       }
     },
     "number_of_sub_category": 9,
-    "number_of_sub_category_items": 56
+    "number_of_sub_category_items": 56,
+    "row_count": 14
   },
   "footwear": {
     "sub_category": {
@@ -230,7 +232,8 @@
       }
     },
     "number_of_sub_category": 2,
-    "number_of_sub_category_items": 17
+    "number_of_sub_category_items": 17,
+    "row_count": 4
   },
   "electronics": {
     "sub_category": {
@@ -371,7 +374,8 @@
       }
     },
     "number_of_sub_category": 13,
-    "number_of_sub_category_items": 70
+    "number_of_sub_category_items": 70,
+    "row_count": 16
   },
   "Baby Care": {
     "sub_category": {
@@ -399,7 +403,8 @@
       }
     },
     "number_of_sub_category": 3,
-    "number_of_sub_category_items": 7
+    "number_of_sub_category_items": 7,
+    "row_count": 3
   },
   "Clothing & Accessories": {
     "sub_category": {
@@ -421,7 +426,8 @@
       }
     },
     "number_of_sub_category": 2,
-    "number_of_sub_category_items": 6
+    "number_of_sub_category_items": 6,
+    "row_count": 3
   },
   "Dairy & Beverages": {
     "sub_category": {
@@ -450,7 +456,8 @@
       }
     },
     "number_of_sub_category": 2,
-    "number_of_sub_category_items": 13
+    "number_of_sub_category_items": 13,
+    "row_count": 4
   },
   "Grocery": {
     "sub_category": {
@@ -555,7 +562,8 @@
       }
     },
     "number_of_sub_category": 9,
-    "number_of_sub_category_items": 54
+    "number_of_sub_category_items": 54,
+    "row_count": 13
   },
   "Home & Kitchen": {
     "sub_category": {
@@ -626,7 +634,8 @@
       }
     },
     "number_of_sub_category": 8,
-    "number_of_sub_category_items": 25
+    "number_of_sub_category_items": 25,
+    "row_count": 6
   },
   "Home Utility & Organisers": {
     "sub_category": {
@@ -648,7 +657,8 @@
       }
     },
     "number_of_sub_category": 2,
-    "number_of_sub_category_items": 6
+    "number_of_sub_category_items": 6,
+    "row_count": 3
   },
   "Packaged Food": {
     "sub_category": {
@@ -753,7 +763,8 @@
       }
     },
     "number_of_sub_category": 12,
-    "number_of_sub_category_items": 39
+    "number_of_sub_category_items": 39,
+    "row_count": 9
   },
   "Personal Care & Beauty": {
     "sub_category": {
@@ -827,7 +838,8 @@
       }
     },
     "number_of_sub_category": 7,
-    "number_of_sub_category_items": 33
+    "number_of_sub_category_items": 33,
+    "row_count": 7
   },
   "Seasonal & More": {
     "sub_category": {
@@ -846,7 +858,8 @@
       }
     },
     "number_of_sub_category": 2,
-    "number_of_sub_category_items": 3
+    "number_of_sub_category_items": 3,
+    "row_count": 2
   },
   "Shop By Room": {
     "sub_category": {
@@ -874,7 +887,8 @@
       }
     },
     "number_of_sub_category": 3,
-    "number_of_sub_category_items": 7
+    "number_of_sub_category_items": 7,
+    "row_count": 3
   },
   "Stationery": {
     "sub_category": {
@@ -893,6 +907,7 @@
       }
     },
     "number_of_sub_category": 2,
-    "number_of_sub_category_items": 3
+    "number_of_sub_category_items": 3,
+    "row_count": 2
   }
 }

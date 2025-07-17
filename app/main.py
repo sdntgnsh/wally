@@ -12,7 +12,7 @@ import glob
 import requests
 
 from app.tools.recommend_product_tool.tool import run_recommendation_pipeline
-
+from app.systum_prompt import system_prompt
 
 load_dotenv()  # Loads from .env into environment
 
@@ -26,11 +26,16 @@ app = FastAPI(title="Chat API Backend", version="1.0.0")
 # CORS middleware for frontend connection
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # Configure for production
+    allow_origins=["https://wally-indol.vercel.app"],  # Only allow specific domain
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
+def ensure_system_prompt(messages: List[Message]) -> List[Message]:
+    if messages[0].role == "system":
+        return messages
+    else:
+        return [Message(role="system", content=system_prompt)] + messages
 
 def process_messages_with_tools(messages: List[Message]) -> List[Message]:
     try:
@@ -40,7 +45,7 @@ def process_messages_with_tools(messages: List[Message]) -> List[Message]:
             {"role": msg.role, "content": msg.content, **({"id": msg.id} if msg.id else {})}
             for msg in messages
         ]
-
+        message_history = ensure_system_prompt(message_history)
         result = run_openai_chat(message_history)
 
         if "error" in result:

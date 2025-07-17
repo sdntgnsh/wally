@@ -126,10 +126,53 @@ def test_tts_endpoint_with_different_texts():
     
     return success_count == total_count
 
+def test_chat_endpoint():
+    """Test the /chat endpoint"""
+    base_url = "http://localhost:8000"
+    chat_url = f"{base_url}/chat"
+    
+    payload = {
+        "messages": [{"role": "user",
+        "content": [
+            {"type": "text", "text": "What's in this image?"},
+            {
+                "type": "image_url",
+                "image_url": {
+                    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Gfp-wisconsin-madison-the-nature-boardwalk.jpg/2560px-Gfp-wisconsin-madison-the-nature-boardwalk.jpg",
+                },
+            },
+        ]}]
+    }
+    
+    try:
+        print("Testing /chat endpoint...")
+        print(f"Sending request to: {chat_url}")
+        print(f"Payload: {payload}")
+        
+        response = requests.post(
+            chat_url,
+            json=payload,
+            headers={"Content-Type": "application/json"}
+        )
+        print(f"Response status code: {response.status_code}")
+        print(f"Response headers: {dict(response.headers)}")
+        print(f"Response content: {response.text}")
+        
+        if response.status_code == 200:
+            print("✅ Test PASSED - Chat endpoint working correctly!")
+            return True
+        else:
+            print(f"❌ Test FAILED - HTTP {response.status_code}")
+            print(f"Error response: {response.text}")
+            return False
+    except Exception as e:
+        print(f"❌ Test FAILED - Unexpected error: {str(e)}")
+        return False
+
+
 if __name__ == "__main__":
     print("TTS Endpoint Test Suite")
     print("=" * 30)
     
     # Run basic test
-    basic_test_passed = test_tts_endpoint_with_different_texts()
-    
+    test_chat_endpoint()

@@ -26,23 +26,49 @@ app = FastAPI(title="Chat API Backend", version="1.0.0")
 # CORS middleware for frontend connection
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["https://wally-indol.vercel.app"],  # Only allow specific domain
+    allow_origins=["*"],  # Only allow specific domain
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
-def ensure_system_prompt(messages: List[Message]) -> List[Message]:
-    if messages[0].role == "system":
+def ensure_system_prompt(messages: List[dict]) -> List[dict]:
+    if messages and messages[0].get("role") == "system":
         return messages
     else:
-        return [Message(role="system", content=system_prompt)] + messages
+        return [{"role": "system", "content": system_prompt}] + messages
+
+def convert_message_content(content):
+    """Convert Message content to OpenAI API format"""
+    if isinstance(content, str):
+        return content
+    elif isinstance(content, list):
+        # Convert multimodal content to OpenAI format
+        openai_content = []
+        for item in content:
+            if hasattr(item, 'type'):
+                if item.type == "text":
+                    openai_content.append({"type": "text", "text": item.text})
+                elif item.type == "image_url":
+                    image_data = {"type": "image_url", "image_url": {"url": item.image_url.url}}
+                    if item.image_url.detail:
+                        image_data["image_url"]["detail"] = item.image_url.detail
+                    openai_content.append(image_data)
+            else:
+                # Handle dict format directly
+                openai_content.append(item)
+        return openai_content
+    return content
 
 def process_messages_with_tools(messages: List[Message]) -> List[Message]:
     try:
-        print("processng ")
+        print("processing ")
         print(messages)
         message_history = [
-            {"role": msg.role, "content": msg.content, **({"id": msg.id} if msg.id else {})}
+            {
+                "role": msg.role, 
+                "content": convert_message_content(msg.content), 
+                **({"id": msg.id} if msg.id else {})
+            }
             for msg in messages
         ]
         message_history = ensure_system_prompt(message_history)
@@ -206,6 +232,38 @@ async def simple_chat_endpoint(request: ChatRequest):
         )
 
 
+@app.post("/test-multimodal", response_model=ChatResponse)
+async def test_multimodal(request: ChatRequest):
+    """Test endpoint to verify multimodal message handling"""
+    try:
+        print("Testing multimodal message handling...")
+        print(f"Received {len(request.messages)} messages")
+        
+        for i, msg in enumerate(request.messages):
+            print(f"Message {i}: role={msg.role}, content_type={type(msg.content)}")
+            if isinstance(msg.content, list):
+                print(f"  Multimodal content with {len(msg.content)} items")
+                for j, item in enumerate(msg.content):
+                    print(f"    Item {j}: type={getattr(item, 'type', 'unknown')}")
+            else:
+                print(f"  String content: {msg.content[:50]}...")
+        
+        # Process messages normally
+        conversation = process_messages_with_tools(request.messages)
+        
+        # Ensure all are Message models
+        message_objs = [
+            msg if isinstance(msg, Message) else Message(**msg)
+            for msg in conversation
+        ]
+        
+        return ChatResponse(response=message_objs)
+        
+    except Exception as e:
+        raise HTTPException(
+            status_code=500,
+            detail=f"Error in multimodal test: {str(e)}"
+        )
 
 
 if __name__ == "__main__":

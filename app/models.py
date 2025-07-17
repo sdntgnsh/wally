@@ -1,5 +1,5 @@
 from pydantic import BaseModel, HttpUrl
-from typing import Optional, List, Literal, Dict, Any
+from typing import Optional, List, Literal, Dict, Any, Union
 
 class ToolCallFunction(BaseModel):
     name: str
@@ -13,9 +13,25 @@ class ToolCall(BaseModel):
 class TTSRequest(BaseModel):
     text: str
 
+# New types for multimodal content
+class TextContent(BaseModel):
+    type: Literal["text"]
+    text: str
+
+class ImageUrl(BaseModel):
+    url: str
+    detail: Optional[Literal["low", "high", "auto"]] = None
+
+class ImageContent(BaseModel):
+    type: Literal["image_url"]
+    image_url: ImageUrl
+
+# Union type for content items
+ContentItem = Union[TextContent, ImageContent]
+
 class Message(BaseModel):
     role: Literal["user", "assistant", "system", "tool"]
-    content: Optional[str] = None
+    content: Optional[Union[str, List[ContentItem]]] = None
     id: Optional[str] = None  # For matching tool calls
     tool_calls: Optional[List[ToolCall]] = None  # For assistant tool call messages
     tool_call_id: Optional[str] = None  # For tool response messages

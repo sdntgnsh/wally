@@ -9,6 +9,7 @@ import openai
 import os
 from dotenv import load_dotenv
 import glob
+import requests
 
 from app.tools.recommend_product_tool.tool import run_recommendation_pipeline
 
@@ -92,12 +93,49 @@ MAX_FILES = 50
 @app.post("/tts", response_class=FileResponse)
 async def tts(req: TTSRequest):
     try:
-        # Generate TTS response
-        response = openai.audio.speech.create(
-            model="tts-1",  # or "tts-1-hd"
-            voice="nova",
-            input=req.text
-        )
+        # List of API keys to try in sequence
+        api_keys = [
+            os.getenv("PAPLA_API_KEY"),
+            os.getenv("PAPLA_API_KEY_2"), 
+            os.getenv("PAPLA_API_KEY_3")
+        ]
+        
+        # Filter out None values
+        api_keys = [key for key in api_keys if key is not None]
+        
+        if not api_keys:
+            raise HTTPException(status_code=500, detail="No Papla API keys found in environment")
+        
+        url = "https://api.papla.media/v1/text-to-speech/6ce54263-cff6-457d-a72d-1387d0f28f6c"
+        payload = {
+            "text": req.text,
+            "model_id": "papla_p1"
+        }
+        
+        last_error = None
+        
+        # Try each API key in sequence
+        for i, api_key in enumerate(api_keys):
+            try:
+                headers = {
+                    "papla-api-key": api_key
+                }
+                
+                response = requests.post(url, json=payload, headers=headers)
+                
+                if response.status_code == 200:
+                    # Success! Break out of retry loop
+                    break
+                else:
+                    last_error = f"API key {i+1} failed with status {response.status_code}"
+                    continue
+                    
+            except Exception as e:
+                last_error = f"API key {i+1} failed with error: {str(e)}"
+                continue
+        else:
+            # All API keys failed
+            raise HTTPException(status_code=500, detail=f"All Papla API keys failed. Last error: {last_error}")
 
         # Create the temp directory if it doesn't exist
         os.makedirs(TEMP_DIR, exist_ok=True)

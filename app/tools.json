@@ -4,13 +4,13 @@
     "type": "function",
     "function": {
       "name": "search_product",
-      "description": "Semantic vector search over the product catalogue.",
+      "description": "Searches the product catalog to find items. Use for any request to find, look for, or browse products.",
       "parameters": {
         "type": "object",
         "properties": {
           "query": {
             "type": "string",
-            "description": "Free-form text describing the desired product."
+            "description":"A detailed, descriptive search query synthesized from the user's request. Your task is to act as a search expert: identify all key features, attributes, intended uses (e.g., 'for college', 'for gaming'), and constraints (e.g., 'quiet', 'under $500', 'good for pet hair') mentioned by the user. Combine these elements into a single, rich query string that will be most effective for a semantic search engine. **Do not just pass the user's raw text.** Instead, construct the optimal query based on their needs. \n\n**Example 1:** If the user says 'I need a laptop for college', a good constructed query would be 'lightweight laptop with long battery life for a college student'.\n**Example 2:** If the user says 'Show me quiet vacuums that are good for pet hair on wood floors', a good constructed query would be 'quiet pet hair vacuum cleaner for hardwood floors'"
           }
 
         },

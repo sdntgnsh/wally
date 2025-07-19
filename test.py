@@ -1,7 +1,8 @@
 import requests
 import json
 import os
-
+from app.main import process_messages_with_tools
+from app.models import Message
 def get_audio(url):
     response = requests.get(url)
     return response.content
@@ -170,9 +171,24 @@ def test_chat_endpoint():
         return False
 
 
+def test_decathlon_product_search():
+    
+    
+    payload = [Message(role="user", content="FIND ME SOME TRECKING SHOES")]
+    response = process_messages_with_tools(payload)
+    print(response)
+def test_decathlon_product_search_with_ENDPOINT():
+    base_url = "http://localhost:8000"
+    chat_url = f"{base_url}/chat"
+    
+    payload = {
+        "messages": [{"role": "user", "content": "FIND ME SOME TRECKING SHOES"}]
+    }
+    response = requests.post(chat_url, json=payload)
+    print(response.json())
 if __name__ == "__main__":
     print("TTS Endpoint Test Suite")
     print("=" * 30)
     
     # Run basic test
-    test_chat_endpoint()
+    test_decathlon_product_search_with_ENDPOINT()
